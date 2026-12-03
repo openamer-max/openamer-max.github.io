@@ -1,7 +1,7 @@
 /* OpenAmer i18n — Teil 3: PL, ID, HI, JA
    Wird wie Teil 2 per Object.assign in window.I18N gemischt. */
 window.I18N3 = {
-pl: {
+pl
   dl_oneline: "Instalacja w jednej linii",
   dl_oneline_note: "Linux, macOS, Termux — lub Windows w PowerShell (bez WSL, bez admina). Następnie:",
   nav_models: "Modele",
@@ -46,7 +46,7 @@ pl: {
   d_c2: "Zepsuty przepływ pracy naprawia się sam — bez udziału człowieka.",
   lang: "Polski",
   nav_features: "Funkcje", nav_how: "Jak to działa", nav_video: "Wideo",
-  nav_faq: "FAQ", nav_docs: "Dokumentacja", nav_start: "Zacznij teraz", nav_vs: "vs. konkurencja", cmp_text: "Bezpośrednie porównanie: OpenAmer kontra ChatGPT, Claude, Cursor i Devin — punkt po punkcie.", cmp_btn: "Zobacz OpenAmer vs. konkurencja",
+  nav_faq: "FAQ", nav_docs: "Dokumentacja", nav_start: "Zacznij teraz", nav_vs: "vs. konkurencja", wis_badge: "NOWE", wis_title: "System immunologiczny workflow — automatyzacja UI, która naprawia się sama", wis_text: "Gdy interfejs się zmienia, a proces się psuje, OpenAmer znajduje przyczynę i sam naprawia proces — bez udziału człowieka.", wis_btn: "Zobacz w repozytorium" cmp_text: "Bezpośrednie porównanie: OpenAmer kontra ChatGPT, Claude, Cursor i Devin — punkt po punkcie.", cmp_btn: "Zobacz OpenAmer vs. konkurencja",
   badge: "Nowa era asystentów cyfrowych",
   t1: "Twój osobisty", t2: "asystent AI", t3: "— lokalnie, prywatnie, uczciwie.",
   sub: "OpenAmer działa bezpośrednio na Twoim komputerze. Ponad 120 narzędzi do terminala, przeglądarki, plików i poczty — Twoje dane zostają u Ciebie. Bez chmury. Bez kompromisów.",
@@ -105,7 +105,7 @@ pl: {
   rights: "© 2026 OpenAmer · Szwajcaria",
   folge: "Obserwuj OpenAmer", folge_sub: "Bądź częścią drogi."
 },
-id: {
+id
   dl_oneline: "Instalasi satu baris",
   dl_oneline_note: "Linux, macOS, Termux — atau Windows di PowerShell (tanpa WSL, tanpa admin). Lalu:",
   nav_models: "Model",
@@ -150,7 +150,7 @@ id: {
   d_c2: "Alur kerja yang rusak memperbaiki dirinya sendiri — tanpa campur tangan manusia.",
   lang: "Bahasa Indonesia",
   nav_features: "Fitur", nav_how: "Cara kerja", nav_video: "Video",
-  nav_faq: "FAQ", nav_docs: "Dokumentasi", nav_start: "Mulai sekarang", nav_vs: "vs. kompetitor", cmp_text: "Perbandingan langsung: OpenAmer versus ChatGPT, Claude, Cursor dan Devin — poin demi poin.", cmp_btn: "Lihat OpenAmer vs. kompetitor",
+  nav_faq: "FAQ", nav_docs: "Dokumentasi", nav_start: "Mulai sekarang", nav_vs: "vs. kompetitor", wis_badge: "BARU", wis_title: "Sistem imun alur kerja — otomasi UI yang memperbaiki dirinya sendiri", wis_text: "Ketika antarmuka berubah dan alur rusak, OpenAmer menemukan penyebabnya dan memperbaiki alurnya sendiri — tanpa campur tangan manusia.", wis_btn: "Lihat di repositori" cmp_text: "Perbandingan langsung: OpenAmer versus ChatGPT, Claude, Cursor dan Devin — poin demi poin.", cmp_btn: "Lihat OpenAmer vs. kompetitor",
   badge: "Era baru asisten digital",
   t1: "Asisten AI", t2: "pribadimu", t3: "— lokal, privat, jujur.",
   sub: "OpenAmer berjalan langsung di komputermu. Lebih dari 120 alat untuk terminal, browser, berkas, dan email — datamu tetap padamu. Tanpa kewajiban cloud. Tanpa kompromi.",
@@ -211,7 +211,7 @@ id: {
   rights: "© 2026 OpenAmer · Swiss",
   folge: "Ikuti OpenAmer", folge_sub: "Jadilah bagian dari perjalanan."
 },
-hi: {
+hi
   dl_oneline: "एक पंक्ति में इंस्टॉल",
   dl_oneline_note: "Linux, macOS, Termux — या PowerShell में Windows (WSL नहीं, एडमिन नहीं)। फिर:",
   nav_models: "मॉडल",
@@ -256,7 +256,7 @@ hi: {
   d_c2: "टूटा हुआ वर्कफ़्लो खुद ठीक हो जाता है — बिना किसी मानव हस्तक्षेप के।",
   lang: "हिन्दी",
   nav_features: "विशेषताएँ", nav_how: "यह कैसे काम करता है", nav_video: "वीडियो",
-  nav_faq: "FAQ", nav_docs: "दस्तावेज़", nav_start: "अभी शुरू करें", nav_vs: "प्रतिस्पर्धा से तुलना", cmp_text: "सीधी तुलना: OpenAmer बनाम ChatGPT, Claude, Cursor और Devin — बिंदु दर बिंदु।", cmp_btn: "OpenAmer की तुलना प्रतिस्पर्धा से देखें",
+  nav_faq: "FAQ", nav_docs: "दस्तावेज़", nav_start: "अभी शुरू करें", nav_vs: "प्रतिस्पर्धा से तुलना", wis_badge: "नया", wis_title: "वर्कफ़्लो इम्यून सिस्टम — स्वयं को ठीक करने वाला UI ऑटोमेशन", wis_text: "जब इंटरफ़ेस बदलता है और वर्कफ़्लो टूटता है, OpenAmer कारण ढूँढकर वर्कफ़्लो को स्वयं ठीक कर देता है — बिना किसी मानवीय हस्तक्षेप के।", wis_btn: "रिपॉज़िटरी में देखें" cmp_text: "सीधी तुलना: OpenAmer बनाम ChatGPT, Claude, Cursor और Devin — बिंदु दर बिंदु।", cmp_btn: "OpenAmer की तुलना प्रतिस्पर्धा से देखें",
   badge: "डिजिटल सहायकों का नया युग",
   t1: "आपका व्यक्तिगत", t2: "AI सहायक", t3: "— लोकल, निजी, ईमानदार।",
   sub: "OpenAmer सीधे आपके कंप्यूटर पर चलता है। टर्मिनल, ब्राउज़र, फ़ाइलों और ईमेल के लिए 120+ टूल — आपका डेटा आपके पास रहता है। क्लाउड की बाध्यता नहीं। कोई समझौता नहीं।",
@@ -317,7 +317,7 @@ hi: {
   rights: "© 2026 OpenAmer · स्विट्ज़रलैंड",
   folge: "OpenAmer को फ़ॉलो करें", folge_sub: "इस सफ़़र का हिस्सा बनें।"
 },
-ja: {
+ja
   dl_oneline: "1 行でインストール",
   dl_oneline_note: "Linux、macOS、Termux — または PowerShell で Windows 版（WSL 不要、管理者権限不要）。その後：",
   nav_models: "モデル",
@@ -362,7 +362,7 @@ ja: {
   d_c2: "壊れたワークフローが自動で修復 — 人の介入なしに。",
   lang: "日本語",
   nav_features: "機能", nav_how: "仕組み", nav_video: "動画",
-  nav_faq: "FAQ", nav_docs: "ドキュメント", nav_start: "今すぐ始める", nav_vs: "他社比較", cmp_text: "直接比較：OpenAmer と ChatGPT・Claude・Cursor・Devin — 項目ごとに比較。", cmp_btn: "競合との比較を見る",
+  nav_faq: "FAQ", nav_docs: "ドキュメント", nav_start: "今すぐ始める", nav_vs: "他社比較", wis_badge: "新機能", wis_title: "ワークフロー免疫システム — 自ら修復する UI 自動化", wis_text: "画面が変わりワークフローが壊れると、OpenAmer は原因を特定し、人手を介さずに自ら修復します。", wis_btn: "リポジトリで見る" cmp_text: "直接比較：OpenAmer と ChatGPT・Claude・Cursor・Devin — 項目ごとに比較。", cmp_btn: "競合との比較を見る",
   badge: "デジタルアシスタントの新時代",
   t1: "あなた専用の", t2: "AI アシスタント", t3: " — ローカル、プライベート、誠実。",
   sub: "OpenAmer はあなたのパソコンで直接動きます。ターミナル、ブラウザ、ファイル、メールのための 120 以上のツール — データはあなたの手元に。クラウド必須ではありません。妥協もありません。",

@@ -1,6 +1,6 @@
 /* OpenAmer i18n — Teil 1: DE, EN, ES, FR, IT, PT */
 window.I18N = {
-de: {
+de
   dl_oneline: "Installation in einer Zeile",
   dl_oneline_note: "Linux, macOS, Termux — bzw. Windows in PowerShell (ohne WSL, ohne Admin). Danach:",
   mdl_state_live: "Live",
@@ -48,7 +48,7 @@ de: {
   chat_hint: "Der Chat läuft auf Hugging Face und braucht beim ersten Öffnen einige Sekunden. Wenn er hier nicht erscheint, hilft der direkte Link.",
   chat_open: "Chat in neuem Tab öffnen", chat_space: "Quellcode auf Hugging Face",
   lang: "Deutsch",
-  nav_features: "Funktionen", nav_how: "So funktioniert's", nav_video: "Video", nav_faq: "FAQ", nav_docs: "Dokumentation", nav_start: "Jetzt starten", nav_vs: "vs. Konkurrenz", cmp_text: "Der direkte Vergleich: OpenAmer gegen ChatGPT, Claude, Cursor und Devin — Punkt für Punkt.", cmp_btn: "OpenAmer vs. Konkurrenz ansehen",
+  nav_features: "Funktionen", nav_how: "So funktioniert's", nav_video: "Video", nav_faq: "FAQ", nav_docs: "Dokumentation", nav_start: "Jetzt starten", nav_vs: "vs. Konkurrenz", wis_badge: "NEU", wis_title: "Workflow-Immunsystem — UI-Automatisierung, die sich selbst repariert", wis_text: "Wenn sich eine Oberfläche ändert und ein Ablauf bricht, findet OpenAmer die Ursache und repariert den Ablauf selbst — ohne Eingriff eines Menschen.", wis_btn: "Im Repository ansehen" cmp_text: "Der direkte Vergleich: OpenAmer gegen ChatGPT, Claude, Cursor und Devin — Punkt für Punkt.", cmp_btn: "OpenAmer vs. Konkurrenz ansehen",
   badge: "Neue Ära der digitalen Assistenten",
   t1: "Dein persönlicher", t2: "KI-Assistent", t3: "— lokal, privat, ehrlich.",
   sub: "OpenAmer läuft direkt auf deinem Computer. Über 120 Werkzeuge für Terminal, Browser, Dateien und E-Mail — deine Daten bleiben bei dir. Keine Cloud-Pflicht. Keine Kompromisse.",
@@ -83,7 +83,7 @@ de: {
   foot_product: "Produkt", foot_res: "Ressourcen", foot_legal: "Rechtliches", rights: "© 2026 OpenAmer · Schweiz",
   folge: "Folge OpenAmer", folge_sub: "Werde Teil der Reise."
 },
-en: {
+en
   dl_oneline: "Install in one line",
   dl_oneline_note: "Linux, macOS, Termux — or Windows in PowerShell (no WSL, no admin). Then:",
   mdl_state_live: "Live",
@@ -131,7 +131,7 @@ en: {
   chat_hint: "The chat runs on Hugging Face and needs a few seconds on first open. If it does not appear here, use the direct link.",
   chat_open: "Open chat in a new tab", chat_space: "Source on Hugging Face",
   lang: "English",
-  nav_features: "Features", nav_how: "How it works", nav_video: "Video", nav_faq: "FAQ", nav_docs: "Documentation", nav_start: "Get started", nav_vs: "vs. Competition", cmp_text: "The head-to-head comparison: OpenAmer against ChatGPT, Claude, Cursor and Devin — point by point.", cmp_btn: "See OpenAmer vs. the competition",
+  nav_features: "Features", nav_how: "How it works", nav_video: "Video", nav_faq: "FAQ", nav_docs: "Documentation", nav_start: "Get started", nav_vs: "vs. Competition", wis_badge: "NEW", wis_title: "Workflow Immune System — UI automation that heals itself", wis_text: "When an interface changes and a workflow breaks, OpenAmer finds the root cause and repairs the workflow itself — with no human intervention.", wis_btn: "View in the repository" cmp_text: "The head-to-head comparison: OpenAmer against ChatGPT, Claude, Cursor and Devin — point by point.", cmp_btn: "See OpenAmer vs. the competition",
   badge: "A new era of digital assistants",
   t1: "Your personal", t2: "AI assistant", t3: "— local, private, honest.",
   sub: "OpenAmer runs directly on your computer. Over 120 tools for terminal, browser, files and email — your data stays with you. No cloud required. No compromises.",
@@ -166,7 +166,7 @@ en: {
   foot_product: "Product", foot_res: "Resources", foot_legal: "Legal", rights: "© 2026 OpenAmer · Switzerland",
   folge: "Follow OpenAmer", folge_sub: "Join the journey."
 },
-es: {
+es
   dl_oneline: "Instalación en una línea",
   dl_oneline_note: "Linux, macOS, Termux — o Windows en PowerShell (sin WSL, sin admin). Después:",
   nav_models: "Modelos",
@@ -213,7 +213,7 @@ es: {
   chat_hint: "El chat funciona en Hugging Face y tarda unos segundos la primera vez. Si no aparece aquí, usa el enlace directo.",
   chat_open: "Abrir el chat en otra pestaña", chat_space: "Código en Hugging Face",
   lang: "Español",
-  nav_features: "Funciones", nav_how: "Cómo funciona", nav_video: "Vídeo", nav_faq: "FAQ", nav_docs: "Documentación", nav_start: "Empezar", nav_vs: "vs. competencia", cmp_text: "La comparación directa: OpenAmer frente a ChatGPT, Claude, Cursor y Devin — punto por punto.", cmp_btn: "Ver OpenAmer vs. la competencia",
+  nav_features: "Funciones", nav_how: "Cómo funciona", nav_video: "Vídeo", nav_faq: "FAQ", nav_docs: "Documentación", nav_start: "Empezar", nav_vs: "vs. competencia", wis_badge: "NUEVO", wis_title: "Sistema inmunitario de flujos — automatización de UI que se repara a sí misma", wis_text: "Cuando una interfaz cambia y un flujo se rompe, OpenAmer encuentra la causa y repara el flujo por sí mismo — sin intervención humana.", wis_btn: "Ver en el repositorio" cmp_text: "La comparación directa: OpenAmer frente a ChatGPT, Claude, Cursor y Devin — punto por punto.", cmp_btn: "Ver OpenAmer vs. la competencia",
   badge: "Una nueva era de asistentes digitales",
   t1: "Tu asistente", t2: "de IA", t3: "— local, privado, honesto.",
   sub: "OpenAmer se ejecuta directamente en tu ordenador. Más de 120 herramientas para terminal, navegador, archivos y correo — tus datos se quedan contigo. Sin nube obligatoria. Sin concesiones.",
@@ -248,7 +248,7 @@ es: {
   foot_product: "Producto", foot_res: "Recursos", foot_legal: "Legal", rights: "© 2026 OpenAmer · Suiza",
   folge: "Sigue OpenAmer", folge_sub: "Forma parte del viaje."
 },
-fr: {
+fr
   dl_oneline: "Installation en une ligne",
   dl_oneline_note: "Linux, macOS, Termux — ou Windows dans PowerShell (sans WSL, sans admin). Ensuite :",
   nav_models: "Modèles",
@@ -295,7 +295,7 @@ fr: {
   chat_hint: "Le chat tourne sur Hugging Face et demande quelques secondes au premier chargement. S'il n'apparaît pas ici, utilisez le lien direct.",
   chat_open: "Ouvrir le chat dans un onglet", chat_space: "Code source sur Hugging Face",
   lang: "Français",
-  nav_features: "Fonctions", nav_how: "Comment ça marche", nav_video: "Vidéo", nav_faq: "FAQ", nav_docs: "Documentation", nav_start: "Commencer", nav_vs: "vs. concurrence", cmp_text: "La comparaison directe : OpenAmer face à ChatGPT, Claude, Cursor et Devin — point par point.", cmp_btn: "Voir OpenAmer vs. la concurrence",
+  nav_features: "Fonctions", nav_how: "Comment ça marche", nav_video: "Vidéo", nav_faq: "FAQ", nav_docs: "Documentation", nav_start: "Commencer", nav_vs: "vs. concurrence", wis_badge: "NOUVEAU", wis_title: "Système immunitaire des workflows — une automatisation d'interface qui se répare elle-même", wis_text: "Quand une interface change et qu'un flux casse, OpenAmer trouve la cause et répare le flux lui-même — sans intervention humaine.", wis_btn: "Voir dans le dépôt" cmp_text: "La comparaison directe : OpenAmer face à ChatGPT, Claude, Cursor et Devin — point par point.", cmp_btn: "Voir OpenAmer vs. la concurrence",
   badge: "Une nouvelle ère des assistants numériques",
   t1: "Votre assistant", t2: "IA personnel", t3: "— local, privé, honnête.",
   sub: "OpenAmer fonctionne directement sur votre ordinateur. Plus de 120 outils pour le terminal, le navigateur, les fichiers et l'e-mail — vos données restent chez vous. Sans cloud obligatoire. Sans compromis.",
@@ -330,7 +330,7 @@ fr: {
   foot_product: "Produit", foot_res: "Ressources", foot_legal: "Mentions légales", rights: "© 2026 OpenAmer · Suisse",
   folge: "Suivez OpenAmer", folge_sub: "Rejoignez l'aventure."
 },
-it: {
+it
   dl_oneline: "Installazione in una riga",
   dl_oneline_note: "Linux, macOS, Termux — o Windows in PowerShell (senza WSL, senza admin). Poi:",
   nav_models: "Modelli",
@@ -377,7 +377,7 @@ it: {
   chat_hint: "La chat gira su Hugging Face e richiede qualche secondo al primo avvio. Se non appare qui, usa il link diretto.",
   chat_open: "Apri la chat in una nuova scheda", chat_space: "Codice su Hugging Face",
   lang: "Italiano",
-  nav_features: "Funzioni", nav_how: "Come funziona", nav_video: "Video", nav_faq: "FAQ", nav_docs: "Documentazione", nav_start: "Inizia", nav_vs: "vs. concorrenza", cmp_text: "Il confronto diretto: OpenAmer contro ChatGPT, Claude, Cursor e Devin — punto per punto.", cmp_btn: "Vedi OpenAmer vs. la concorrenza",
+  nav_features: "Funzioni", nav_how: "Come funziona", nav_video: "Video", nav_faq: "FAQ", nav_docs: "Documentazione", nav_start: "Inizia", nav_vs: "vs. concorrenza", wis_badge: "NUOVO", wis_title: "Sistema immunitario dei workflow — automazione UI che si ripara da sola", wis_text: "Quando un'interfaccia cambia e un flusso si rompe, OpenAmer trova la causa e ripara il flusso da solo — senza intervento umano.", wis_btn: "Vedi nel repository" cmp_text: "Il confronto diretto: OpenAmer contro ChatGPT, Claude, Cursor e Devin — punto per punto.", cmp_btn: "Vedi OpenAmer vs. la concorrenza",
   badge: "Una nuova era degli assistenti digitali",
   t1: "Il tuo assistente", t2: "IA", t3: "— locale, privato, onesto.",
   sub: "OpenAmer funziona direttamente sul tuo computer. Oltre 120 strumenti per terminale, browser, file ed email — i tuoi dati restano con te. Nessun cloud obbligatorio. Nessun compromesso.",
@@ -412,7 +412,7 @@ it: {
   foot_product: "Prodotto", foot_res: "Risorse", foot_legal: "Note legali", rights: "© 2026 OpenAmer · Svizzera",
   folge: "Segui OpenAmer", folge_sub: "Entra nel viaggio."
 },
-pt: {
+pt
   dl_oneline: "Instalação em uma linha",
   dl_oneline_note: "Linux, macOS, Termux — ou Windows no PowerShell (sem WSL, sem admin). Depois:",
   nav_models: "Modelos",
@@ -459,7 +459,7 @@ pt: {
   chat_hint: "O chat corre no Hugging Face e demora alguns segundos na primeira abertura. Se não aparecer aqui, usa o link direto.",
   chat_open: "Abrir o chat noutro separador", chat_space: "Código no Hugging Face",
   lang: "Português",
-  nav_features: "Funções", nav_how: "Como funciona", nav_video: "Vídeo", nav_faq: "FAQ", nav_docs: "Documentação", nav_start: "Começar", nav_vs: "vs. concorrência", cmp_text: "A comparação direta: OpenAmer contra ChatGPT, Claude, Cursor e Devin — ponto por ponto.", cmp_btn: "Ver OpenAmer vs. a concorrência",
+  nav_features: "Funções", nav_how: "Como funciona", nav_video: "Vídeo", nav_faq: "FAQ", nav_docs: "Documentação", nav_start: "Começar", nav_vs: "vs. concorrência", wis_badge: "NOVO", wis_title: "Sistema imunitário de fluxos — automação de UI que se repara sozinha", wis_text: "Quando uma interface muda e um fluxo quebra, o OpenAmer encontra a causa e repara o fluxo sozinho — sem intervenção humana.", wis_btn: "Ver no repositório" cmp_text: "A comparação direta: OpenAmer contra ChatGPT, Claude, Cursor e Devin — ponto por ponto.", cmp_btn: "Ver OpenAmer vs. a concorrência",
   badge: "Uma nova era de assistentes digitais",
   t1: "O teu assistente", t2: "de IA", t3: "— local, privado, honesto.",
   sub: "O OpenAmer corre diretamente no teu computador. Mais de 120 ferramentas para terminal, navegador, ficheiros e email — os teus dados ficam contigo. Sem cloud obrigatória. Sem compromissos.",

@@ -1,6 +1,6 @@
 /* OpenAmer i18n — Teil 2: RU, AR, ZH, TR, BS, SQ */
 window.I18N2 = {
-ru: {
+ru
   dl_oneline: "Установка одной строкой",
   dl_oneline_note: "Linux, macOS, Termux — или Windows в PowerShell (без WSL, без прав админа). Затем:",
   nav_models: "Модели",
@@ -43,7 +43,7 @@ ru: {
   dl_note: "Версия 1.3.3 · 616 КБ · Android 7.0+",
   d_eyebrow: "В действии", d_title: "Посмотри, как он работает", d_sub: "Две реальные записи экрана из работы — без макетов и обработки.", d_c1: "Управляет окном, по которому ты не кликал — твой курсор не сдвинулся ни на пиксель.", d_c2: "Сломанный процесс чинит себя сам — без участия человека.",
   lang: "Русский", rtl: false,
-  nav_features: "Функции", nav_how: "Как работает", nav_video: "Видео", nav_faq: "FAQ", nav_docs: "Документация", nav_start: "Начать", nav_vs: "против конкурентов", cmp_text: "Прямое сравнение: OpenAmer против ChatGPT, Claude, Cursor и Devin — по пунктам.", cmp_btn: "Сравнить с конкурентами",
+  nav_features: "Функции", nav_how: "Как работает", nav_video: "Видео", nav_faq: "FAQ", nav_docs: "Документация", nav_start: "Начать", nav_vs: "против конкурентов", wis_badge: "НОВОЕ", wis_title: "Иммунная система воркфлоу — UI-автоматизация, которая чинит себя сама", wis_text: "Когда интерфейс меняется и сценарий ломается, OpenAmer находит причину и сам исправляет сценарий — без участия человека.", wis_btn: "Смотреть в репозитории" cmp_text: "Прямое сравнение: OpenAmer против ChatGPT, Claude, Cursor и Devin — по пунктам.", cmp_btn: "Сравнить с конкурентами",
   badge: "Новая эра цифровых ассистентов",
   t1: "Твой личный", t2: "ИИ-ассистент", t3: "— локально, приватно, честно.",
   sub: "OpenAmer работает прямо на твоём компьютере. Более 120 инструментов для терминала, браузера, файлов и почты — данные остаются у тебя. Облако не обязательно. Без компромиссов.",
@@ -78,7 +78,7 @@ ru: {
   foot_product: "Продукт", foot_res: "Ресурсы", foot_legal: "Правовая информация", rights: "© 2026 OpenAmer · Швейцария",
   folge: "Следи за OpenAmer", folge_sub: "Стань частью пути."
 },
-ar: {
+ar
   dl_oneline: "تثبيت بسطر واحد",
   dl_oneline_note: "لينكس أو macOS أو Termux — أو ويندوز عبر PowerShell (بدون WSL وبدون صلاحيات مدير). ثم:",
   nav_models: "النماذج",
@@ -121,7 +121,7 @@ ar: {
   dl_note: "الإصدار 1.3.3 · 616 كيلوبايت · Android 7.0+",
   d_eyebrow: "قيد التنفيذ", d_title: "شاهده أثناء العمل", d_sub: "تسجيلان حقيقيان للشاشة أثناء العمل — بلا نماذج ولا تعديل.", d_c1: "يتحكم في نافذة لم تنقر عليها أبدًا — مؤشرك لا يتحرك ولو بكسل.", d_c2: "سير عمل معطّل يصلح نفسه — دون تدخل بشري.",
   lang: "العربية", rtl: true,
-  nav_features: "المزايا", nav_how: "كيف يعمل", nav_video: "فيديو", nav_faq: "الأسئلة", nav_docs: "التوثيق", nav_start: "ابدأ الآن", nav_vs: "مقابل المنافسين", cmp_text: "مقارنة مباشرة: OpenAmer مقابل ChatGPT وClaude وCursor وDevin — نقطة بنقطة.", cmp_btn: "شاهد OpenAmer مقابل المنافسين",
+  nav_features: "المزايا", nav_how: "كيف يعمل", nav_video: "فيديو", nav_faq: "الأسئلة", nav_docs: "التوثيق", nav_start: "ابدأ الآن", nav_vs: "مقابل المنافسين", wis_badge: "جديد", wis_title: "نظام مناعي لسير العمل — أتمتة واجهات تُصلح نفسها بنفسها", wis_text: "عندما تتغير الواجهة ويتعطل سير العمل، يجد OpenAmer السبب ويصلح سير العمل بنفسه — دون تدخل بشري.", wis_btn: "اعرضه في المستودع" cmp_text: "مقارنة مباشرة: OpenAmer مقابل ChatGPT وClaude وCursor وDevin — نقطة بنقطة.", cmp_btn: "شاهد OpenAmer مقابل المنافسين",
   badge: "عصر جديد للمساعدين الرقميين",
   t1: "مساعدك الشخصي", t2: "الذكي", t3: "— محلي، خاص، صادق.",
   sub: "يعمل OpenAmer مباشرة على حاسوبك. أكثر من 120 أداة للطرفية والمتصفح والملفات والبريد — بياناتك تبقى معك. بدون سحابة إلزامية. بدون تنازلات.",
@@ -156,7 +156,7 @@ ar: {
   foot_product: "المنتج", foot_res: "الموارد", foot_legal: "قانوني", rights: "© 2026 OpenAmer · سويسرا",
   folge: "تابع OpenAmer", folge_sub: "كن جزءًا من الرحلة."
 },
-zh: {
+zh
   dl_oneline: "一行安装",
   dl_oneline_note: "Linux、macOS、Termux —— 或在 PowerShell 中安装 Windows 版（无需 WSL，无需管理员权限）。然后：",
   nav_models: "模型",
@@ -199,7 +199,7 @@ zh: {
   dl_note: "版本 1.3.3 · 616 KB · Android 7.0+",
   d_eyebrow: "实际运行", d_title: "看它如何工作", d_sub: "两段真实运行录屏——不是效果图，也没有后期处理。", d_c1: "操作你从未点击过的窗口——你的鼠标指针移动 0 像素。", d_c2: "损坏的流程会自行修复——无需人工干预。",
   lang: "中文", rtl: false,
-  nav_features: "功能", nav_how: "如何使用", nav_video: "视频", nav_faq: "常见问题", nav_docs: "文档", nav_start: "立即开始", nav_vs: "对比竞品", cmp_text: "直接对比：OpenAmer 与 ChatGPT、Claude、Cursor 和 Devin — 逐项比较。", cmp_btn: "查看与竞品的对比",
+  nav_features: "功能", nav_how: "如何使用", nav_video: "视频", nav_faq: "常见问题", nav_docs: "文档", nav_start: "立即开始", nav_vs: "对比竞品", wis_badge: "新功能", wis_title: "工作流免疫系统 — 能自我修复的界面自动化", wis_text: "当界面变化、流程中断时，OpenAmer 会找到根本原因并自行修复流程 — 无需人工干预。", wis_btn: "在仓库中查看" cmp_text: "直接对比：OpenAmer 与 ChatGPT、Claude、Cursor 和 Devin — 逐项比较。", cmp_btn: "查看与竞品的对比",
   badge: "数字助手的新时代",
   t1: "你的私人", t2: "AI 助手", t3: "——本地、私密、诚实。",
   sub: "OpenAmer 直接运行在你的电脑上。超过 120 种工具，涵盖终端、浏览器、文件与邮件——你的数据留在你这里。无需云端。绝不妥协。",
@@ -234,7 +234,7 @@ zh: {
   foot_product: "产品", foot_res: "资源", foot_legal: "法律", rights: "© 2026 OpenAmer · 瑞士",
   folge: "关注 OpenAmer", folge_sub: "加入这段旅程。"
 },
-tr: {
+tr
   dl_oneline: "Tek satırda kurulum",
   dl_oneline_note: "Linux, macOS, Termux — veya PowerShell'de Windows (WSL yok, yönetici yok). Sonra:",
   nav_models: "Modeller",
@@ -277,7 +277,7 @@ tr: {
   dl_note: "Sürüm 1.3.3 · 616 KB · Android 7.0+",
   d_eyebrow: "İş başında", d_title: "Çalışırken izle", d_sub: "Çalışırken alınmış iki gerçek ekran kaydı — mockup yok, rötuş yok.", d_c1: "Hiç tıklamadığın bir pencereyi yönetir — kendi imlecin 0 piksel oynar.", d_c2: "Bozuk bir iş akışı kendini onarır — insan eli değmeden.",
   lang: "Türkçe", rtl: false,
-  nav_features: "Özellikler", nav_how: "Nasıl çalışır", nav_video: "Video", nav_faq: "SSS", nav_docs: "Dokümantasyon", nav_start: "Başla", nav_vs: "rakiplere karşı", cmp_text: "Doğrudan karşılaştırma: OpenAmer, ChatGPT, Claude, Cursor ve Devin karşısında — madde madde.", cmp_btn: "OpenAmer'ı rakiplerle karşılaştır",
+  nav_features: "Özellikler", nav_how: "Nasıl çalışır", nav_video: "Video", nav_faq: "SSS", nav_docs: "Dokümantasyon", nav_start: "Başla", nav_vs: "rakiplere karşı", wis_badge: "YENİ", wis_title: "İş akışı bağışıklık sistemi — kendini onaran arayüz otomasyonu", wis_text: "Bir arayüz değişip akış bozulduğunda OpenAmer nedeni bulur ve akışı kendisi onarır — insan müdahalesi olmadan.", wis_btn: "Depoda görüntüle" cmp_text: "Doğrudan karşılaştırma: OpenAmer, ChatGPT, Claude, Cursor ve Devin karşısında — madde madde.", cmp_btn: "OpenAmer'ı rakiplerle karşılaştır",
   badge: "Dijital asistanlarda yeni bir dönem",
   t1: "Kişisel", t2: "yapay zekâ asistanın", t3: "— yerel, gizli, dürüst.",
   sub: "OpenAmer doğrudan bilgisayarında çalışır. Terminal, tarayıcı, dosyalar ve e-posta için 120'den fazla araç — verilerin sende kalır. Bulut zorunlu değil. Taviz yok.",
@@ -312,7 +312,7 @@ tr: {
   foot_product: "Ürün", foot_res: "Kaynaklar", foot_legal: "Yasal", rights: "© 2026 OpenAmer · İsviçre",
   folge: "OpenAmer'i takip et", folge_sub: "Yolculuğun parçası ol."
 },
-bs: {
+bs
   dl_oneline: "Instalacija u jednoj liniji",
   dl_oneline_note: "Linux, macOS, Termux — ili Windows u PowerShellu (bez WSL, bez admina). Zatim:",
   nav_models: "Modeli",
@@ -355,7 +355,7 @@ bs: {
   dl_note: "Verzija 1.3.3 · 616 KB · Android 7.0+",
   d_eyebrow: "U akciji", d_title: "Vidi ga na djelu", d_sub: "Dvije stvarne snimke ekrana iz rada — bez mockupova i bez dorade.", d_c1: "Upravlja prozorom koji nikad nisi kliknuo — tvoj pokazivač se pomjeri 0 px.", d_c2: "Pokvaren tok se sam popravi — bez ljudske ruke.",
   lang: "Bosanski", rtl: false,
-  nav_features: "Funkcije", nav_how: "Kako radi", nav_video: "Video", nav_faq: "Pitanja", nav_docs: "Dokumentacija", nav_start: "Počni", nav_vs: "protiv konkurencije", cmp_text: "Direktno poređenje: OpenAmer protiv ChatGPT, Claude, Cursor i Devin — tačku po tačku.", cmp_btn: "Vidi OpenAmer protiv konkurencije",
+  nav_features: "Funkcije", nav_how: "Kako radi", nav_video: "Video", nav_faq: "Pitanja", nav_docs: "Dokumentacija", nav_start: "Počni", nav_vs: "protiv konkurencije", wis_badge: "NOVO", wis_title: "Imuni sistem za tokove rada — UI automatizacija koja sama sebe popravlja", wis_text: "Kada se interfejs promijeni i tok se pokvari, OpenAmer pronađe uzrok i sam popravi tok — bez ljudskog uplitanja.", wis_btn: "Pogledaj u repozitoriju" cmp_text: "Direktno poređenje: OpenAmer protiv ChatGPT, Claude, Cursor i Devin — tačku po tačku.", cmp_btn: "Vidi OpenAmer protiv konkurencije",
   badge: "Nova era digitalnih asistenata",
   t1: "Tvoj lični", t2: "AI asistent", t3: "— lokalno, privatno, iskreno.",
   sub: "OpenAmer radi direktno na tvom računaru. Preko 120 alata za terminal, preglednik, datoteke i e-poštu — tvoji podaci ostaju kod tebe. Bez obaveznog oblaka. Bez kompromisa.",
@@ -390,7 +390,7 @@ bs: {
   foot_product: "Proizvod", foot_res: "Resursi", foot_legal: "Pravno", rights: "© 2026 OpenAmer · Švicarska",
   folge: "Prati OpenAmer", folge_sub: "Postani dio putovanja."
 },
-sq: {
+sq
   dl_oneline: "Instalim në një rresht",
   dl_oneline_note: "Linux, macOS, Termux — ose Windows në PowerShell (pa WSL, pa admin). Më pas:",
   nav_models: "Modelet",
@@ -433,7 +433,7 @@ sq: {
   dl_note: "Versioni 1.3.3 · 616 KB · Android 7.0+",
   d_eyebrow: "Në veprim", d_title: "Shikoje duke punuar", d_sub: "Dy regjistrime reale të ekranit gjatë punës — pa mockup, pa përpunim.", d_c1: "Drejton një dritare ku nuk ke klikuar kurrë — treguesi yt nuk lëviz as një piksel.", d_c2: "Një rrjedhë e prishur riparohet vetë — pa dorë njerëzore.",
   lang: "Shqip", rtl: false,
-  nav_features: "Funksionet", nav_how: "Si funksionon", nav_video: "Video", nav_faq: "Pyetje", nav_docs: "Dokumentacioni", nav_start: "Fillo", nav_vs: "kundër konkurrencës", cmp_text: "Krahasimi i drejtpërdrejtë: OpenAmer kundër ChatGPT, Claude, Cursor dhe Devin — pikë për pikë.", cmp_btn: "Shiko OpenAmer kundër konkurrencës",
+  nav_features: "Funksionet", nav_how: "Si funksionon", nav_video: "Video", nav_faq: "Pyetje", nav_docs: "Dokumentacioni", nav_start: "Fillo", nav_vs: "kundër konkurrencës", wis_badge: "I RI", wis_title: "Sistemi imunitar i rrjedhave — automatizim UI që rregullohet vetë", wis_text: "Kur ndërfaqja ndryshon dhe rrjedha prishet, OpenAmer gjen shkakun dhe e rregullon vetë rrjedhën — pa ndërhyrje njerëzore.", wis_btn: "Shiko në repository" cmp_text: "Krahasimi i drejtpërdrejtë: OpenAmer kundër ChatGPT, Claude, Cursor dhe Devin — pikë për pikë.", cmp_btn: "Shiko OpenAmer kundër konkurrencës",
   badge: "Një epokë e re e asistentëve digjitalë",
   t1: "Asistenti yt", t2: "personal me AI", t3: "— lokal, privat, i sinqertë.",
   sub: "OpenAmer punon direkt në kompjuterin tënd. Mbi 120 mjete për terminal, shfletues, skedarë dhe email — të dhënat mbeten te ti. Pa cloud të detyrueshëm. Pa kompromis.",
