@@ -763,3 +763,67 @@ header[id] {
 .wis-band .btn { white-space: nowrap; }
 .wis-band { flex-direction: column; align-items: stretch; text-align: left; padding: 22px; }
 .wis-band .btn { width: 100%; }
+
+
+/* ============================================================
+   Mobile-Haertung 06.12.2026
+   Gemessen: android.html lief bei 390 px um 167 px ueber das Bild,
+   installation/kontext/geraetepass um 21-36 px (Tabellen), index bei
+   1024 px um 225 px (.nav-cta mit 185 Sprachoptionen). Unter 900 px
+   verschwand die Navigation ersatzlos - es gab kein Mobilmenue.
+   ============================================================ */
+
+/* 1. Sprache: 185 Optionen sprengen sonst die Navigationszeile */
+.nav-cta .lang-sel { max-width: 120px; flex-shrink: 0; }
+
+/* 2. Navigation: statt Ausblenden eine waagerecht scrollbare Leiste.
+   Ersetzt die Regel `@media (max-width:900px){ .nav-links{display:none} }`,
+   weil sie ohne Ersatz die halbe Seite unerreichbar machte. */
+@media (max-width: 1150px) {
+  .nav-inner { flex-wrap: wrap; gap: 10px 14px; }
+  .nav-links {
+    display: flex;
+    order: 3;
+    width: 100%;
+    gap: 18px;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    padding-bottom: 4px;
+  }
+  .nav-links::-webkit-scrollbar { display: none; }
+  .nav-links a { white-space: nowrap; font-size: 14px; padding: 4px 0; }
+  .nav-cta { margin-left: auto; }
+}
+
+/* 3. Nichts darf breiter als das Geraet werden */
+img, video, iframe, svg { max-width: 100%; }
+table { max-width: 100%; }
+
+/* 4. Codebloecke (Installationsbefehle) bleiben unverfaelscht,
+   scrollen aber innerhalb ihres eigenen Kastens statt die Seite zu ziehen */
+pre, code, kbd, samp { max-width: 100%; overflow-x: auto; }
+
+/* Modellkasten: bei 768 px standen Text und Aktionen noch nebeneinander (7 px Ueberlauf) */
+@media (max-width: 900px) {
+  .model-box { flex-direction: column; align-items: stretch; }
+  .model-actions { width: 100%; align-items: stretch; }
+}
+
+/* 5. Tabellen auf dem Telefon scrollbar machen (display:block nimmt der
+   Tabelle die Mindestbreite, die sie sonst nicht unterschreiten kann) */
+@media (max-width: 760px) {
+  table { display: block; overflow-x: auto; white-space: nowrap; -webkit-overflow-scrolling: touch; }
+  th, td { padding: 9px 11px; }
+  pre { font-size: 12.5px; }
+  /* Modellkarten: Aktionen untereinander statt neben dem Text */
+  .model-box { flex-direction: column; align-items: stretch; }
+  .model-actions { width: 100%; align-items: stretch; }
+}
+
+/* Lesbarkeit auf dem Telefon: 10,5-11,5 px sind zu klein (gemessen 06.12.2026) */
+@media (max-width: 760px) {
+  .banner-platforms, .wis-badge, .tier-state, .dl-meta, .run-size, .eyebrow, .run-row code {
+    font-size: 12px;
+  }
+}

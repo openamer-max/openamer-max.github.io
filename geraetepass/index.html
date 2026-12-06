@@ -92,6 +92,16 @@
     .hw{padding:18px}
     h1{max-width:none}
   }
+
+    /* geraetepass-mobil: die Tabelle ist breiter als ein Telefon (gemessen 402 px bei 390 px) */
+    table { display: block; overflow-x: auto; white-space: nowrap; max-width: 100%; }
+    @media (max-width: 760px) { body { padding-left: 14px; padding-right: 14px; } }
+
+    /* geraetepass-lesbar: 10,5-11,5 px auf dem Telefon zu klein */
+    @media (max-width: 760px) {
+      .k, th, .marke { font-size: 12px; }
+      header { padding-top: 24px; padding-bottom: 18px; }
+    }
 </style>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="OpenAmer">
