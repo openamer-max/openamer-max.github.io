@@ -1,220 +1,239 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="de" dir="ltr">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>OpenAmer Consulting — AI agent pipelines in 48 hours</title>
-<meta name="description" content="Fixed-price AI agent consulting: Quick Audit €499, Pipeline Build €1,999, Full Stack €4,999. Built on the open-source OpenAmer agent, delivered in 48 hours.">
-<link rel="canonical" href="https://openamer.com/consulting.html">
-<meta name="theme-color" content="#050b14" media="(prefers-color-scheme: dark)">
-<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<title>Consulting &amp; Preise — OpenAmer</title>
+<meta name="description" content="Agenten-Pipelines zum Festpreis, in 48 Stunden geliefert: Audit 499 €, Pipeline-Aufbau 1.999 €, Full Stack 4.999 €. Auf dem quelloffenen OpenAmer-Agent gebaut, Code geht an dich.">
+<meta name="theme-color" content="#07080c">
+<link rel="canonical" href="https://openamer-max.github.io/consulting.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="OpenAmer">
-<meta property="og:title" content="OpenAmer Consulting — AI agent pipelines in 48 hours">
-<meta property="og:description" content="Fixed price, fixed scope, 48 hours. Audit, pipeline build or full stack, built on the open-source OpenAmer agent.">
-<meta property="og:url" content="https://openamer.com/consulting.html">
-<meta property="og:image" content="https://openamer.com/assets/og-openamer.png">
+<meta property="og:title" content="Consulting &amp; Preise — OpenAmer">
+<meta property="og:description" content="Festpreis, fester Umfang, 48 Stunden. Audit, Pipeline oder Full Stack — gebaut auf dem quelloffenen OpenAmer-Agent, Code und Doku gehen an dich.">
+<meta property="og:url" content="https://openamer-max.github.io/consulting.html">
+<meta property="og:image" content="https://openamer-max.github.io/assets/og-image.png">
+<meta property="og:locale" content="de_DE">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:creator" content="@openamer_agent">
-<link rel="icon" href="assets/openamer-logo.svg" type="image/svg+xml">
-<link rel="stylesheet" href="assets/site.css">
-<script src="assets/site.js" defer></script>
+<meta name="twitter:title" content="Consulting &amp; Preise — OpenAmer">
+<meta name="twitter:description" content="Agenten-Pipelines zum Festpreis in 48 Stunden. Audit 499 €, Pipeline 1.999 €, Full Stack 4.999 €.">
+<meta name="twitter:image" content="https://openamer-max.github.io/assets/og-image.png">
+<link rel="stylesheet" href="assets/style.css?v=20261112i">
+<link rel="icon" href="/assets/favicon.ico" sizes="48x48">
+<link rel="icon" href="/assets/favicon.png" type="image/png" sizes="64x64">
+<link rel="apple-touch-icon" href="/assets/logo.png">
+<style>
+  .price-grid { display: grid; gap: 20px; grid-template-columns: repeat(3, 1fr); align-items: stretch; }
+  .price-card { display: flex; flex-direction: column; position: relative; }
+  .price-card.featured { border-color: var(--accent); box-shadow: 0 18px 46px rgba(91,140,255,.16); }
+  .price-tag { display: inline-block; font-size: 12px; font-weight: 700; letter-spacing: .1em;
+               text-transform: uppercase; color: var(--accent); margin-bottom: 10px; }
+  .price-amount { font-size: 40px; font-weight: 800; color: #fff; line-height: 1.1; margin: 6px 0 2px; }
+  .price-amount span { font-size: 14px; font-weight: 600; color: var(--muted); margin-left: 6px; }
+  .price-desc { color: var(--muted); font-size: 15px; margin: 10px 0 18px; }
+  .price-list { list-style: none; padding: 0; margin: 0 0 22px; }
+  .price-list li { position: relative; padding-left: 22px; margin-bottom: 10px; font-size: 14.5px; color: var(--muted); }
+  .price-list li::before { content: ""; position: absolute; left: 2px; top: .55em; width: 6px; height: 6px;
+                           border-radius: 50%; background: var(--accent); }
+  .price-card .btn { margin-top: auto; width: 100%; }
+  .badge-recommended { position: absolute; top: 18px; right: 18px; font-size: 11px; font-weight: 700;
+                       letter-spacing: .08em; text-transform: uppercase; color: #06121f;
+                       background: linear-gradient(135deg, var(--accent), var(--accent-2));
+                       border-radius: 999px; padding: 5px 11px; }
+  .facts { display: grid; gap: 16px; grid-template-columns: repeat(4, 1fr); margin: 42px 0 8px; }
+  .fact { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+          padding: 20px 22px; }
+  .fact strong { display: block; color: #fff; font-size: 19px; margin-bottom: 6px; }
+  .fact span { color: var(--muted); font-size: 14px; line-height: 1.55; }
+  .process { display: grid; gap: 18px; grid-template-columns: repeat(4, 1fr); margin-top: 34px; }
+  .process-step { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 22px; }
+  .process-num { display: inline-flex; align-items: center; justify-content: center; width: 30px; height: 30px;
+                 border-radius: 9px; background: linear-gradient(135deg, var(--accent), var(--accent-2));
+                 color: #fff; font-weight: 700; font-size: 14px; margin-bottom: 12px; }
+  .process-step h3 { font-size: 16.5px; color: #fff; margin: 0 0 8px; }
+  .process-step p { color: var(--muted); font-size: 14.5px; margin: 0; }
+  .price-note { text-align: center; color: var(--muted); font-size: 14px; margin-top: 22px; }
+  @media (max-width: 1100px) {
+    .price-grid { grid-template-columns: repeat(2, 1fr); }
+    /* drei Karten in zwei Spalten: die letzte steht allein und wird zentriert */
+    .price-card:last-child:nth-child(odd) {
+      grid-column: 1 / -1; width: calc(50% - 10px); margin-inline: auto;
+    }
+    .facts { grid-template-columns: repeat(2, 1fr); }
+    .process { grid-template-columns: repeat(2, 1fr); }
+  }
+  @media (max-width: 760px) {
+    .price-grid { grid-template-columns: 1fr; }
+    .price-card:last-child:nth-child(odd) { grid-column: auto; width: 100%; }
+    .facts, .process { grid-template-columns: 1fr; }
+    .price-amount { font-size: 34px; }
+  }
+</style>
+<noscript><style>.reveal{opacity:1 !important;transform:none !important}</style></noscript>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "name": "OpenAmer Consulting",
+  "serviceType": "AI agent pipeline development",
+  "provider": { "@type": "Organization", "name": "OpenAmer", "url": "https://openamer-max.github.io/" },
+  "areaServed": "DE, AT, CH",
+  "description": "Agenten-Pipelines zum Festpreis, in 48 Stunden geliefert, gebaut auf dem quelloffenen OpenAmer-Agent.",
+  "offers": [
+    { "@type": "Offer", "name": "Quick Audit", "price": "499", "priceCurrency": "EUR",
+      "description": "48-Stunden-Analyse der vorhandenen Umgebung mit Opportunity-Map und Massnahmenplan." },
+    { "@type": "Offer", "name": "Pipeline Build", "price": "1999", "priceCurrency": "EUR",
+      "description": "Lauffaehige Agenten-Pipeline, angebunden an die bestehenden Systeme, inklusive Tests und Dokumentation." },
+    { "@type": "Offer", "name": "Full Stack", "price": "4999", "priceCurrency": "EUR",
+      "description": "Mehragenten-Architektur, Plugin- und Skill-Entwicklung, CI/CD, Monitoring und Uebergabe." }
+  ]
+}
+</script>
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
 
-<header class="nav" id="nav">
-  <div class="shell">
-    <a class="brand" href="/">
-      <svg viewBox="0 0 512 512" aria-hidden="true">
-        <rect width="512" height="512" rx="108" fill="#0a1424"/>
-        <circle cx="256" cy="256" r="190" fill="none" stroke="#22d3ee" stroke-width="44"/>
-        <path fill="#22d3ee" fill-rule="evenodd" d="M158 350 235 142H277L354 350H308L293 307H219L204 350ZM232 269H280L256 199Z"/>
-      </svg>
-      <span>OpenAmer</span>
-    </a>
-    <nav class="nav-links" id="navLinks" aria-label="Main">
-      <a href="docs/">Docs</a>
-      <a href="/#capabilities">Capabilities</a>
-      <a href="academy.html">Academy</a>
-      <a href="consulting.html" aria-current="page">Consulting</a>
-      <a href="skills-store.html">Store</a>
-    </nav>
-    <div class="nav-actions">
-      <button class="icon-btn menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-controls="navLinks" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
-      <button class="icon-btn" id="themeBtn" type="button" aria-label="Switch colour theme" title="Switch colour theme">
-        <svg id="icoSun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" hidden><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M19.1 4.9l-1.4 1.4M6.3 17.7l-1.4 1.4"/></svg>
-        <svg id="icoMoon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M21 12.8A8.5 8.5 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
-      </button>
-      <a class="btn btn-primary" href="#tiers">See the tiers</a>
+<nav class="nav">
+  <div class="nav-inner">
+    <a class="brand" href="/"><img class="brand-mark" src="/assets/logo.png" width="30" height="30" alt="" decoding="async"><span>OpenAmer</span></a>
+    <div class="nav-links">
+      <a href="index.html#funktionen">Funktionen</a>
+      <a href="index.html#faq">FAQ</a>
+      <a href="installation.html">Installation</a>
+      <a href="https://github.com/openamer-max/openamer" target="_blank" rel="noopener">GitHub</a>
     </div>
+    <div class="nav-cta"><a class="btn btn-primary btn-sm" href="#preise">Preise ansehen</a></div>
   </div>
-</header>
+</nav>
 
-<main id="main">
-  <section class="hero-page">
-    <div class="shell">
-      <span class="eyebrow">Consulting</span>
-      <h1>An agent pipeline, built and handed over in 48 hours.</h1>
-      <p class="lede">
-        Fixed price, fixed scope, no hourly billing. We build on the same open-source agent you
-        can read in the repository — so the handover is a repository, not a lock-in.
-      </p>
-      <div class="grid-4" style="margin-top:32px">
-        <div class="card"><div class="tag">Timeline</div><h3>48 hours</h3><p>From onboarding call to running pipeline.</p></div>
-        <div class="card"><div class="tag">Pricing</div><h3>Fixed</h3><p>One number per tier, agreed before work starts.</p></div>
-        <div class="card"><div class="tag">Handover</div><h3>Your code</h3><p>Deployment, tests and docs go with the delivery.</p></div>
-        <div class="card"><div class="tag">Guarantee</div><h3>Refund</h3><p>Miss the 48-hour deadline and the tier is refunded.</p></div>
-      </div>
+<main class="wrap legal">
+  <p class="eyebrow">Consulting</p>
+  <h1>Agenten-Pipelines in 48 Stunden</h1>
+  <p class="lead">Festpreis, fester Umfang, keine Stundenabrechnung. Gebaut auf demselben quelloffenen
+     Agent, den du im Repository lesen kannst — deshalb ist die Übergabe ein Repository und keine
+     Abhängigkeit.</p>
+
+  <div class="facts">
+    <div class="fact"><strong>48 Stunden</strong><span>Vom Onboarding-Gespräch bis zur laufenden Pipeline.</span></div>
+    <div class="fact"><strong>Festpreis</strong><span>Eine Zahl pro Stufe, vereinbart bevor die Arbeit beginnt.</span></div>
+    <div class="fact"><strong>Dein Code</strong><span>Deployment, Tests und Dokumentation gehören zur Lieferung.</span></div>
+    <div class="fact"><strong>Rückerstattung</strong><span>Wird die 48-Stunden-Frist gerissen, geht der Betrag zurück.</span></div>
+  </div>
+
+  <section id="preise" style="margin-top:56px">
+    <div class="section-head" style="text-align:left;margin:0 0 34px;max-width:none">
+      <h2 style="margin:0 0 10px">Drei Wege hinein</h2>
+      <p style="color:var(--muted);margin:0;max-width:720px">Der Umfang wird vor der Zahlung schriftlich
+         festgelegt. Passt keine Stufe, ist das Audit der ehrliche Einstieg.</p>
+    </div>
+
+    <div class="price-grid">
+      <article class="card price-card reveal">
+        <span class="price-tag">01 · Quick Audit</span>
+        <h3 style="margin:0;font-size:20px;color:#fff">Quick Audit</h3>
+        <p class="price-amount">499 €<span>einmalig</span></p>
+        <p class="price-desc">48-Stunden-Bewertung deiner bestehenden Umgebung durch einen KI-Agenten.</p>
+        <ul class="price-list">
+          <li>Analyse des aktuellen Stacks</li>
+          <li>Landkarte der Agenten-Chancen</li>
+          <li>Schriftlicher Bericht mit Fahrplan</li>
+          <li>30 Minuten Strategie-Gespräch</li>
+          <li>Lieferung innerhalb von 48 Stunden</li>
+        </ul>
+        <a class="btn btn-ghost" href="https://www.paypal.com/ncp/payment/3HMBFYC9CQTMS" target="_blank" rel="noopener">Audit anfragen</a>
+      </article>
+
+      <article class="card price-card featured reveal">
+        <span class="badge-recommended">Am häufigsten gewählt</span>
+        <span class="price-tag">02 · Pipeline Build</span>
+        <h3 style="margin:0;font-size:20px;color:#fff">Pipeline Build</h3>
+        <p class="price-amount">1.999 €<span>einmalig</span></p>
+        <p class="price-desc">Eine lauffähige Agenten-Pipeline, angebunden an die Systeme, die du schon betreibst.</p>
+        <ul class="price-list">
+          <li>Alles aus dem Audit</li>
+          <li>Individuelle Pipeline, gebaut</li>
+          <li>Anbindung an deinen Stack</li>
+          <li>Deployment und Tests</li>
+          <li>Dokumentation und Übergabe</li>
+        </ul>
+        <a class="btn btn-primary" href="https://www.paypal.com/ncp/payment/3HMBFYC9CQTMS" target="_blank" rel="noopener">Aufbau buchen</a>
+      </article>
+
+      <article class="card price-card reveal">
+        <span class="price-tag">03 · Full Stack</span>
+        <h3 style="margin:0;font-size:20px;color:#fff">Full Stack</h3>
+        <p class="price-amount">4.999 €<span>einmalig</span></p>
+        <p class="price-desc">End-to-End-Infrastruktur, wenn eine einzelne Pipeline nicht die ganze Aufgabe ist.</p>
+        <ul class="price-list">
+          <li>Alles aus der Pipeline-Stufe</li>
+          <li>Mehragenten-Architektur</li>
+          <li>Plugin- und Skill-Entwicklung</li>
+          <li>CI/CD-Pipeline</li>
+          <li>Monitoring und Beobachtbarkeit</li>
+        </ul>
+        <a class="btn btn-ghost" href="https://www.paypal.com/ncp/payment/3HMBFYC9CQTMS" target="_blank" rel="noopener">Umfang klären</a>
+      </article>
+    </div>
+
+    <p class="price-note">Für mehrtägige Einführungen über mehrere Teams gibt es eine Enterprise-Stufe ab 9.999 €
+       auf Anfrage.</p>
+  </section>
+
+  <section style="margin-top:64px">
+    <h2>Ablauf eines 48-Stunden-Builds</h2>
+    <p class="lead" style="margin-bottom:0">Vier Schritte, kein Discovery-Theater. Die Uhr startet, wenn das
+       Onboarding-Gespräch endet.</p>
+    <div class="process">
+      <div class="process-step reveal"><span class="process-num">1</span><h3>Buchen und zahlen</h3>
+        <p>Stufe wählen, über PayPal zahlen, Onboarding-Link erhalten.</p></div>
+      <div class="process-step reveal"><span class="process-num">2</span><h3>Onboarding</h3>
+        <p>Fünfzehn Minuten zu Stack, Daten und der Aufgabe des Agenten.</p></div>
+      <div class="process-step reveal"><span class="process-num">3</span><h3>Bauen</h3>
+        <p>48 Stunden später läuft die Pipeline gegen deine eigenen Systeme.</p></div>
+      <div class="process-step reveal"><span class="process-num">4</span><h3>Übergabe</h3>
+        <p>Dokumentation, Deployment-Hinweise und ein Durchlauf am Telefon.</p></div>
     </div>
   </section>
 
-  <section class="sec" id="tiers">
-    <div class="shell">
-      <div class="sec-head">
-        <span class="eyebrow">Tiers</span>
-        <h2>Three ways in</h2>
-        <p>Scope is agreed in writing before payment. If a tier does not fit, the audit is the honest starting point.</p>
-      </div>
-      <div class="grid-3" style="margin-top:36px">
-        <article class="card">
-          <div class="tag">01</div>
-          <h3>Quick Audit</h3>
-          <div class="price">€499 <small>one-time</small></div>
-          <p>48-hour AI agent assessment of your current setup.</p>
-          <ul class="ticks">
-            <li>Current stack analysis</li>
-            <li>AI agent opportunity map</li>
-            <li>Written report with roadmap</li>
-            <li>30-minute strategy call</li>
-            <li>48-hour delivery</li>
-          </ul>
-          <a class="btn btn-ghost" href="#book">Request the audit</a>
-        </article>
-        <article class="card featured">
-          <span class="flag">Most chosen</span>
-          <div class="tag">02</div>
-          <h3>Pipeline Build</h3>
-          <div class="price">€1,999 <small>one-time</small></div>
-          <p>A working agent pipeline wired into the systems you already run.</p>
-          <ul class="ticks">
-            <li>Everything in Audit</li>
-            <li>Custom agent pipeline, built</li>
-            <li>Integration with your stack</li>
-            <li>Deployment and testing</li>
-            <li>Documentation and handover</li>
-          </ul>
-          <a class="btn btn-primary" href="#book">Book the build</a>
-        </article>
-        <article class="card">
-          <div class="tag">03</div>
-          <h3>Full Stack</h3>
-          <div class="price">€4,999 <small>one-time</small></div>
-          <p>End-to-end infrastructure when one pipeline is not the whole job.</p>
-          <ul class="ticks">
-            <li>Everything in Pipeline</li>
-            <li>Multi-agent architecture</li>
-            <li>Plugin and skill development</li>
-            <li>CI/CD pipeline</li>
-            <li>Monitoring and observability</li>
-          </ul>
-          <a class="btn btn-ghost" href="#book">Scope the build</a>
-        </article>
-      </div>
+  <section style="margin-top:64px">
+    <h2>Fragen vor der Buchung</h2>
+    <p class="lead">Was hier fehlt, geht direkt an <a href="mailto:openamer@openamer.ai">openamer@openamer.ai</a>.</p>
+
+    <div class="faq">
+      <details class="reveal"><summary>Wirklich 48 Stunden?</summary>
+        <p>Ja — fester Umfang, fester Preis, feste Frist. Wird die Frist gerissen, wird die Stufe vollständig zurückerstattet.</p></details>
+
+      <details class="reveal"><summary>Welche Stacks werden unterstützt?</summary>
+        <p>Python, TypeScript, jede LLM-Schnittstelle (OpenAI, Anthropic, Ollama, OpenRouter), Docker, Kubernetes und die üblichen Clouds (AWS, GCP, Azure).</p></details>
+
+      <details class="reveal"><summary>Was, wenn ich etwas Eigenes brauche?</summary>
+        <p>Schreib an <a href="mailto:openamer@openamer.ai">openamer@openamer.ai</a> für die Umfangsklärung. Für Einführungen über mehrere Teams gibt es eine Enterprise-Stufe ab 9.999 €.</p></details>
+
+      <details class="reveal"><summary>Ist OpenAmer selbst enthalten?</summary>
+        <p>OpenAmer ist kostenlos und quelloffen unter Apache-2.0. Das Consulting baut eigene Lösungen darauf oder daneben — der Code bleibt bei dir.</p></details>
+
+      <details class="reveal"><summary>Wie ist das mit der Rückerstattung nach der Lieferung?</summary>
+        <p>Eine gerissene Frist bedeutet vollständige Rückerstattung. Gelieferte Arbeit hat eine 14-tägige Zufriedenheitsgarantie auf die Ergebnisse.</p></details>
     </div>
   </section>
 
-  <section class="sec" style="background:var(--bg-soft);border-block:1px solid var(--line)">
-    <div class="shell grid-2" style="gap:clamp(28px,4vw,56px);align-items:start">
-      <div>
-        <span class="eyebrow">Process</span>
-        <h2>How a 48-hour build actually runs</h2>
-        <p class="lede" style="margin-top:16px">Four steps, no discovery theatre. The clock starts when the onboarding call ends.</p>
-      </div>
-      <div class="steps">
-        <div class="step"><div><h4>Book and pay</h4><p>Choose a tier, pay through PayPal, get the onboarding link.</p></div></div>
-        <div class="step"><div><h4>Onboarding</h4><p>Fifteen minutes on your stack, your data and what the agent must do.</p></div></div>
-        <div class="step"><div><h4>Build</h4><p>48 hours later the pipeline runs against your own systems.</p></div></div>
-        <div class="step"><div><h4>Handover</h4><p>Documentation, deployment notes and a walkthrough call.</p></div></div>
-      </div>
-    </div>
-  </section>
-
-  <section class="sec">
-    <div class="shell grid-2" style="gap:clamp(28px,4vw,56px);align-items:start">
-      <div>
-        <span class="eyebrow">Questions</span>
-        <h2>Before you book</h2>
-        <p class="lede" style="margin-top:16px">
-          Anything not answered here goes to
-          <a href="mailto:openamer@openamer.ai">openamer@openamer.ai</a>.
-        </p>
-      </div>
-      <div>
-        <details open><summary>Really 48 hours?</summary><div class="body">Yes — fixed scope, fixed price, fixed timeline. If the deadline is missed, the tier is refunded in full.</div></details>
-        <details><summary>Which stacks do you support?</summary><div class="body">Python, TypeScript, any LLM API (OpenAI, Anthropic, Ollama, OpenRouter), Docker, Kubernetes and the usual clouds (AWS, GCP, Azure).</div></details>
-        <details><summary>What if I need something custom?</summary><div class="body">Write to openamer@openamer.ai for scoping. An enterprise tier above €9,999 exists for multi-team deployments.</div></details>
-        <details><summary>Is OpenAmer itself included?</summary><div class="body">OpenAmer is free and open source under Apache-2.0. Consulting builds custom solutions on top of it, or beside it — you keep the code.</div></details>
-        <details><summary>What about refunds after delivery?</summary><div class="body">A missed deadline means a full refund. Delivered work carries a 14-day satisfaction guarantee on the deliverables.</div></details>
-      </div>
-    </div>
-  </section>
-
-  <section class="sec" id="book">
-    <div class="shell">
-      <div class="note" style="max-width:760px">
-        <b>Booking is handled by hand while dedicated tier buttons are being set up.</b>
-        Choose a tier above, then pay through the button below and name the tier in the payment
-        note — or write to <a href="mailto:openamer@openamer.ai">openamer@openamer.ai</a> and an
-        invoice follows.
-      </div>
-      <div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:20px">
-        <a class="btn btn-primary btn-lg" href="https://www.paypal.com/ncp/payment/3HMBFYC9CQTMS" target="_blank" rel="noopener">Pay via PayPal</a>
-        <a class="btn btn-ghost btn-lg" href="mailto:openamer@openamer.ai">Email about a build</a>
+  <section style="margin-top:56px">
+    <div class="cta-box">
+      <h2 style="margin-top:0">Bereit für den 48-Stunden-Build?</h2>
+      <p style="color:var(--muted);max-width:620px;margin:0 auto 26px">Stufe oben wählen, über den Knopf
+         zahlen und die Stufe im Verwendungszweck nennen — oder schreiben und eine Rechnung erhalten.</p>
+      <div class="hero-actions" style="justify-content:center;display:flex;gap:12px;flex-wrap:wrap">
+        <a class="btn btn-primary" href="https://www.paypal.com/ncp/payment/3HMBFYC9CQTMS" target="_blank" rel="noopener">Über PayPal zahlen</a>
+        <a class="btn btn-ghost" href="mailto:openamer@openamer.ai?subject=Anfrage%20OpenAmer%20Consulting">Per E-Mail anfragen</a>
       </div>
     </div>
   </section>
 </main>
 
 <footer>
-  <div class="shell">
-    <div class="foot-grid">
-      <div class="foot-brand">
-        <a class="brand" href="/">
-          <svg viewBox="0 0 512 512" aria-hidden="true">
-            <rect width="512" height="512" rx="108" fill="#0a1424"/>
-            <circle cx="256" cy="256" r="190" fill="none" stroke="#22d3ee" stroke-width="44"/>
-            <path fill="#22d3ee" fill-rule="evenodd" d="M158 350 235 142H277L354 350H308L293 307H219L204 350ZM232 269H280L256 199Z"/>
-          </svg>
-          <span>OpenAmer</span>
-        </a>
-        <p>An open-source agent that runs on your machine, drives your desktop and writes down what it learns.</p>
-      </div>
-      <div class="foot-col">
-        <h5>Product</h5>
-        <a href="/">Overview</a>
-        <a href="/#capabilities">Capabilities</a>
-        <a href="/#install">Install</a>
-        <a href="https://github.com/openamer/openamer/releases">Releases</a>
-      </div>
-      <div class="foot-col">
-        <h5>Docs</h5>
-        <a href="docs/">Documentation</a>
-        <a href="docs/getting-started/quickstart">Quickstart</a>
-        <a href="docs/reference/skills-catalog">Skill catalog</a>
-        <a href="llms.txt">llms.txt</a>
-      </div>
-      <div class="foot-col">
-        <h5>Community</h5>
-        <a href="https://github.com/openamer/openamer">GitHub</a>
-        <a href="https://discord.gg/gckmapHrr">Discord</a>
-        <a href="https://x.com/openamer_agent">X</a>
-        <a href="https://dev.to/openamer">Writing</a>
-      </div>
-    </div>
-    <div class="foot-bottom">
-      <span>© 2026 OpenAmer · Apache-2.0 licensed</span>
-      <span>Fixed price, fixed scope, 48-hour delivery</span>
+  <div class="wrap">
+    <div class="foot-bottom" style="border-top:none;padding-top:0">
+      <span>© 2026 OpenAmer · Schweiz</span>
+      <span><a href="index.html" style="color:var(--muted)">Startseite</a> · <a href="impressum.html" style="color:var(--muted)">Impressum</a> · <a href="datenschutz.html" style="color:var(--muted)">Datenschutz</a></span>
     </div>
   </div>
 </footer>
