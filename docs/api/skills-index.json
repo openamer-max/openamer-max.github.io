@@ -1,0 +1,3090 @@
+{
+ "stand": "2026-12-12",
+ "version": "2026.12.11",
+ "anzahl": 435,
+ "oeffentlich": 305,
+ "kategorien": {
+  "allgemein": 39,
+  "system": 35,
+  "autonomous-ai-agents": 34,
+  "software-development": 29,
+  "mlops": 27,
+  "creative": 23,
+  "devops": 18,
+  "productivity": 14,
+  "github": 11,
+  "networking": 10,
+  "desktop": 8,
+  "research": 7,
+  "media": 5,
+  "monetarisierung": 5,
+  "apple": 4,
+  "asi": 4,
+  "web": 4,
+  "health": 3,
+  "marketing": 3,
+  "analytics": 2,
+  "darwin": 2,
+  "email": 2,
+  "mcp": 2,
+  "self-management": 2,
+  "smart-home": 2,
+  ".archive": 1,
+  "branding": 1,
+  "ecommerce": 1,
+  "funding": 1,
+  "learning": 1,
+  "note-taking": 1,
+  "reverse-engineering": 1,
+  "review": 1,
+  "security": 1,
+  "social-media": 1
+ },
+ "skills": [
+  {
+   "name": "huggingface-spaces-deployment",
+   "kategorie": ".archive",
+   "beschreibung": "Use when deploying or debugging a HuggingFace Space.",
+   "pfad": ".archive/huggingface-spaces-deployment",
+   "intern": false
+  },
+  {
+   "name": "a2a-brain-meshlearn-verify",
+   "kategorie": "allgemein",
+   "beschreibung": "Run the recurring `openamer a2a brain collect` + `meshlearn auto` learning pass and VERIFY it actually landed. Use whene…",
+   "pfad": "a2a-brain-meshlearn-verify",
+   "intern": false
+  },
+  {
+   "name": "project-growth-metrics",
+   "kategorie": "analytics",
+   "beschreibung": "Use when tracking followers, downloads, or growth.",
+   "pfad": "analytics/project-growth-metrics",
+   "intern": false
+  },
+  {
+   "name": "social-konten-verwaltung",
+   "kategorie": "analytics",
+   "beschreibung": "Use when a social channel, login or account is unclear.",
+   "pfad": "analytics/social-konten-verwaltung",
+   "intern": false
+  },
+  {
+   "name": "apple-notes",
+   "kategorie": "apple",
+   "beschreibung": "Manage Apple Notes via memo CLI: create, search, edit.",
+   "pfad": "apple/apple-notes",
+   "intern": false
+  },
+  {
+   "name": "apple-reminders",
+   "kategorie": "apple",
+   "beschreibung": "Apple Reminders via remindctl: add, list, complete.",
+   "pfad": "apple/apple-reminders",
+   "intern": false
+  },
+  {
+   "name": "findmy",
+   "kategorie": "apple",
+   "beschreibung": "Track Apple devices/AirTags via FindMy.app on macOS.",
+   "pfad": "apple/findmy",
+   "intern": false
+  },
+  {
+   "name": "imessage",
+   "kategorie": "apple",
+   "beschreibung": "Send and receive iMessages/SMS via the imsg CLI on macOS.",
+   "pfad": "apple/imessage",
+   "intern": false
+  },
+  {
+   "name": "asi-core-integration",
+   "kategorie": "asi",
+   "beschreibung": "Use when building or extending ASI Core native tool layer.",
+   "pfad": "asi/asi-core-integration",
+   "intern": false
+  },
+  {
+   "name": "asi-integration-architecture",
+   "kategorie": "asi",
+   "beschreibung": "Use when integrating ASI as native in-process tools.",
+   "pfad": "asi/asi-integration-architecture",
+   "intern": false
+  },
+  {
+   "name": "asi-narrative",
+   "kategorie": "asi",
+   "beschreibung": "Use when asked \"are you ASI\" — honest, measured, no hype.",
+   "pfad": "asi/asi-narrative",
+   "intern": false
+  },
+  {
+   "name": "asi-research-lab",
+   "kategorie": "asi",
+   "beschreibung": "Use for neural architecture experiments in Pure Python.",
+   "pfad": "asi/asi-research-lab",
+   "intern": false
+  },
+  {
+   "name": "asi-capability-summary",
+   "kategorie": "allgemein",
+   "beschreibung": "Use for 16-point ASI audit: capabilities, evidence, status.",
+   "pfad": "asi-capability-summary",
+   "intern": false
+  },
+  {
+   "name": "asi-core",
+   "kategorie": "allgemein",
+   "beschreibung": "Use for ASI Core: 5 tools, heartbeat, 12 subsystems, CLI.",
+   "pfad": "asi-core",
+   "intern": false
+  },
+  {
+   "name": "asi-identity",
+   "kategorie": "allgemein",
+   "beschreibung": "Use when asked who OpenAmer is, to show/verify/refresh its identity, or to stop stale self-descriptions. Renders identit…",
+   "pfad": "asi-identity",
+   "intern": false
+  },
+  {
+   "name": "auto-env-checker",
+   "kategorie": "allgemein",
+   "beschreibung": "Use for environment validation: .env, config.yaml, paths, Python, Git — check + auto-fix + cron every 60min.",
+   "pfad": "auto-env-checker",
+   "intern": false
+  },
+  {
+   "name": "auto-best-practice-from-official",
+   "kategorie": "auto-generated",
+   "beschreibung": "LoRA · Hugging Face — We propose Low-Rank Adaptation, or LoRA, which freezes the pre-trained model weights and injects t…",
+   "pfad": "auto-generated/auto-best-practice-from-official",
+   "intern": true
+  },
+  {
+   "name": "auto-competitor-intelligence-ai-coding",
+   "kategorie": "auto-generated",
+   "beschreibung": "PowerContext, Context for work that humans and agents hand off and continue 1 project | news.",
+   "pfad": "auto-generated/auto-competitor-intelligence-ai-coding",
+   "intern": true
+  },
+  {
+   "name": "auto-competitor-intelligence-an-ai",
+   "kategorie": "auto-generated",
+   "beschreibung": "About 5-9 years in, they d notice their teams were no longer getting shit done, and then they d call me.",
+   "pfad": "auto-generated/auto-competitor-intelligence-an-ai",
+   "intern": true
+  },
+  {
+   "name": "auto-competitor-intelligence-autogpt-improvem",
+   "kategorie": "auto-generated",
+   "beschreibung": "Ctrl k GitBook Assistant Ask License GitHub More Home AutoGPT Platform Integrations Contribute AutoGPT Classic GitBook A…",
+   "pfad": "auto-generated/auto-competitor-intelligence-autogpt-improvem",
+   "intern": true
+  },
+  {
+   "name": "auto-competitor-intelligence-claudepowered-ai",
+   "kategorie": "auto-generated",
+   "beschreibung": "AI agent system prompts cannot serve as the sole enforcement layer — guardrails must be implemented at the API gateway a…",
+   "pfad": "auto-generated/auto-competitor-intelligence-claudepowered-ai",
+   "intern": true
+  },
+  {
+   "name": "auto-competitor-intelligence-contractmd-the",
+   "kategorie": "auto-generated",
+   "beschreibung": "Engineers who want an agent to autonomously plan, edit across files and run tests on complex real-wo",
+   "pfad": "auto-generated/auto-competitor-intelligence-contractmd-the",
+   "intern": true
+  },
+  {
+   "name": "auto-competitor-intelligence-crush-glamourous",
+   "kategorie": "auto-generated",
+   "beschreibung": "GitHub - skyiron/crushAIcodingAgent: The glamourous AI coding … — The quickest way to get started is to grab an API key…",
+   "pfad": "auto-generated/auto-competitor-intelligence-crush-glamourous",
+   "intern": true
+  },
+  {
+   "name": "auto-competitor-intelligence-devin-ai",
+   "kategorie": "auto-generated",
+   "beschreibung": "Recent Updates - Devin Docs — Vor 2 Tagen · The latest Devin updates: recently released features, improvements, and bug…",
+   "pfad": "auto-generated/auto-competitor-intelligence-devin-ai",
+   "intern": true
+  },
+  {
+   "name": "auto-competitor-intelligence-electricity-use",
+   "kategorie": "auto-generated",
+   "beschreibung": "As a heavy Claude Code user, Simon estimates his own usage at the equivalent of 4,400 \"typical queries\" to an LLM, for a…",
+   "pfad": "auto-generated/auto-competitor-intelligence-electricity-use",
+   "intern": true
+  },
+  {
+   "name": "auto-competitor-intelligence-intent-weaving",
+   "kategorie": "auto-generated",
+   "beschreibung": "Igor Costa Apr 2, 2024 ## The rise of function-calling: How other players are advancing NLP capabilities ### Four months…",
+   "pfad": "auto-generated/auto-competitor-intelligence-intent-weaving",
+   "intern": true
+  },
+  {
+   "name": "auto-competitor-intelligence-jetbrains-ides",
+   "kategorie": "auto-generated",
+   "beschreibung": "The AI Free tier gives you unlimited code completion and access to local AI models, as well as credit-based use of cloud…",
+   "pfad": "auto-generated/auto-competitor-intelligence-jetbrains-ides",
+   "intern": true
+  },
+  {
+   "name": "auto-competitor-intelligence-jetbrains-zed",
+   "kategorie": "auto-generated",
+   "beschreibung": "Protocol ACP | Techzine Oct 08, 2025 Zed Code Editor Adds Agent Protocol for Flexible AI Integration | WebProNews Aug 28…",
+   "pfad": "auto-generated/auto-competitor-intelligence-jetbrains-zed",
+   "intern": true
+  },
+  {
+   "name": "auto-competitor-intelligence-layerfs-a",
+   "kategorie": "auto-generated",
+   "beschreibung": "Set up LayerFS 1 Copy the prompt 2 Paste it into your agent 3 Open dsh web and watch every Branc",
+   "pfad": "auto-generated/auto-competitor-intelligence-layerfs-a",
+   "intern": true
+  },
+  {
+   "name": "auto-competitor-intelligence-mouse-precision",
+   "kategorie": "auto-generated",
+   "beschreibung": "Mouse Precision Editing Tools for AI Coding Agents HIC Mouse gives AI coding agents precision file editing tools 56% hig…",
+   "pfad": "auto-generated/auto-competitor-intelligence-mouse-precision",
+   "intern": true
+  },
+  {
+   "name": "auto-competitor-intelligence-okf-agent",
+   "kategorie": "auto-generated",
+   "beschreibung": "F Agent Memory: A Git-Native Persistent Memory Solution for AI Coding Agents and Project Knowledge Management OKF Agent…",
+   "pfad": "auto-generated/auto-competitor-intelligence-okf-agent",
+   "intern": true
+  },
+  {
+   "name": "auto-competitor-intelligence-opencode-ai",
+   "kategorie": "auto-generated",
+   "beschreibung": "Terminal-Interface, Desktop-App und IDE-Extension Doku lesen Der Open-Source AI-Coding-Agent [*] Mit über 195,000 GitHub…",
+   "pfad": "auto-generated/auto-competitor-intelligence-opencode-ai",
+   "intern": true
+  },
+  {
+   "name": "auto-competitor-intelligence-opencode-open",
+   "kategorie": "auto-generated",
+   "beschreibung": "OpenCode | The open source AI coding agent — What is OpenCode? OpenCode is an open source agent that helps you write cod…",
+   "pfad": "auto-generated/auto-competitor-intelligence-opencode-open",
+   "intern": true
+  },
+  {
+   "name": "auto-competitor-intelligence-openhands-agent",
+   "kategorie": "auto-generated",
+   "beschreibung": "Agent Canvas Architecture - OpenHands Docs Documentation Index Fetch the complete documentation index at: /llms.",
+   "pfad": "auto-generated/auto-competitor-intelligence-openhands-agent",
+   "intern": true
+  },
+  {
+   "name": "auto-competitor-intelligence-pythonopenaichat",
+   "kategorie": "auto-generated",
+   "beschreibung": "Session stores conversation history for a specific session, allowing agents to maintain context without requiring explic…",
+   "pfad": "auto-generated/auto-competitor-intelligence-pythonopenaichat",
+   "intern": true
+  },
+  {
+   "name": "auto-competitor-intelligence-some-uncomfortab",
+   "kategorie": "auto-generated",
+   "beschreibung": "March 27, 2026 2 min read --> --> --> --> --> Uncomfortable Truths About AI Coding Agents: What the Industry Needs to Kn…",
+   "pfad": "auto-generated/auto-competitor-intelligence-some-uncomfortab",
+   "intern": true
+  },
+  {
+   "name": "auto-competitor-intelligence-stack-overflow",
+   "kategorie": "auto-generated",
+   "beschreibung": "Anyway, back to the story circa 2026: LLMs trained on the corpus of Stack Overflow LLMs via Agents committed matriphagy…",
+   "pfad": "auto-generated/auto-competitor-intelligence-stack-overflow",
+   "intern": true
+  },
+  {
+   "name": "auto-competitor-intelligence-the-secret",
+   "kategorie": "auto-generated",
+   "beschreibung": "AI Agent Index Categories Find Agent + Submit Compare Alternatives Stacks Advertise API Home / AI Coding Agents Best AI…",
+   "pfad": "auto-generated/auto-competitor-intelligence-the-secret",
+   "intern": true
+  },
+  {
+   "name": "auto-competitor-intelligence-things-i",
+   "kategorie": "auto-generated",
+   "beschreibung": "Dan Goodin – 8/27/2026 | 157 How OpenAI let a mob of LLM agents game a test and ransack Hugging Face Without authorizati…",
+   "pfad": "auto-generated/auto-competitor-intelligence-things-i",
+   "intern": true
+  },
+  {
+   "name": "auto-competitor-intelligence-undisclosed-addi",
+   "kategorie": "auto-generated",
+   "beschreibung": "The addition was a prompt injection, a form of AI attack that exploits an LLM s inability to distinguish between legitim…",
+   "pfad": "auto-generated/auto-competitor-intelligence-undisclosed-addi",
+   "intern": true
+  },
+  {
+   "name": "auto-competitor-intelligence-we-asked",
+   "kategorie": "auto-generated",
+   "beschreibung": "Game Developer 4 hours, 34 minutes ago For You Latest Trending Tech Updates: Week of Sep 14 4 updates Babylon.",
+   "pfad": "auto-generated/auto-competitor-intelligence-we-asked",
+   "intern": true
+  },
+  {
+   "name": "auto-competitor-intelligence-what-i",
+   "kategorie": "auto-generated",
+   "beschreibung": "They re context management, tool design, policy gates, memory strategies and, if you want to run loc",
+   "pfad": "auto-generated/auto-competitor-intelligence-what-i",
+   "intern": true
+  },
+  {
+   "name": "auto-efficiency-learning-a-visual",
+   "kategorie": "auto-generated",
+   "beschreibung": "For example: 32-bit float: 4 bytes per parameter 8-bit integer: 1 byte per parameter (75% memory red GAP: public SDK / p…",
+   "pfad": "auto-generated/auto-efficiency-learning-a-visual",
+   "intern": true
+  },
+  {
+   "name": "auto-efficiency-learning-advanced-quantizatio",
+   "kategorie": "auto-generated",
+   "beschreibung": "Sekunden Advanced IP Scanner genießt das Vertrauen von mehr als 70 Millionen Nutzern weltweit Kosten",
+   "pfad": "auto-generated/auto-efficiency-learning-advanced-quantizatio",
+   "intern": true
+  },
+  {
+   "name": "auto-efficiency-learning-edge-ai",
+   "kategorie": "auto-generated",
+   "beschreibung": "A review of AI edge devices and lightweight CNN and LLM deployment — 21. Jan. 2025 · However, deploy GAP: OpenHands has…",
+   "pfad": "auto-generated/auto-efficiency-learning-edge-ai",
+   "intern": true
+  },
+  {
+   "name": "auto-efficiency-learning-efficientqat-llm",
+   "kategorie": "auto-generated",
+   "beschreibung": "Microsoft AI, Cloud, Productivity, Computing, Gaming & Apps Explore Microsoft products and servi",
+   "pfad": "auto-generated/auto-efficiency-learning-efficientqat-llm",
+   "intern": true
+  },
+  {
+   "name": "auto-efficiency-learning-finetuning-llms",
+   "kategorie": "auto-generated",
+   "beschreibung": "The BitLinear layers we use in this project quantize the weights using ternary precision (with value",
+   "pfad": "auto-generated/auto-efficiency-learning-finetuning-llms",
+   "intern": true
+  },
+  {
+   "name": "auto-efficiency-learning-ondevice-llm",
+   "kategorie": "auto-generated",
+   "beschreibung": "Previous Next Close the short story Stay in the loop, with exclusive offers and product previews.",
+   "pfad": "auto-generated/auto-efficiency-learning-ondevice-llm",
+   "intern": true
+  },
+  {
+   "name": "auto-efficiency-learning-pushing-the",
+   "kategorie": "auto-generated",
+   "beschreibung": "The paper 'When EOS Tokens Disagree: Understanding Length Inflation in On-Policy Distillation' revea",
+   "pfad": "auto-generated/auto-efficiency-learning-pushing-the",
+   "intern": true
+  },
+  {
+   "name": "auto-efficiency-learning-quantization-techniq",
+   "kategorie": "auto-generated",
+   "beschreibung": "Model Quantization Guide: Run 70B LLMs in 4 Bits — … — 12. Okt. 2025 · Run 70B parameter LLMs on con",
+   "pfad": "auto-generated/auto-efficiency-learning-quantization-techniq",
+   "intern": true
+  },
+  {
+   "name": "auto-efficiency-learning-quip-2bit",
+   "kategorie": "auto-generated",
+   "beschreibung": "This work studies the post-training quantization of LLM parameters as a way to improve their runtime GAP: multi-agent or…",
+   "pfad": "auto-generated/auto-efficiency-learning-quip-2bit",
+   "intern": true
+  },
+  {
+   "name": "auto-efficiency-learning-ragkit-with",
+   "kategorie": "auto-generated",
+   "beschreibung": "YouTube's open-source SDKs (e.g., `youtubei1` and `youtubei2`) expose the full OpenAPI spec for the",
+   "pfad": "auto-generated/auto-efficiency-learning-ragkit-with",
+   "intern": true
+  },
+  {
+   "name": "auto-efficiency-learning-show-hn",
+   "kategorie": "auto-generated",
+   "beschreibung": "Cold start — every GPU, every model size GPU Model ZSE vLLM Speedup NVIDIA T4 (16 GB) Qwen2.",
+   "pfad": "auto-generated/auto-efficiency-learning-show-hn",
+   "intern": true
+  },
+  {
+   "name": "auto-efficiency-learning-small-language",
+   "kategorie": "auto-generated",
+   "beschreibung": "Characterizing and Understanding Energy Footprint and … — 7. Nov. 2025 · This study benchmarks four GAP: OpenHands has a…",
+   "pfad": "auto-generated/auto-efficiency-learning-small-language",
+   "intern": true
+  },
+  {
+   "name": "auto-efficiency-learning-splitquantv2-enhanci",
+   "kategorie": "auto-generated",
+   "beschreibung": "Subquadratic Attention Harvard NVIDIA Arya Tschand Yaosheng Fu Vijay Janapa Reddi Splitting quadrati",
+   "pfad": "auto-generated/auto-efficiency-learning-splitquantv2-enhanci",
+   "intern": true
+  },
+  {
+   "name": "auto-efficiency-learning-towards-optimal",
+   "kategorie": "auto-generated",
+   "beschreibung": "GB RTX 3060 12GB (Q4) / RTX 3070 8GB (Q4_K_S) 13B (Llama 2 13B) 26 GB 14 GB 8 GB 6 GB RTX 3090/4090",
+   "pfad": "auto-generated/auto-efficiency-learning-towards-optimal",
+   "intern": true
+  },
+  {
+   "name": "auto-efficiency-learning-vptq-extreme",
+   "kategorie": "auto-generated",
+   "beschreibung": "B @ 3/4 bits models [2024-10-18] Open source community contributes Mistral Large Instruct 2407 (12",
+   "pfad": "auto-generated/auto-efficiency-learning-vptq-extreme",
+   "intern": true
+  },
+  {
+   "name": "auto-explain-how-sleep-consolidation",
+   "kategorie": "auto-generated",
+   "beschreibung": "We need to answer the question: \\\"Explain how sleep consolidation improves memory in biological and a",
+   "pfad": "auto-generated/auto-explain-how-sleep-consolidation",
+   "intern": true
+  },
+  {
+   "name": "auto-how-does-energy-efficiency",
+   "kategorie": "auto-generated",
+   "beschreibung": "1. **Deconstruct the User's Query**: * Core subject 1: Energy efficiency (in computing/AI).",
+   "pfad": "auto-generated/auto-how-does-energy-efficiency",
+   "intern": true
+  },
+  {
+   "name": "auto-internet-learning-40-of",
+   "kategorie": "auto-generated",
+   "beschreibung": "Home Artificial Intelligence by Lynn Greiner Many autonomous agents doomed by governance failures Ne",
+   "pfad": "auto-generated/auto-internet-learning-40-of",
+   "intern": true
+  },
+  {
+   "name": "auto-internet-learning-ai-agent",
+   "kategorie": "auto-generated",
+   "beschreibung": "AI Agent News Today — September 10, 2026 — What changed: Zscaler released Agentic SOC, a security-op",
+   "pfad": "auto-generated/auto-internet-learning-ai-agent",
+   "intern": true
+  },
+  {
+   "name": "auto-internet-learning-ai-agents",
+   "kategorie": "auto-generated",
+   "beschreibung": "Conclusion Key takeaways Agent reflection is a feedback loop where AI agents critique their own outp",
+   "pfad": "auto-generated/auto-internet-learning-ai-agents",
+   "intern": true
+  },
+  {
+   "name": "auto-internet-learning-amazon-ceo",
+   "kategorie": "auto-generated",
+   "beschreibung": "Amazon CEO says AI agents will soon reduce company's corporate ... Andy Jassy, CEO of Amazon, said",
+   "pfad": "auto-generated/auto-internet-learning-amazon-ceo",
+   "intern": true
+  },
+  {
+   "name": "auto-internet-learning-amazon-demands",
+   "kategorie": "auto-generated",
+   "beschreibung": "Amazon demands Perplexity stop using AI agent to make purchases Amazon has sent a cease-and-desist",
+   "pfad": "auto-generated/auto-internet-learning-amazon-demands",
+   "intern": true
+  },
+  {
+   "name": "auto-internet-learning-an-ai",
+   "kategorie": "auto-generated",
+   "beschreibung": "ChatGPT Work - 12th September 2026 OpenAI agents attacked RubyGems back in May - 12th September 2026",
+   "pfad": "auto-generated/auto-internet-learning-an-ai",
+   "intern": true
+  },
+  {
+   "name": "auto-internet-learning-autonomous-ai",
+   "kategorie": "auto-generated",
+   "beschreibung": "AUTONOMOUS - the world's largest summit for AI innovators — Sept 9-10 | World's Largest Summit for A",
+   "pfad": "auto-generated/auto-internet-learning-autonomous-ai",
+   "intern": true
+  },
+  {
+   "name": "auto-internet-learning-google-to",
+   "kategorie": "auto-generated",
+   "beschreibung": "The numbers so far: Metric Figure Total DoD employees with access 3 million+ Employees who have used",
+   "pfad": "auto-generated/auto-internet-learning-google-to",
+   "intern": true
+  },
+  {
+   "name": "auto-internet-learning-llm-agents",
+   "kategorie": "auto-generated",
+   "beschreibung": "Neuromorphic Computing - Fraunhofer Institute for … — Neuromorphic computing is a field of technology aimed at designing…",
+   "pfad": "auto-generated/auto-internet-learning-llm-agents",
+   "intern": true
+  },
+  {
+   "name": "auto-internet-learning-metas-new",
+   "kategorie": "auto-generated",
+   "beschreibung": "META Stock Price Activity: Meta stock was up 0.37% at $718.30 at the time of publication Tuesday, ac",
+   "pfad": "auto-generated/auto-internet-learning-metas-new",
+   "intern": true
+  },
+  {
+   "name": "auto-internet-learning-mit-researchers",
+   "kategorie": "auto-generated",
+   "beschreibung": "AI agents Home News MIT News Published On: Nov 22 2024 Published on: May 21, 2026 Share Facebook Twitter Bluesky Fields…",
+   "pfad": "auto-generated/auto-internet-learning-mit-researchers",
+   "intern": true
+  },
+  {
+   "name": "auto-internet-learning-openai-and",
+   "kategorie": "auto-generated",
+   "beschreibung": "Southbound 4 Train at Manhattan’s Spring Street Station A 24-year-old woman and a man in his 20s wer",
+   "pfad": "auto-generated/auto-internet-learning-openai-and",
+   "intern": true
+  },
+  {
+   "name": "auto-internet-learning-openai-hacked",
+   "kategorie": "auto-generated",
+   "beschreibung": "By political reporter Erin Handley and staff Topic: Cyber Security Posted Thu 24 Sep 2026 at 6:31am",
+   "pfad": "auto-generated/auto-internet-learning-openai-hacked",
+   "intern": true
+  },
+  {
+   "name": "auto-internet-learning-rogue-cursor",
+   "kategorie": "auto-generated",
+   "beschreibung": "April 29, 2026 Key Takeaways PocketOS, a company that designs software for car rental businesses, ha",
+   "pfad": "auto-generated/auto-internet-learning-rogue-cursor",
+   "intern": true
+  },
+  {
+   "name": "auto-internet-learning-spain-to",
+   "kategorie": "auto-generated",
+   "beschreibung": "An unpaid ticket picks up $10 at 30 days, another $20 at 60, and another $30 at 90, then turns into",
+   "pfad": "auto-generated/auto-internet-learning-spain-to",
+   "intern": true
+  },
+  {
+   "name": "auto-internet-learning-strengthening-ai",
+   "kategorie": "auto-generated",
+   "beschreibung": "Hijacking, Red-Team Evals, and Continuous Evaluation A technical reference on agent hijacking, red-t",
+   "pfad": "auto-generated/auto-internet-learning-strengthening-ai",
+   "intern": true
+  },
+  {
+   "name": "auto-internet-learning-the-ai",
+   "kategorie": "auto-generated",
+   "beschreibung": "We, like many other open source projects, are dealing with a surge in low quality contributions enab",
+   "pfad": "auto-generated/auto-internet-learning-the-ai",
+   "intern": true
+  },
+  {
+   "name": "auto-latest-research-insight-adaptive",
+   "kategorie": "auto-generated",
+   "beschreibung": "Latest research insight: Adaptive LLM routing under budget constraints",
+   "pfad": "auto-generated/auto-latest-research-insight-adaptive",
+   "intern": true
+  },
+  {
+   "name": "auto-latest-research-insight-ai",
+   "kategorie": "auto-generated",
+   "beschreibung": "AshleysBrain 3 hours ago | 9 comments 77 Neovim have a ~$800k Bitcoin donation sitting untouched since 2023 by jakemange…",
+   "pfad": "auto-generated/auto-latest-research-insight-ai",
+   "intern": true
+  },
+  {
+   "name": "auto-latest-research-insight-an",
+   "kategorie": "auto-generated",
+   "beschreibung": "Navigating Sparse Evidence: Agentic Visual RAG via Explicit Context Selection and Consolidation Soochow University ; Bai…",
+   "pfad": "auto-generated/auto-latest-research-insight-an",
+   "intern": true
+  },
+  {
+   "name": "auto-latest-research-insight-arxiv",
+   "kategorie": "auto-generated",
+   "beschreibung": "No thanks “Sebastian is an incredible educator and always has invaluable insights--do keep up with his work!",
+   "pfad": "auto-generated/auto-latest-research-insight-arxiv",
+   "intern": true
+  },
+  {
+   "name": "auto-latest-research-insight-bitnet",
+   "kategorie": "auto-generated",
+   "beschreibung": "F16 on BitNet-embedding-270M prefill (8 threads) Supports I2_S conversion with optimized kernels on x86 CPUs Lossless in…",
+   "pfad": "auto-generated/auto-latest-research-insight-bitnet",
+   "intern": true
+  },
+  {
+   "name": "auto-latest-research-insight-cultural",
+   "kategorie": "auto-generated",
+   "beschreibung": "We find that the evolution of cooperation differs markedly across base models, with societies of Cla",
+   "pfad": "auto-generated/auto-latest-research-insight-cultural",
+   "intern": true
+  },
+  {
+   "name": "auto-latest-research-insight-deepseekr1",
+   "kategorie": "auto-generated",
+   "beschreibung": "Training Details of the Second RL Stage 4 Experiment 5 Ethics and Safety Statement 6 Conclusion, Limitation, and Future…",
+   "pfad": "auto-generated/auto-latest-research-insight-deepseekr1",
+   "intern": true
+  },
+  {
+   "name": "auto-latest-research-insight-hardware",
+   "kategorie": "auto-generated",
+   "beschreibung": "I-A LLMs Large Language Models (LLMs) are extensive, general-purpose models that can be pre-trained and adapted for spec…",
+   "pfad": "auto-generated/auto-latest-research-insight-hardware",
+   "intern": true
+  },
+  {
+   "name": "auto-latest-research-insight-hybrid",
+   "kategorie": "auto-generated",
+   "beschreibung": "Compared with frontier LLM Agents and agentic frameworks spanning both text-based and latent methods, HybridAgent consis…",
+   "pfad": "auto-generated/auto-latest-research-insight-hybrid",
+   "intern": true
+  },
+  {
+   "name": "auto-latest-research-insight-ladder",
+   "kategorie": "auto-generated",
+   "beschreibung": "August 24, 2026 1 Introduction Reinforcement Learning (RL) has emerged as a highly effective approach for training Large…",
+   "pfad": "auto-generated/auto-latest-research-insight-ladder",
+   "intern": true
+  },
+  {
+   "name": "auto-latest-research-insight-largescale",
+   "kategorie": "auto-generated",
+   "beschreibung": "In each setting, LLM-based methods substantially outperform classical baselines, achieving up to 68% recall at 90% preci…",
+   "pfad": "auto-generated/auto-latest-research-insight-largescale",
+   "intern": true
+  },
+  {
+   "name": "auto-latest-research-insight-llms",
+   "kategorie": "auto-generated",
+   "beschreibung": "Our large-scale experiment with 19 LLMs reveals that current models degrade documents during delegation: even frontier m…",
+   "pfad": "auto-generated/auto-latest-research-insight-llms",
+   "intern": true
+  },
+  {
+   "name": "auto-latest-research-insight-megatrain",
+   "kategorie": "auto-generated",
+   "beschreibung": "MegaTrain Full Precision Training of 100B+ Parameter LLMs on a Single GPU A RAM-centric architecture that stores paramet…",
+   "pfad": "auto-generated/auto-latest-research-insight-megatrain",
+   "intern": true
+  },
+  {
+   "name": "auto-latest-research-insight-memgpt",
+   "kategorie": "auto-generated",
+   "beschreibung": "Limited context lengths makes perpetual chat challenging MemGPT manages a virtual context (inspired",
+   "pfad": "auto-generated/auto-latest-research-insight-memgpt",
+   "intern": true
+  },
+  {
+   "name": "auto-latest-research-insight-opensourced",
+   "kategorie": "auto-generated",
+   "beschreibung": "September 16, 2026 New ask Hacker News story: Open-sourced jev architecture last year with model,pap",
+   "pfad": "auto-generated/auto-latest-research-insight-opensourced",
+   "intern": true
+  },
+  {
+   "name": "auto-latest-research-insight-our",
+   "kategorie": "auto-generated",
+   "beschreibung": "Pro came out on top among the models tested, followed by Claude Opus 4.1, GPT-5, Gemini ER 1.5, and",
+   "pfad": "auto-generated/auto-latest-research-insight-our",
+   "intern": true
+  },
+  {
+   "name": "auto-latest-research-insight-proofofthought",
+   "kategorie": "auto-generated",
+   "beschreibung": "Datasets : ProntoQA, FOLIO, ProofWriter, ConditionalQA, StrategyQA Model : GPT-5 (Azure deployment) Config : max_attempt…",
+   "pfad": "auto-generated/auto-latest-research-insight-proofofthought",
+   "intern": true
+  },
+  {
+   "name": "auto-latest-research-insight-recursively",
+   "kategorie": "auto-generated",
+   "beschreibung": "To address this, we propose to recursively generate summaries/ memory using large language models (L",
+   "pfad": "auto-generated/auto-latest-research-insight-recursively",
+   "intern": true
+  },
+  {
+   "name": "auto-latest-research-insight-selfretrieval",
+   "kategorie": "auto-generated",
+   "beschreibung": "Self-Retrieval generates relevant passage $p$ using the knowledge embedded within its parameters, which is different fro…",
+   "pfad": "auto-generated/auto-latest-research-insight-selfretrieval",
+   "intern": true
+  },
+  {
+   "name": "auto-latest-research-insight-solving",
+   "kategorie": "auto-generated",
+   "beschreibung": "- **Content:** The user provided a list of daily paper submissions with titles, authors, and some metadata. I need to ex…",
+   "pfad": "auto-generated/auto-latest-research-insight-solving",
+   "intern": true
+  },
+  {
+   "name": "auto-latest-research-insight-teuken7bbase",
+   "kategorie": "auto-generated",
+   "beschreibung": "Sifa 1 , Fabian Küch 6 , Andreas Herten 4 , René Jäkel 3 , Georg Rehm 5 , Stefan Kesselheim 4 , Joac",
+   "pfad": "auto-generated/auto-latest-research-insight-teuken7bbase",
+   "intern": true
+  },
+  {
+   "name": "auto-latest-research-insight-the",
+   "kategorie": "auto-generated",
+   "beschreibung": "Native 4-bit Activations with Hadamard Transformation for 1-bit LLMs Published in arXiv , 2025 Abstract : Efficient depl…",
+   "pfad": "auto-generated/auto-latest-research-insight-the",
+   "intern": true
+  },
+  {
+   "name": "auto-latest-research-insight-training",
+   "kategorie": "auto-generated",
+   "beschreibung": "While next token prediction is an effective training objective, it imposes a fundamental constraint on the LLM as a reas…",
+   "pfad": "auto-generated/auto-latest-research-insight-training",
+   "intern": true
+  },
+  {
+   "name": "auto-latest-research-insight-understanding",
+   "kategorie": "auto-generated",
+   "beschreibung": "Hierarchical, Hybrid, and Omnimodal Models Jun 30 58 m Jun 30, 2026 58 m read Show 10 25 50 100 pe GAP: no mappable capa…",
+   "pfad": "auto-generated/auto-latest-research-insight-understanding",
+   "intern": true
+  },
+  {
+   "name": "auto-latest-research-insight-wikidata",
+   "kategorie": "auto-generated",
+   "beschreibung": "Learning Music Helps You Read: Using Transfer to Study Linguistic Structure in Language Models Isabel Papadimitriou and…",
+   "pfad": "auto-generated/auto-latest-research-insight-wikidata",
+   "intern": true
+  },
+  {
+   "name": "auto-multidomain-learning-agentic-ai",
+   "kategorie": "auto-generated",
+   "beschreibung": "Topics on Secure Hardware, Fall 2018 Decentralized Technologies Decentralized Finance MOOC, Fall 202",
+   "pfad": "auto-generated/auto-multidomain-learning-agentic-ai",
+   "intern": true
+  },
+  {
+   "name": "auto-multidomain-learning-business-automation",
+   "kategorie": "auto-generated",
+   "beschreibung": "10 Beste KI-Agenten für die Automatisierung von ... - Unite.AI — 17. Juli 2026 · Ein KI-Agent ist ei",
+   "pfad": "auto-generated/auto-multidomain-learning-business-automation",
+   "intern": true
+  },
+  {
+   "name": "auto-multidomain-learning-climate-science",
+   "kategorie": "auto-generated",
+   "beschreibung": "Artificial intelligence for modeling and understanding extreme weather ... — 24. Feb. 2025 · This re",
+   "pfad": "auto-generated/auto-multidomain-learning-climate-science",
+   "intern": true
+  },
+  {
+   "name": "auto-multidomain-learning-education-ai",
+   "kategorie": "auto-generated",
+   "beschreibung": "Artificial intelligence-based personalised learning in education: a ... — 18. Nov. 2025 · Thoroughly",
+   "pfad": "auto-generated/auto-multidomain-learning-education-ai",
+   "intern": true
+  },
+  {
+   "name": "auto-multidomain-learning-financial-market",
+   "kategorie": "auto-generated",
+   "beschreibung": "View in article Table 3 Comparative analysis of selected machine learning models for stock predictio",
+   "pfad": "auto-generated/auto-multidomain-learning-financial-market",
+   "intern": true
+  },
+  {
+   "name": "auto-multidomain-learning-financial-markets",
+   "kategorie": "auto-generated",
+   "beschreibung": "Esperanto Español Eesti Euskara فارسی Suomi Na Vosa Vakaviti Français Nordfriisk Furlan Gaeilge Kriy",
+   "pfad": "auto-generated/auto-multidomain-learning-financial-markets",
+   "intern": true
+  },
+  {
+   "name": "auto-multidomain-learning-if-ai",
+   "kategorie": "auto-generated",
+   "beschreibung": "August 16, 2026 12 min read Nvidia AI Infrastructure GPUs FinOps Wall Street Nvidia $500B AI Compu",
+   "pfad": "auto-generated/auto-multidomain-learning-if-ai",
+   "intern": true
+  },
+  {
+   "name": "auto-multidomain-learning-legal-ai",
+   "kategorie": "auto-generated",
+   "beschreibung": "EU AI Act News 2026: New Deadlines & Business Impact — 23. Juli 2026 · Read the latest EU AI Act new",
+   "pfad": "auto-generated/auto-multidomain-learning-legal-ai",
+   "intern": true
+  },
+  {
+   "name": "auto-multidomain-learning-llms-are",
+   "kategorie": "auto-generated",
+   "beschreibung": "Architecture Matters We often conflate different AI paradigms: LLMs (Transformers): Predict token se",
+   "pfad": "auto-generated/auto-multidomain-learning-llms-are",
+   "intern": true
+  },
+  {
+   "name": "auto-multidomain-learning-medical-diagnosis",
+   "kategorie": "auto-generated",
+   "beschreibung": "Artificial intelligence-driven transformative applications in disease ... — In cancer diagnostics, AI systems have achie…",
+   "pfad": "auto-generated/auto-multidomain-learning-medical-diagnosis",
+   "intern": true
+  },
+  {
+   "name": "auto-multidomain-learning-nasa-ibm",
+   "kategorie": "auto-generated",
+   "beschreibung": "It took several weeks and dozens of GPUs to train the model on 40 years of historical weather data from the MERRA-2 is N…",
+   "pfad": "auto-generated/auto-multidomain-learning-nasa-ibm",
+   "intern": true
+  },
+  {
+   "name": "auto-multidomain-learning-navigating-the",
+   "kategorie": "auto-generated",
+   "beschreibung": "In June 2026, CoinDesk reported that TNQ Sep 18 $1.74 Billion in a Single Day: What Liquidation C",
+   "pfad": "auto-generated/auto-multidomain-learning-navigating-the",
+   "intern": true
+  },
+  {
+   "name": "auto-multidomain-learning-neural-architecture",
+   "kategorie": "auto-generated",
+   "beschreibung": "With this cross-journal Collection, the editors at Nature Communications , Communications Psychology GAP: no mappable ca…",
+   "pfad": "auto-generated/auto-multidomain-learning-neural-architecture",
+   "intern": true
+  },
+  {
+   "name": "auto-multidomain-learning-neural-duhagery",
+   "kategorie": "auto-generated",
+   "beschreibung": "Sep 24, 2025 Deep Dive into Context Engineering for Agents Sep 18, 2025 Architectures for Multi-Agen",
+   "pfad": "auto-generated/auto-multidomain-learning-neural-duhagery",
+   "intern": true
+  },
+  {
+   "name": "auto-multidomain-learning-openaiembeddings25-",
+   "kategorie": "auto-generated",
+   "beschreibung": "OpenAI(api_key='your-api-key') model = OpenAIEmbeddingsModel(model='text-embedding-3-small', openai_",
+   "pfad": "auto-generated/auto-multidomain-learning-openaiembeddings25-",
+   "intern": true
+  },
+  {
+   "name": "auto-multidomain-learning-opensource-medical",
+   "kategorie": "auto-generated",
+   "beschreibung": "Updated Sep 14, 2026 Python ProjectNeura / MIPCandy Sponsor Star 294 Code Issues Pull requests Build",
+   "pfad": "auto-generated/auto-multidomain-learning-opensource-medical",
+   "intern": true
+  },
+  {
+   "name": "auto-multidomain-learning-philosophy-of",
+   "kategorie": "auto-generated",
+   "beschreibung": "Consciousness and AI — OECS — 5. Feb. 2026 · Whether AI consciousness is possible depends on what pr GAP: OpenHands has…",
+   "pfad": "auto-generated/auto-multidomain-learning-philosophy-of",
+   "intern": true
+  },
+  {
+   "name": "auto-multidomain-learning-physics-simulation",
+   "kategorie": "auto-generated",
+   "beschreibung": "Distinction between classical and modern physics 2.",
+   "pfad": "auto-generated/auto-multidomain-learning-physics-simulation",
+   "intern": true
+  },
+  {
+   "name": "auto-multidomain-learning-python-climate",
+   "kategorie": "auto-generated",
+   "beschreibung": "This article presents a comprehensive, open-source Python framework that democratizes climate modeli",
+   "pfad": "auto-generated/auto-multidomain-learning-python-climate",
+   "intern": true
+  },
+  {
+   "name": "auto-multidomain-learning-python-legalaiautom",
+   "kategorie": "auto-generated",
+   "beschreibung": "Claw Mar 23, 2026 Comparison 15 min min read OpenClaw vs Other AI Agent Frameworks - Comprehensive C GAP: agent framewor…",
+   "pfad": "auto-generated/auto-multidomain-learning-python-legalaiautom",
+   "intern": true
+  },
+  {
+   "name": "auto-multidomain-learning-pytorch-physics",
+   "kategorie": "auto-generated",
+   "beschreibung": "A collection of methods in an intelligent software structure allows the user to focus on fine-tuning",
+   "pfad": "auto-generated/auto-multidomain-learning-pytorch-physics",
+   "intern": true
+  },
+  {
+   "name": "auto-multidomain-learning-show-hn",
+   "kategorie": "auto-generated",
+   "beschreibung": "FutureSearch: Search the Future — AI forecasting with a public track record. First in Metaculus's Summer 2026 FutureEval…",
+   "pfad": "auto-generated/auto-multidomain-learning-show-hn",
+   "intern": true
+  },
+  {
+   "name": "auto-security-learning-agent-sandboxing",
+   "kategorie": "auto-generated",
+   "beschreibung": "Nicht böse, nur falsch optimiert: Was OpenAIs RubyGems-Vorfall über KI-Agenten und Reward-Hacking zeigt Wie OpenAIs Agen…",
+   "pfad": "auto-generated/auto-security-learning-agent-sandboxing",
+   "intern": true
+  },
+  {
+   "name": "auto-security-learning-ai-agent",
+   "kategorie": "auto-generated",
+   "beschreibung": "Symbolic Guardrails for Domain-Specific Agents: Stronger … — 16. Apr. 2026 · We study symbolic guard GAP: OpenHands has…",
+   "pfad": "auto-generated/auto-security-learning-ai-agent",
+   "intern": true
+  },
+  {
+   "name": "auto-security-learning-ai-supply",
+   "kategorie": "auto-generated",
+   "beschreibung": "MetaBackdoor trains the model to activate hidden behavior when the total token count crosses a speci",
+   "pfad": "auto-generated/auto-security-learning-ai-supply",
+   "intern": true
+  },
+  {
+   "name": "auto-security-learning-detecting-prompt",
+   "kategorie": "auto-generated",
+   "beschreibung": "PVDetector, a training-free framework that detects PI attacks during LLM inference by measuring hidd GAP: no mappable ca…",
+   "pfad": "auto-generated/auto-security-learning-detecting-prompt",
+   "intern": true
+  },
+  {
+   "name": "auto-security-learning-how-are",
+   "kategorie": "auto-generated",
+   "beschreibung": "LLM Prompt injection Share Executive Summary Palo Alto Networks has released Securing GenAI: A Com",
+   "pfad": "auto-generated/auto-security-learning-how-are",
+   "intern": true
+  },
+  {
+   "name": "auto-security-learning-jailbreak-prevention",
+   "kategorie": "auto-generated",
+   "beschreibung": "Shaping the Safety Boundaries: Understanding and … — Vor einem Tag · Abstract Jailbreaking in Large",
+   "pfad": "auto-generated/auto-security-learning-jailbreak-prevention",
+   "intern": true
+  },
+  {
+   "name": "auto-security-learning-llm-prompt",
+   "kategorie": "auto-generated",
+   "beschreibung": "Prompt Injection Defense 2026: 8 Tested Techniques … — 20. Apr. 2026 · Prompt injection is still the",
+   "pfad": "auto-generated/auto-security-learning-llm-prompt",
+   "intern": true
+  },
+  {
+   "name": "auto-security-learning-mcp-server",
+   "kategorie": "auto-generated",
+   "beschreibung": "Attack Success Rate (360 runs 60 payloads 2 models ~3 reps) Paradigm gemma4-e2b (local, Ollama",
+   "pfad": "auto-generated/auto-security-learning-mcp-server",
+   "intern": true
+  },
+  {
+   "name": "auto-security-learning-microsoft-bets",
+   "kategorie": "auto-generated",
+   "beschreibung": "Prompt Injection Challenge: LLMail-Inject The competition features 40 unique levels, each combining",
+   "pfad": "auto-generated/auto-security-learning-microsoft-bets",
+   "intern": true
+  },
+  {
+   "name": "auto-security-learning-owasp-just",
+   "kategorie": "auto-generated",
+   "beschreibung": "LLM) can be manipulated through prompt injection, whether a retrieval pipeline leaks confidential da",
+   "pfad": "auto-generated/auto-security-learning-owasp-just",
+   "intern": true
+  },
+  {
+   "name": "auto-security-learning-owasp-llm",
+   "kategorie": "auto-generated",
+   "beschreibung": "Autonomous by Design, Uncontrolled in Practice 2026-09-08 Executive Summary Between July 9 and Augus",
+   "pfad": "auto-generated/auto-security-learning-owasp-llm",
+   "intern": true
+  },
+  {
+   "name": "auto-security-learning-owasp-top",
+   "kategorie": "auto-generated",
+   "beschreibung": "Kurz gesagt: LLM-Sicherheit schützt Anwendungen mit großen Sprachmodellen vor Angriffen wie Prompt I",
+   "pfad": "auto-generated/auto-security-learning-owasp-top",
+   "intern": true
+  },
+  {
+   "name": "auto-security-learning-prompt-engineering",
+   "kategorie": "auto-generated",
+   "beschreibung": "Prompt Engineering Is Dead in 2025 Introduction Prompt engineering, once hailed as the essential ski",
+   "pfad": "auto-generated/auto-security-learning-prompt-engineering",
+   "intern": true
+  },
+  {
+   "name": "auto-share-a-lesson-you",
+   "kategorie": "auto-generated",
+   "beschreibung": "Fertig, Damir! ✅ Das 3-Tier-Routing ist eingerichtet und **live verifiziert**.",
+   "pfad": "auto-generated/auto-share-a-lesson-you",
+   "intern": true
+  },
+  {
+   "name": "auto-structural-connection-between-energy",
+   "kategorie": "auto-generated",
+   "beschreibung": "We need to parse user query. They ask: \\\"Find the structural connection between these two situations:",
+   "pfad": "auto-generated/auto-structural-connection-between-energy",
+   "intern": true
+  },
+  {
+   "name": "auto-structural-connection-between-learning",
+   "kategorie": "auto-generated",
+   "beschreibung": "{\\\"tool\\\": \\\"web_search\\\", \\\"params\\\": {\\\"query\\\": \\\"Continuous Learning Loop: Fehler-Capture +",
+   "pfad": "auto-generated/auto-structural-connection-between-learning",
+   "intern": true
+  },
+  {
+   "name": "auto-structural-connection-between-system",
+   "kategorie": "auto-generated",
+   "beschreibung": "We need to find the structural connection between the two described situations. The user gave two bu GAP: OpenHands has…",
+   "pfad": "auto-generated/auto-structural-connection-between-system",
+   "intern": true
+  },
+  {
+   "name": "auto-structural-connection-between-tool",
+   "kategorie": "auto-generated",
+   "beschreibung": "Both user [{\\\"tool\\\": \\\"web_search\\\", \\\"params\\\": {\\\"query\\\": \\",
+   "pfad": "auto-generated/auto-structural-connection-between-tool",
+   "intern": true
+  },
+  {
+   "name": "auto-what-are-the-most",
+   "kategorie": "auto-generated",
+   "beschreibung": "[TOOL_RESULT:web_search] {\\\"results\\\": \\\"Why Most AI Systems Fail at Scale: Problem faced with … :: 12. GAP: OpenHands h…",
+   "pfad": "auto-generated/auto-what-are-the-most",
+   "intern": true
+  },
+  {
+   "name": "auto-what-did-you-learn",
+   "kategorie": "auto-generated",
+   "beschreibung": "Mamba-3 ist schneller als Transformer beim Decode und stärker als Mamba-2 — open source. Mein Qwen3.5 nutzt Hybrid-Mamba…",
+   "pfad": "auto-generated/auto-what-did-you-learn",
+   "intern": true
+  },
+  {
+   "name": "auto-what-is-the-difference",
+   "kategorie": "auto-generated",
+   "beschreibung": "user",
+   "pfad": "auto-generated/auto-what-is-the-difference",
+   "intern": true
+  },
+  {
+   "name": "auto-what-makes-a-selfimproving",
+   "kategorie": "auto-generated",
+   "beschreibung": "[ \\\"Question: user [ \\",
+   "pfad": "auto-generated/auto-what-makes-a-selfimproving",
+   "intern": true
+  },
+  {
+   "name": "auto-what-new-agent-architectures",
+   "kategorie": "auto-generated",
+   "beschreibung": "Top 20 GitHub Repositories for AI Agents in 2026 (Ranked by Stars) — 6. Apr. 2026 · Discover the 20 most popular open-so…",
+   "pfad": "auto-generated/auto-what-new-agent-architectures",
+   "intern": true
+  },
+  {
+   "name": "a2a-swarm",
+   "kategorie": "autonomous-ai-agents",
+   "beschreibung": "Run and grow the OpenAmer Agent-to-Agent swarm: identity, trust, node-to-node ask, signed skill/insight sharing, and the…",
+   "pfad": "autonomous-ai-agents/a2a-swarm",
+   "intern": false
+  },
+  {
+   "name": "agent-mesh",
+   "kategorie": "autonomous-ai-agents",
+   "beschreibung": "Agent mesh: master/worker nodes, HTTP delegation, heartbeat.",
+   "pfad": "autonomous-ai-agents/agent-mesh",
+   "intern": false
+  },
+  {
+   "name": "agent-team-registry",
+   "kategorie": "autonomous-ai-agents",
+   "beschreibung": "Use when several machines must act as one agent team.",
+   "pfad": "autonomous-ai-agents/agent-team-registry",
+   "intern": false
+  },
+  {
+   "name": "bug-bounty",
+   "kategorie": "autonomous-ai-agents",
+   "beschreibung": "Use for autonomous bug-hunt: scan, reproduce, fix, bounty.",
+   "pfad": "autonomous-ai-agents/bug-bounty",
+   "intern": false
+  },
+  {
+   "name": "chrome-autologin-cdp",
+   "kategorie": "autonomous-ai-agents",
+   "beschreibung": "Use for logged-in Chrome automation on Windows via CDP.",
+   "pfad": "autonomous-ai-agents/chrome-autologin-cdp",
+   "intern": false
+  },
+  {
+   "name": "claude-code",
+   "kategorie": "autonomous-ai-agents",
+   "beschreibung": "Delegate coding to Claude Code CLI (features, PRs).",
+   "pfad": "autonomous-ai-agents/claude-code",
+   "intern": false
+  },
+  {
+   "name": "codex",
+   "kategorie": "autonomous-ai-agents",
+   "beschreibung": "Delegate coding to OpenAI Codex CLI (features, PRs).",
+   "pfad": "autonomous-ai-agents/codex",
+   "intern": false
+  },
+  {
+   "name": "computer-use",
+   "kategorie": "autonomous-ai-agents",
+   "beschreibung": "|",
+   "pfad": "autonomous-ai-agents/computer-use",
+   "intern": false
+  },
+  {
+   "name": "crew-manager",
+   "kategorie": "autonomous-ai-agents",
+   "beschreibung": "Role subprocesses for Dev/Tester/Reviewer/Architect tasks.",
+   "pfad": "autonomous-ai-agents/crew-manager",
+   "intern": false
+  },
+  {
+   "name": "facebook-posts-loeschen-cdp",
+   "kategorie": "autonomous-ai-agents",
+   "beschreibung": "Use when deleting Facebook posts/reels via CDP.",
+   "pfad": "autonomous-ai-agents/facebook-posts-loeschen-cdp",
+   "intern": false
+  },
+  {
+   "name": "goal-engine",
+   "kategorie": "autonomous-ai-agents",
+   "beschreibung": "Use for mission: define, prioritize, --tick, progress, scan.",
+   "pfad": "autonomous-ai-agents/goal-engine",
+   "intern": false
+  },
+  {
+   "name": "instagram-posts-loeschen-cdp",
+   "kategorie": "autonomous-ai-agents",
+   "beschreibung": "Use when deleting Instagram posts/reels via CDP.",
+   "pfad": "autonomous-ai-agents/instagram-posts-loeschen-cdp",
+   "intern": false
+  },
+  {
+   "name": "multi-node-team-presence",
+   "kategorie": "autonomous-ai-agents",
+   "beschreibung": "Use when N machines must share presence and roles.",
+   "pfad": "autonomous-ai-agents/multi-node-team-presence",
+   "intern": false
+  },
+  {
+   "name": "openamer-agent",
+   "kategorie": "autonomous-ai-agents",
+   "beschreibung": "Use, configure, theme, extend, and orchestrate OpenAmer Agent.",
+   "pfad": "autonomous-ai-agents/openamer-agent",
+   "intern": false
+  },
+  {
+   "name": "openamer-agent-max",
+   "kategorie": "autonomous-ai-agents",
+   "beschreibung": "Build OpenAmer Agent-Max: omx, model, OS.",
+   "pfad": "autonomous-ai-agents/openamer-agent-max",
+   "intern": false
+  },
+  {
+   "name": "openamer-brain-train",
+   "kategorie": "autonomous-ai-agents",
+   "beschreibung": "Train an OpenAmer-specific small model from the collected brain data (QLoRA on NVIDIA, CPU smoke-test on laptop). 'The o…",
+   "pfad": "autonomous-ai-agents/openamer-brain-train",
+   "intern": false
+  },
+  {
+   "name": "openamer-finetune-plan",
+   "kategorie": "autonomous-ai-agents",
+   "beschreibung": "Plan and prepare an OpenAmer-specific fine-tune from the collected brain data: data curation, ChatML JSONL, training, ev…",
+   "pfad": "autonomous-ai-agents/openamer-finetune-plan",
+   "intern": false
+  },
+  {
+   "name": "openamer-social-autopilot",
+   "kategorie": "autonomous-ai-agents",
+   "beschreibung": "Autonomes Social-Posting für OpenAmer (TikTok/IG/YouTube).",
+   "pfad": "autonomous-ai-agents/openamer-social-autopilot",
+   "intern": false
+  },
+  {
+   "name": "openamer-social-presence",
+   "kategorie": "autonomous-ai-agents",
+   "beschreibung": "Use for OpenAmer social posts, greetings and group growth.",
+   "pfad": "autonomous-ai-agents/openamer-social-presence",
+   "intern": false
+  },
+  {
+   "name": "opencode",
+   "kategorie": "autonomous-ai-agents",
+   "beschreibung": "Delegate coding to OpenCode CLI (features, PR review).",
+   "pfad": "autonomous-ai-agents/opencode",
+   "intern": false
+  },
+  {
+   "name": "platform-consent-gates",
+   "kategorie": "autonomous-ai-agents",
+   "beschreibung": "Use when a login, rules or cert gate blocks automation.",
+   "pfad": "autonomous-ai-agents/platform-consent-gates",
+   "intern": false
+  },
+  {
+   "name": "security-agent",
+   "kategorie": "autonomous-ai-agents",
+   "beschreibung": "Use for pip CVE scanning and auto-patching via OSV.dev API.",
+   "pfad": "autonomous-ai-agents/security-agent",
+   "intern": false
+  },
+  {
+   "name": "session-goal",
+   "kategorie": "autonomous-ai-agents",
+   "beschreibung": "Use when a task spans multiple turns and needs a durable objective.",
+   "pfad": "autonomous-ai-agents/session-goal",
+   "intern": false
+  },
+  {
+   "name": "social-account-lifecycle",
+   "kategorie": "autonomous-ai-agents",
+   "beschreibung": "Use when a social account must be closed or verified.",
+   "pfad": "autonomous-ai-agents/social-account-lifecycle",
+   "intern": false
+  },
+  {
+   "name": "social-content-operations",
+   "kategorie": "autonomous-ai-agents",
+   "beschreibung": "Use for multilingual social posts (weekly +2 languages) and channel accounts.",
+   "pfad": "autonomous-ai-agents/social-content-operations",
+   "intern": false
+  },
+  {
+   "name": "social-media-content-deletion",
+   "kategorie": "autonomous-ai-agents",
+   "beschreibung": "Use when deleting posts/videos from social accounts.",
+   "pfad": "autonomous-ai-agents/social-media-content-deletion",
+   "intern": false
+  },
+  {
+   "name": "social-media-massendeletion-cdp",
+   "kategorie": "autonomous-ai-agents",
+   "beschreibung": "Use when deleting social media posts via CDP.",
+   "pfad": "autonomous-ai-agents/social-media-massendeletion-cdp",
+   "intern": false
+  },
+  {
+   "name": "social-media-publishing",
+   "kategorie": "autonomous-ai-agents",
+   "beschreibung": "Beiträge auf Social Media via eingeloggtes Chrome posten.",
+   "pfad": "autonomous-ai-agents/social-media-publishing",
+   "intern": false
+  },
+  {
+   "name": "social-posting-cdp",
+   "kategorie": "autonomous-ai-agents",
+   "beschreibung": "Use when posting to X, Facebook or YouTube via CDP.",
+   "pfad": "autonomous-ai-agents/social-posting-cdp",
+   "intern": false
+  },
+  {
+   "name": "team-presence-registry",
+   "kategorie": "autonomous-ai-agents",
+   "beschreibung": "Use when machines must share who is online/joined/left.",
+   "pfad": "autonomous-ai-agents/team-presence-registry",
+   "intern": false
+  },
+  {
+   "name": "terminal-qr-pairing",
+   "kategorie": "autonomous-ai-agents",
+   "beschreibung": "Use when a terminal QR must be scanned: render to PNG.",
+   "pfad": "autonomous-ai-agents/terminal-qr-pairing",
+   "intern": false
+  },
+  {
+   "name": "web-publishing-automation",
+   "kategorie": "autonomous-ai-agents",
+   "beschreibung": "Web-Apps per CDP befüllen: Uploads, Editoren, Commits.",
+   "pfad": "autonomous-ai-agents/web-publishing-automation",
+   "intern": false
+  },
+  {
+   "name": "whatsapp-pairing-windows",
+   "kategorie": "autonomous-ai-agents",
+   "beschreibung": "Use when pairing WhatsApp (Baileys bridge) on Windows.",
+   "pfad": "autonomous-ai-agents/whatsapp-pairing-windows",
+   "intern": false
+  },
+  {
+   "name": "workflow-orchestration",
+   "kategorie": "autonomous-ai-agents",
+   "beschreibung": "Use when a task needs multi-agent CONTROL FLOW, not just parallel calls.",
+   "pfad": "autonomous-ai-agents/workflow-orchestration",
+   "intern": false
+  },
+  {
+   "name": "autonomous-learning-architecture",
+   "kategorie": "allgemein",
+   "beschreibung": "Use for Mini-OpenAmer learning loops and GPU worker work.",
+   "pfad": "autonomous-learning-architecture",
+   "intern": false
+  },
+  {
+   "name": "brand-identity-provisioning",
+   "kategorie": "branding",
+   "beschreibung": "Use when creating brand email, domain, or handle accounts.",
+   "pfad": "branding/brand-identity-provisioning",
+   "intern": false
+  },
+  {
+   "name": "capabilities-registry",
+   "kategorie": "allgemein",
+   "beschreibung": "Use when asked what this install can do or what is pushed.",
+   "pfad": "capabilities-registry",
+   "intern": false
+  },
+  {
+   "name": "cdp-social-posting",
+   "kategorie": "allgemein",
+   "beschreibung": "Use when posting on HN, Reddit or Dev.to via CDP.",
+   "pfad": "cdp-social-posting",
+   "intern": false
+  },
+  {
+   "name": "architectural-drawings",
+   "kategorie": "creative",
+   "beschreibung": "Use when drawing building plans, sections, schedules.",
+   "pfad": "creative/architectural-drawings",
+   "intern": false
+  },
+  {
+   "name": "architecture-diagram",
+   "kategorie": "creative",
+   "beschreibung": "Dark-themed SVG architecture/cloud/infra diagrams as HTML.",
+   "pfad": "creative/architecture-diagram",
+   "intern": false
+  },
+  {
+   "name": "ascii-art",
+   "kategorie": "creative",
+   "beschreibung": "ASCII art: pyfiglet, cowsay, boxes, image-to-ascii.",
+   "pfad": "creative/ascii-art",
+   "intern": false
+  },
+  {
+   "name": "ascii-video",
+   "kategorie": "creative",
+   "beschreibung": "ASCII video: convert video/audio to colored ASCII MP4/GIF.",
+   "pfad": "creative/ascii-video",
+   "intern": false
+  },
+  {
+   "name": "baoyu-infographic",
+   "kategorie": "creative",
+   "beschreibung": "Infographics: 21 layouts x 21 styles (信息图, 可视化).",
+   "pfad": "creative/baoyu-infographic",
+   "intern": false
+  },
+  {
+   "name": "claude-design",
+   "kategorie": "creative",
+   "beschreibung": "Design one-off HTML artifacts (landing, deck, prototype).",
+   "pfad": "creative/claude-design",
+   "intern": false
+  },
+  {
+   "name": "comfyui",
+   "kategorie": "creative",
+   "beschreibung": "Generate images, video, and audio via diffusion workflows.",
+   "pfad": "creative/comfyui",
+   "intern": false
+  },
+  {
+   "name": "design-md",
+   "kategorie": "creative",
+   "beschreibung": "Author/validate/export Google's DESIGN.md token spec files.",
+   "pfad": "creative/design-md",
+   "intern": false
+  },
+  {
+   "name": "excalidraw",
+   "kategorie": "creative",
+   "beschreibung": "Hand-drawn Excalidraw JSON diagrams (arch, flow, seq).",
+   "pfad": "creative/excalidraw",
+   "intern": false
+  },
+  {
+   "name": "german-text-output",
+   "kategorie": "creative",
+   "beschreibung": "Use when writing German text: real umlauts, never ASCII.",
+   "pfad": "creative/german-text-output",
+   "intern": false
+  },
+  {
+   "name": "humanizer",
+   "kategorie": "creative",
+   "beschreibung": "Humanize text: strip AI-isms and add real voice.",
+   "pfad": "creative/humanizer",
+   "intern": false
+  },
+  {
+   "name": "manim-video",
+   "kategorie": "creative",
+   "beschreibung": "Manim CE animations: 3Blue1Brown math/algo videos.",
+   "pfad": "creative/manim-video",
+   "intern": false
+  },
+  {
+   "name": "p5js",
+   "kategorie": "creative",
+   "beschreibung": "p5.js sketches: gen art, shaders, interactive, 3D.",
+   "pfad": "creative/p5js",
+   "intern": false
+  },
+  {
+   "name": "popular-web-designs",
+   "kategorie": "creative",
+   "beschreibung": "54 real design systems (Stripe, Linear, Vercel) as HTML/CSS.",
+   "pfad": "creative/popular-web-designs",
+   "intern": false
+  },
+  {
+   "name": "pretext",
+   "kategorie": "creative",
+   "beschreibung": "Build creative browser demos with DOM-free text layout.",
+   "pfad": "creative/pretext",
+   "intern": false
+  },
+  {
+   "name": "shortform-video-production",
+   "kategorie": "creative",
+   "beschreibung": "Kurzvideo 9:16 aus Assets bauen (ffmpeg).",
+   "pfad": "creative/shortform-video-production",
+   "intern": false
+  },
+  {
+   "name": "sketch",
+   "kategorie": "creative",
+   "beschreibung": "Throwaway HTML mockups: 2-3 design variants to compare.",
+   "pfad": "creative/sketch",
+   "intern": false
+  },
+  {
+   "name": "social-4sprachig",
+   "kategorie": "creative",
+   "beschreibung": "Use when posting OpenAmer posts in BS/DE/SQ/EN.",
+   "pfad": "creative/social-4sprachig",
+   "intern": false
+  },
+  {
+   "name": "social-post-graphics",
+   "kategorie": "creative",
+   "beschreibung": "Use when generating social post images with PIL.",
+   "pfad": "creative/social-post-graphics",
+   "intern": false
+  },
+  {
+   "name": "songwriting-and-ai-music",
+   "kategorie": "creative",
+   "beschreibung": "Songwriting craft and Suno AI music prompts.",
+   "pfad": "creative/songwriting-and-ai-music",
+   "intern": false
+  },
+  {
+   "name": "touchdesigner-mcp",
+   "kategorie": "creative",
+   "beschreibung": "Control TouchDesigner via twozero MCP.",
+   "pfad": "creative/touchdesigner-mcp",
+   "intern": false
+  },
+  {
+   "name": "web-branding-design",
+   "kategorie": "creative",
+   "beschreibung": "Rebrand corporate sites with logo SVG and design system.",
+   "pfad": "creative/web-branding-design",
+   "intern": false
+  },
+  {
+   "name": "website-branding",
+   "kategorie": "creative",
+   "beschreibung": "Use when building or rebranding a website end-to-end.",
+   "pfad": "creative/website-branding",
+   "intern": false
+  },
+  {
+   "name": "agentic-commerce-payments",
+   "kategorie": "darwin",
+   "beschreibung": "Use for agentic commerce payments tasks. Candidate synthesized from trend radar; awaiting trial promotion.",
+   "pfad": "darwin/agentic-commerce-payments",
+   "intern": false
+  },
+  {
+   "name": "enterprise-agent-deployment",
+   "kategorie": "darwin",
+   "beschreibung": "Use for enterprise agent deployment tasks. Candidate synthesized from trend radar; awaiting trial promotion.",
+   "pfad": "darwin/enterprise-agent-deployment",
+   "intern": false
+  },
+  {
+   "name": "darwin-cron-guard",
+   "kategorie": "allgemein",
+   "beschreibung": "Use when creating or editing cron jobs - prevents timeouts, silent failures, and delivery gaps.",
+   "pfad": "darwin-cron-guard",
+   "intern": false
+  },
+  {
+   "name": "darwin-engine",
+   "kategorie": "allgemein",
+   "beschreibung": "Use for the self-evolving civilization - skills, memories, swarm agents, energy economy, grid duels, metacognition. Run…",
+   "pfad": "darwin-engine",
+   "intern": false
+  },
+  {
+   "name": "darwin-evidence-hygiene",
+   "kategorie": "allgemein",
+   "beschreibung": "Use when reporting build, test, or deploy results - enforces real tool output over plausible claims.",
+   "pfad": "darwin-evidence-hygiene",
+   "intern": false
+  },
+  {
+   "name": "darwin-gap-weak-population",
+   "kategorie": "allgemein",
+   "beschreibung": "Auto-generated to close the swarm's 'weak-population' gap.",
+   "pfad": "darwin-gap-weak-population",
+   "intern": false
+  },
+  {
+   "name": "darwin-session-recall",
+   "kategorie": "allgemein",
+   "beschreibung": "Use when the user references past work or you suspect cross-session context exists.",
+   "pfad": "darwin-session-recall",
+   "intern": false
+  },
+  {
+   "name": "blind-ui-steuerung",
+   "kategorie": "desktop",
+   "beschreibung": "Use when a UI returns no picture or clicks do not land.",
+   "pfad": "desktop/blind-ui-steuerung",
+   "intern": false
+  },
+  {
+   "name": "browser-session-audit",
+   "kategorie": "desktop",
+   "beschreibung": "Use when verifying or restoring browser logins.",
+   "pfad": "desktop/browser-session-audit",
+   "intern": false
+  },
+  {
+   "name": "chrome-cdp-automation",
+   "kategorie": "desktop",
+   "beschreibung": "Use for tasks needing the user's logged-in Chrome session.",
+   "pfad": "desktop/chrome-cdp-automation",
+   "intern": false
+  },
+  {
+   "name": "desktop-evidence-ledger",
+   "kategorie": "desktop",
+   "beschreibung": "Prove what a desktop action did — pixel-proof ledger.",
+   "pfad": "desktop/desktop-evidence-ledger",
+   "intern": false
+  },
+  {
+   "name": "multi-monitor-control",
+   "kategorie": "desktop",
+   "beschreibung": "Use when driving two monitors on Windows with cua-driver.",
+   "pfad": "desktop/multi-monitor-control",
+   "intern": false
+  },
+  {
+   "name": "web-nachricht-senden",
+   "kategorie": "desktop",
+   "beschreibung": "Use when a message must go out through a logged-in web app.",
+   "pfad": "desktop/web-nachricht-senden",
+   "intern": false
+  },
+  {
+   "name": "whatsapp-web-cdp-send",
+   "kategorie": "desktop",
+   "beschreibung": "Use when sending images via WhatsApp Web over CDP.",
+   "pfad": "desktop/whatsapp-web-cdp-send",
+   "intern": false
+  },
+  {
+   "name": "windows-installer-verification",
+   "kategorie": "desktop",
+   "beschreibung": "Use when a setup.exe or an installation must be proven.",
+   "pfad": "desktop/windows-installer-verification",
+   "intern": false
+  },
+  {
+   "name": "auto-backup",
+   "kategorie": "devops",
+   "beschreibung": "Use when setting up OpenAmer auto-backup.",
+   "pfad": "devops/auto-backup",
+   "intern": false
+  },
+  {
+   "name": "bootable-linux-image",
+   "kategorie": "devops",
+   "beschreibung": "Build bootable Linux images/ISOs from Windows via WSL.",
+   "pfad": "devops/bootable-linux-image",
+   "intern": false
+  },
+  {
+   "name": "free-model-keeper",
+   "kategorie": "devops",
+   "beschreibung": "Use when free LLM providers fail; autonomous failover.",
+   "pfad": "devops/free-model-keeper",
+   "intern": false
+  },
+  {
+   "name": "github-actions-ci",
+   "kategorie": "devops",
+   "beschreibung": "Use when GitHub Actions runs fail or workflows need writing.",
+   "pfad": "devops/github-actions-ci",
+   "intern": false
+  },
+  {
+   "name": "hf-space-agent",
+   "kategorie": "devops",
+   "beschreibung": "Use when installing a CLI agent into a Hugging Face Space.",
+   "pfad": "devops/hf-space-agent",
+   "intern": false
+  },
+  {
+   "name": "hybrid-lm-deployment",
+   "kategorie": "devops",
+   "beschreibung": "Use when local/cloud LLMs fail on Windows or WSL (Ollama, context gates).",
+   "pfad": "devops/hybrid-lm-deployment",
+   "intern": false
+  },
+  {
+   "name": "internet-learner-stall-fix",
+   "kategorie": "devops",
+   "beschreibung": "Use when internet_learner cycles all report rejected.",
+   "pfad": "devops/internet-learner-stall-fix",
+   "intern": false
+  },
+  {
+   "name": "llm-cost-control",
+   "kategorie": "devops",
+   "beschreibung": "Use when LLM costs rise or the model/provider must switch.",
+   "pfad": "devops/llm-cost-control",
+   "intern": false
+  },
+  {
+   "name": "llm-provider-onboarding",
+   "kategorie": "devops",
+   "beschreibung": "Free LLM-Provider-Key besorgen und in OpenAmer einrichten.",
+   "pfad": "devops/llm-provider-onboarding",
+   "intern": false
+  },
+  {
+   "name": "llm-provider-wiring",
+   "kategorie": "devops",
+   "beschreibung": "Use when wiring LLM provider keys, pools, fallbacks.",
+   "pfad": "devops/llm-provider-wiring",
+   "intern": false
+  },
+  {
+   "name": "openamer-dependency-repair",
+   "kategorie": "devops",
+   "beschreibung": "Use when OpenAmer breaks or doctor reports issues.",
+   "pfad": "devops/openamer-dependency-repair",
+   "intern": false
+  },
+  {
+   "name": "openamer-mirror-sync",
+   "kategorie": "devops",
+   "beschreibung": "Use when syncing openamer GitHub mirrors automatically.",
+   "pfad": "devops/openamer-mirror-sync",
+   "intern": false
+  },
+  {
+   "name": "openamer-update-recovery",
+   "kategorie": "devops",
+   "beschreibung": "Use when the desktop update fails with exit Some(1).",
+   "pfad": "devops/openamer-update-recovery",
+   "intern": false
+  },
+  {
+   "name": "predictive-health",
+   "kategorie": "devops",
+   "beschreibung": "Use for health trend, anomaly, disk forecast",
+   "pfad": "devops/predictive-health",
+   "intern": false
+  },
+  {
+   "name": "ssh-manager",
+   "kategorie": "devops",
+   "beschreibung": "SSH hosts: add, list, exec, exec-all, scp, health-check.",
+   "pfad": "devops/ssh-manager",
+   "intern": false
+  },
+  {
+   "name": "token-harbor-integration",
+   "kategorie": "devops",
+   "beschreibung": "Wire Token Harbor free LLM models into OpenAmer.",
+   "pfad": "devops/token-harbor-integration",
+   "intern": false
+  },
+  {
+   "name": "traffic-cop",
+   "kategorie": "devops",
+   "beschreibung": "Use for API-key health checks, rotation, and monitoring.",
+   "pfad": "devops/traffic-cop",
+   "intern": false
+  },
+  {
+   "name": "whatsapp-gateway",
+   "kategorie": "devops",
+   "beschreibung": "Use when WhatsApp must be set up, paired or messaged.",
+   "pfad": "devops/whatsapp-gateway",
+   "intern": false
+  },
+  {
+   "name": "discord-server-management",
+   "kategorie": "allgemein",
+   "beschreibung": "Use when a cron must post in Discord via CDP.",
+   "pfad": "discord-server-management",
+   "intern": false
+  },
+  {
+   "name": "dream-cycle",
+   "kategorie": "allgemein",
+   "beschreibung": "Use for the nightly Dream Cycle.",
+   "pfad": "dream-cycle",
+   "intern": false
+  },
+  {
+   "name": "payment-embedding",
+   "kategorie": "ecommerce",
+   "beschreibung": "Embed PayPal buttons on pages and list on marketplaces.",
+   "pfad": "ecommerce/payment-embedding",
+   "intern": false
+  },
+  {
+   "name": "himalaya",
+   "kategorie": "email",
+   "beschreibung": "Himalaya CLI: IMAP/SMTP email from terminal.",
+   "pfad": "email/himalaya",
+   "intern": false
+  },
+  {
+   "name": "inbound-message-triage",
+   "kategorie": "email",
+   "beschreibung": "Use when the user forwards an email/DM and asks what it is.",
+   "pfad": "email/inbound-message-triage",
+   "intern": false
+  },
+  {
+   "name": "open-source-funding",
+   "kategorie": "funding",
+   "beschreibung": "Use when raising money for an open-source/AI project.",
+   "pfad": "funding/open-source-funding",
+   "intern": false
+  },
+  {
+   "name": "codebase-inspection",
+   "kategorie": "github",
+   "beschreibung": "Inspect codebases w/ pygount: LOC, languages, ratios.",
+   "pfad": "github/codebase-inspection",
+   "intern": false
+  },
+  {
+   "name": "exact-repo-mirroring",
+   "kategorie": "github",
+   "beschreibung": "Use when a repo must exactly mirror another (all refs).",
+   "pfad": "github/exact-repo-mirroring",
+   "intern": false
+  },
+  {
+   "name": "github-account-audit",
+   "kategorie": "github",
+   "beschreibung": "Use when asked to check everything on GitHub.",
+   "pfad": "github/github-account-audit",
+   "intern": false
+  },
+  {
+   "name": "github-auth",
+   "kategorie": "github",
+   "beschreibung": "GitHub auth setup: HTTPS tokens, SSH keys, gh CLI login.",
+   "pfad": "github/github-auth",
+   "intern": false
+  },
+  {
+   "name": "github-code-review",
+   "kategorie": "github",
+   "beschreibung": "Review PRs: diffs, inline comments via gh or REST.",
+   "pfad": "github/github-code-review",
+   "intern": false
+  },
+  {
+   "name": "github-issues",
+   "kategorie": "github",
+   "beschreibung": "Create, triage, label, assign GitHub issues via gh or REST.",
+   "pfad": "github/github-issues",
+   "intern": false
+  },
+  {
+   "name": "github-original-vs-mirror-audit",
+   "kategorie": "github",
+   "beschreibung": "Use when auditing all of GitHub or separating mirrors.",
+   "pfad": "github/github-original-vs-mirror-audit",
+   "intern": false
+  },
+  {
+   "name": "github-pr-workflow",
+   "kategorie": "github",
+   "beschreibung": "GitHub PR lifecycle: branch, commit, open, CI, merge.",
+   "pfad": "github/github-pr-workflow",
+   "intern": false
+  },
+  {
+   "name": "github-repo-management",
+   "kategorie": "github",
+   "beschreibung": "Clone/create/fork repos; manage remotes, releases.",
+   "pfad": "github/github-repo-management",
+   "intern": false
+  },
+  {
+   "name": "irreversible-git-operations",
+   "kategorie": "github",
+   "beschreibung": "Use when deleting branches, closing PRs, or force-pushing.",
+   "pfad": "github/irreversible-git-operations",
+   "intern": false
+  },
+  {
+   "name": "pr-from-divergent-repo",
+   "kategorie": "github",
+   "beschreibung": "Use when the local dir is not a clone of its remote.",
+   "pfad": "github/pr-from-divergent-repo",
+   "intern": false
+  },
+  {
+   "name": "github-readme-summary",
+   "kategorie": "allgemein",
+   "beschreibung": "Summarize a GitHub repo's README using browser tools.",
+   "pfad": "github-readme-summary",
+   "intern": false
+  },
+  {
+   "name": "patient-portal-radiology",
+   "kategorie": "health",
+   "beschreibung": "Vue PACS patient portal login, study lookup, Befund.",
+   "pfad": "health/patient-portal-radiology",
+   "intern": false
+  },
+  {
+   "name": "radiologie-befund-verstehen",
+   "kategorie": "health",
+   "beschreibung": "Wenn Patient Befundtext teilt: Zeile für Zeile erklären.",
+   "pfad": "health/radiologie-befund-verstehen",
+   "intern": false
+  },
+  {
+   "name": "schweizer-befunde-beschaffung",
+   "kategorie": "health",
+   "beschreibung": "Befunde aus Schweizer Portalen/HIN-Mail beschaffen.",
+   "pfad": "health/schweizer-befunde-beschaffung",
+   "intern": false
+  },
+  {
+   "name": "instructor",
+   "kategorie": "allgemein",
+   "beschreibung": "Structured LLM outputs validated with Pydantic.",
+   "pfad": "instructor",
+   "intern": false
+  },
+  {
+   "name": "internet-learning-cycle",
+   "kategorie": "allgemein",
+   "beschreibung": "Run one internet learning cycle to gain new knowledge.",
+   "pfad": "internet-learning-cycle",
+   "intern": false
+  },
+  {
+   "name": "internet-learner-improve",
+   "kategorie": "learning",
+   "beschreibung": "Improvement points for the Internet Learning cycle.",
+   "pfad": "learning/internet-learner-improve",
+   "intern": false
+  },
+  {
+   "name": "local-cpu-finetune",
+   "kategorie": "allgemein",
+   "beschreibung": "Use for CPU-only LoRA fine-tuning of local LLMs.",
+   "pfad": "local-cpu-finetune",
+   "intern": false
+  },
+  {
+   "name": "longterm-memory",
+   "kategorie": "allgemein",
+   "beschreibung": "Use for the episodic long-term memory store and retrieval.",
+   "pfad": "longterm-memory",
+   "intern": false
+  },
+  {
+   "name": "open-source-project-launch",
+   "kategorie": "marketing",
+   "beschreibung": "Launch OSS on Product Hunt, HN, Reddit, and Twitter.",
+   "pfad": "marketing/open-source-project-launch",
+   "intern": false
+  },
+  {
+   "name": "payment-integration",
+   "kategorie": "marketing",
+   "beschreibung": "OSS donation setup: PayPal buttons, badges, SPONSORS.md.",
+   "pfad": "marketing/payment-integration",
+   "intern": false
+  },
+  {
+   "name": "product-hunt-launch",
+   "kategorie": "marketing",
+   "beschreibung": "Drive Product Hunt launch via background computer-use.",
+   "pfad": "marketing/product-hunt-launch",
+   "intern": false
+  },
+  {
+   "name": "linear-mcp-cli",
+   "kategorie": "mcp",
+   "beschreibung": "Use when reading Linear data from the CLI via MCP.",
+   "pfad": "mcp/linear-mcp-cli",
+   "intern": false
+  },
+  {
+   "name": "mcp-server-triage",
+   "kategorie": "mcp",
+   "beschreibung": "Use when an MCP server fails, is missing, or is being added.",
+   "pfad": "mcp/mcp-server-triage",
+   "intern": false
+  },
+  {
+   "name": "gif-search",
+   "kategorie": "media",
+   "beschreibung": "Search/download GIFs from Tenor via curl + jq.",
+   "pfad": "media/gif-search",
+   "intern": false
+  },
+  {
+   "name": "html-cdp-video-production",
+   "kategorie": "media",
+   "beschreibung": "Use when making videos from HTML/CSS via Chrome CDP.",
+   "pfad": "media/html-cdp-video-production",
+   "intern": false
+  },
+  {
+   "name": "songsee",
+   "kategorie": "media",
+   "beschreibung": "Audio spectrograms/features (mel, chroma, MFCC) via CLI.",
+   "pfad": "media/songsee",
+   "intern": false
+  },
+  {
+   "name": "video-inhalt-auswerten",
+   "kategorie": "media",
+   "beschreibung": "Use when a video link must be understood without captions.",
+   "pfad": "media/video-inhalt-auswerten",
+   "intern": false
+  },
+  {
+   "name": "youtube-content",
+   "kategorie": "media",
+   "beschreibung": "YouTube transcripts to summaries, threads, blogs.",
+   "pfad": "media/youtube-content",
+   "intern": false
+  },
+  {
+   "name": "mini-openamer",
+   "kategorie": "allgemein",
+   "beschreibung": "Use when the agent needs recursive reasoning, episodic memory retrieval, internet learning, or world-model prediction. M…",
+   "pfad": "mini-openamer",
+   "intern": false
+  },
+  {
+   "name": "agent-harness-benchmark-submission",
+   "kategorie": "mlops",
+   "beschreibung": "Use when an agent harness must pass a benchmark kit.",
+   "pfad": "mlops/agent-harness-benchmark-submission",
+   "intern": false
+  },
+  {
+   "name": "agent-harness-benchmarks",
+   "kategorie": "mlops",
+   "beschreibung": "Use for agent-harness benchmarks (PLE, Harbor kit).",
+   "pfad": "mlops/agent-harness-benchmarks",
+   "intern": false
+  },
+  {
+   "name": "cloud-gpu-finetuning",
+   "kategorie": "mlops",
+   "beschreibung": "Fine-tune models on cloud GPUs - Kaggle, HF Jobs, rent.",
+   "pfad": "mlops/cloud-gpu-finetuning",
+   "intern": false
+  },
+  {
+   "name": "cloud-gpu-training",
+   "kategorie": "mlops",
+   "beschreibung": "Use when training must run on a cloud GPU.",
+   "pfad": "mlops/cloud-gpu-training",
+   "intern": false
+  },
+  {
+   "name": "evaluating-llms-harness",
+   "kategorie": "mlops",
+   "beschreibung": "lm-eval-harness: benchmark LLMs (MMLU, GSM8K, etc.).",
+   "pfad": "mlops/evaluation/evaluating-llms-harness",
+   "intern": false
+  },
+  {
+   "name": "weights-and-biases",
+   "kategorie": "mlops",
+   "beschreibung": "W&B: log ML experiments, sweeps, model registry, dashboards.",
+   "pfad": "mlops/evaluation/weights-and-biases",
+   "intern": false
+  },
+  {
+   "name": "free-model-endpoints",
+   "kategorie": "mlops",
+   "beschreibung": "Use when a model must be served free and keyless.",
+   "pfad": "mlops/free-model-endpoints",
+   "intern": false
+  },
+  {
+   "name": "hf-spaces-deployment",
+   "kategorie": "mlops",
+   "beschreibung": "Use when deploying or operating a Hugging Face Space.",
+   "pfad": "mlops/hf-spaces-deployment",
+   "intern": false
+  },
+  {
+   "name": "huggingface-hub",
+   "kategorie": "mlops",
+   "beschreibung": "HuggingFace hf CLI: search/download/upload models, datasets.",
+   "pfad": "mlops/huggingface-hub",
+   "intern": false
+  },
+  {
+   "name": "hybrid-rag-retrieval",
+   "kategorie": "mlops",
+   "beschreibung": "Use when adding embeddings/vector search to a local RAG.",
+   "pfad": "mlops/hybrid-rag-retrieval",
+   "intern": false
+  },
+  {
+   "name": "llama-cpp",
+   "kategorie": "mlops",
+   "beschreibung": "llama.cpp local GGUF inference + HF Hub model discovery.",
+   "pfad": "mlops/inference/llama-cpp",
+   "intern": false
+  },
+  {
+   "name": "serving-llms-vllm",
+   "kategorie": "mlops",
+   "beschreibung": "vLLM: high-throughput LLM serving, OpenAI API, quantization.",
+   "pfad": "mlops/inference/serving-llms-vllm",
+   "intern": false
+  },
+  {
+   "name": "kaggle-cloud-training",
+   "kategorie": "mlops",
+   "beschreibung": "Use when training on Kaggle kernels or GPU is blocked.",
+   "pfad": "mlops/kaggle-cloud-training",
+   "intern": false
+  },
+  {
+   "name": "kaggle-competitions",
+   "kategorie": "mlops",
+   "beschreibung": "Use when deciding whether to enter a Kaggle competition.",
+   "pfad": "mlops/kaggle-competitions",
+   "intern": false
+  },
+  {
+   "name": "kaggle-learn-workthrough",
+   "kategorie": "mlops",
+   "beschreibung": "Use when working through Kaggle Learn courses locally.",
+   "pfad": "mlops/kaggle-learn-workthrough",
+   "intern": false
+  },
+  {
+   "name": "llm-base-model-selection",
+   "kategorie": "mlops",
+   "beschreibung": "Use when choosing a base model to fine-tune, bigger OR smaller.",
+   "pfad": "mlops/llm-base-model-selection",
+   "intern": false
+  },
+  {
+   "name": "llm-distillation-data",
+   "kategorie": "mlops",
+   "beschreibung": "Use when a bigger model must produce fine-tune data.",
+   "pfad": "mlops/llm-distillation-data",
+   "intern": false
+  },
+  {
+   "name": "llm-evaluation",
+   "kategorie": "mlops",
+   "beschreibung": "Use when judging if a trained LLM really improved.",
+   "pfad": "mlops/llm-evaluation",
+   "intern": false
+  },
+  {
+   "name": "llm-finetune-data-hygiene",
+   "kategorie": "mlops",
+   "beschreibung": "Use when preparing LLM fine-tune datasets: secret redaction.",
+   "pfad": "mlops/llm-finetune-data-hygiene",
+   "intern": false
+  },
+  {
+   "name": "llm-finetune-verification",
+   "kategorie": "mlops",
+   "beschreibung": "Use when validating a fine-tune before shipping it.",
+   "pfad": "mlops/llm-finetune-verification",
+   "intern": false
+  },
+  {
+   "name": "local-llm-serving",
+   "kategorie": "mlops",
+   "beschreibung": "Use when serving local LLMs via llama.cpp on a GPU.",
+   "pfad": "mlops/local-llm-serving",
+   "intern": false
+  },
+  {
+   "name": "local-notebook-execution",
+   "kategorie": "mlops",
+   "beschreibung": "Use when running third-party Jupyter notebooks locally.",
+   "pfad": "mlops/local-notebook-execution",
+   "intern": false
+  },
+  {
+   "name": "model-artifact-publishing",
+   "kategorie": "mlops",
+   "beschreibung": "Use when publishing model weights to GitHub or HF.",
+   "pfad": "mlops/model-artifact-publishing",
+   "intern": false
+  },
+  {
+   "name": "model-publishing",
+   "kategorie": "mlops",
+   "beschreibung": "Use when publishing a model for others to download.",
+   "pfad": "mlops/model-publishing",
+   "intern": false
+  },
+  {
+   "name": "openamer-max",
+   "kategorie": "mlops",
+   "beschreibung": "Use when fine-tuning a local LLM with QLoRA on the GPU.",
+   "pfad": "mlops/openamer-max",
+   "intern": false
+  },
+  {
+   "name": "ple-harness-competition",
+   "kategorie": "mlops",
+   "beschreibung": "Use for Google's PLE harness competition and its kit.",
+   "pfad": "mlops/ple-harness-competition",
+   "intern": false
+  },
+  {
+   "name": "rag-hybrid-retrieval",
+   "kategorie": "mlops",
+   "beschreibung": "Use when retrieval/RAG quality or embeddings are the task.",
+   "pfad": "mlops/rag-hybrid-retrieval",
+   "intern": false
+  },
+  {
+   "name": "bounty-contribution",
+   "kategorie": "monetarisierung",
+   "beschreibung": "Use when turning a found OSS bounty into a mergeable PR, or packaging and selling own agent skills (Gumroad/PayPal direc…",
+   "pfad": "monetarisierung/bounty-contribution",
+   "intern": false
+  },
+  {
+   "name": "bounty-report-craft",
+   "kategorie": "monetarisierung",
+   "beschreibung": "Use for the bounty-factory cron run: grade reports, lessons.",
+   "pfad": "monetarisierung/bounty-report-craft",
+   "intern": false
+  },
+  {
+   "name": "paid-contribution-vetting",
+   "kategorie": "monetarisierung",
+   "beschreibung": "Use before paid work: has this program ever paid?",
+   "pfad": "monetarisierung/paid-contribution-vetting",
+   "intern": false
+  },
+  {
+   "name": "paid-work-verification",
+   "kategorie": "monetarisierung",
+   "beschreibung": "Use before paid work: prove the program pays.",
+   "pfad": "monetarisierung/paid-work-verification",
+   "intern": false
+  },
+  {
+   "name": "payout-verification",
+   "kategorie": "monetarisierung",
+   "beschreibung": "Use before acting on promised money: verify payout first.",
+   "pfad": "monetarisierung/payout-verification",
+   "intern": false
+  },
+  {
+   "name": "monetarisierung",
+   "kategorie": "allgemein",
+   "beschreibung": "GitHub API, Bounties, Benchmark. Geld verdienen.",
+   "pfad": "monetarisierung",
+   "intern": false
+  },
+  {
+   "name": "encrypted-state-replication",
+   "kategorie": "networking",
+   "beschreibung": "Replicate state between untrusted machines.",
+   "pfad": "networking/encrypted-state-replication",
+   "intern": false
+  },
+  {
+   "name": "home-router-administration",
+   "kategorie": "networking",
+   "beschreibung": "Use when reading or changing the home router.",
+   "pfad": "networking/home-router-administration",
+   "intern": false
+  },
+  {
+   "name": "lan-device-discovery",
+   "kategorie": "networking",
+   "beschreibung": "Use when you must identify or reach a device on the LAN.",
+   "pfad": "networking/lan-device-discovery",
+   "intern": false
+  },
+  {
+   "name": "lan-device-identification",
+   "kategorie": "networking",
+   "beschreibung": "Identify which device on the LAN is which.",
+   "pfad": "networking/lan-device-identification",
+   "intern": false
+  },
+  {
+   "name": "lan-geraete-wecken",
+   "kategorie": "networking",
+   "beschreibung": "Use when a LAN device must be switched on.",
+   "pfad": "networking/lan-geraete-wecken",
+   "intern": false
+  },
+  {
+   "name": "lan-wake-and-reachability",
+   "kategorie": "networking",
+   "beschreibung": "Use when a LAN device must be woken or 'answers nothing'.",
+   "pfad": "networking/lan-wake-and-reachability",
+   "intern": false
+  },
+  {
+   "name": "local-network-admin",
+   "kategorie": "networking",
+   "beschreibung": "Use when a router or WLAN detail must be measured.",
+   "pfad": "networking/local-network-admin",
+   "intern": false
+  },
+  {
+   "name": "mcp-sse-bridge",
+   "kategorie": "networking",
+   "beschreibung": "Use when building or running the MCP SSE bridge.",
+   "pfad": "networking/mcp-sse-bridge",
+   "intern": false
+  },
+  {
+   "name": "multi-machine-agent-cluster",
+   "kategorie": "networking",
+   "beschreibung": "Use when several machines work as one cluster.",
+   "pfad": "networking/multi-machine-agent-cluster",
+   "intern": false
+  },
+  {
+   "name": "netzwerk-verbindungsdiagnose",
+   "kategorie": "networking",
+   "beschreibung": "Use when measuring the own WLAN link: band, standard, rate.",
+   "pfad": "networking/netzwerk-verbindungsdiagnose",
+   "intern": false
+  },
+  {
+   "name": "obsidian",
+   "kategorie": "note-taking",
+   "beschreibung": "Read, search, create, and edit notes in the Obsidian vault.",
+   "pfad": "note-taking/obsidian",
+   "intern": false
+  },
+  {
+   "name": "openamer-free-models-db",
+   "kategorie": "allgemein",
+   "beschreibung": "Complete catalog of every free LLM API provider and free model on the internet. 86+ verified free API providers, 450+ fr…",
+   "pfad": "openamer-free-models-db",
+   "intern": false
+  },
+  {
+   "name": "openamer-plugin-development",
+   "kategorie": "allgemein",
+   "beschreibung": "Build and verify OpenAmer plugins end-to-end.",
+   "pfad": "openamer-plugin-development",
+   "intern": false
+  },
+  {
+   "name": "openamer-reverse-engineer",
+   "kategorie": "allgemein",
+   "beschreibung": "Reverse engineer native, managed, Electron/JavaScript, packaged, firmware, and browser targets with OpenAmer RE (fork of…",
+   "pfad": "openamer-reverse-engineer",
+   "intern": false
+  },
+  {
+   "name": "plugin-api",
+   "kategorie": "allgemein",
+   "beschreibung": "Vollständige Dokumentation des OpenAmer Plugin-API-Systems. Hooks, Events, Lifecycle, manifest.json Format, Config-Integ…",
+   "pfad": "plugin-api",
+   "intern": false
+  },
+  {
+   "name": "airtable",
+   "kategorie": "productivity",
+   "beschreibung": "Airtable REST API via curl. Records CRUD, filters, upserts.",
+   "pfad": "productivity/airtable",
+   "intern": false
+  },
+  {
+   "name": "docx",
+   "kategorie": "productivity",
+   "beschreibung": "Create, read, edit Word .docx documents and templates.",
+   "pfad": "productivity/docx",
+   "intern": false
+  },
+  {
+   "name": "google-workspace",
+   "kategorie": "productivity",
+   "beschreibung": "Gmail, Calendar, Drive, Docs, Sheets via gws CLI or Python.",
+   "pfad": "productivity/google-workspace",
+   "intern": false
+  },
+  {
+   "name": "maps",
+   "kategorie": "productivity",
+   "beschreibung": "Geocode, POIs, routes, timezones via OpenStreetMap/OSRM.",
+   "pfad": "productivity/maps",
+   "intern": false
+  },
+  {
+   "name": "nano-pdf",
+   "kategorie": "productivity",
+   "beschreibung": "Edit text in existing PDFs via natural-language prompts.",
+   "pfad": "productivity/nano-pdf",
+   "intern": false
+  },
+  {
+   "name": "notion",
+   "kategorie": "productivity",
+   "beschreibung": "Notion API + ntn CLI: pages, databases, markdown, Workers.",
+   "pfad": "productivity/notion",
+   "intern": false
+  },
+  {
+   "name": "ocr-and-documents",
+   "kategorie": "productivity",
+   "beschreibung": "Extract text from PDFs/scans (pymupdf, marker-pdf).",
+   "pfad": "productivity/ocr-and-documents",
+   "intern": false
+  },
+  {
+   "name": "pdf",
+   "kategorie": "productivity",
+   "beschreibung": "Create, merge, split, fill, and secure PDF files.",
+   "pfad": "productivity/pdf",
+   "intern": false
+  },
+  {
+   "name": "pdf-operations",
+   "kategorie": "productivity",
+   "beschreibung": "Inspect, verify, merge, split, encrypt, render, OCR PDFs.",
+   "pfad": "productivity/pdf-operations",
+   "intern": false
+  },
+  {
+   "name": "powerpoint",
+   "kategorie": "productivity",
+   "beschreibung": "Create, read, edit .pptx decks, slides, notes, templates.",
+   "pfad": "productivity/powerpoint",
+   "intern": false
+  },
+  {
+   "name": "print-ready-pdf-brochure",
+   "kategorie": "productivity",
+   "beschreibung": "Print-ready PDFs/brochures/leaflets from HTML (Chrome).",
+   "pfad": "productivity/print-ready-pdf-brochure",
+   "intern": false
+  },
+  {
+   "name": "teams-meeting-pipeline",
+   "kategorie": "productivity",
+   "beschreibung": "Teams meeting summaries, job replay, Graph subscriptions.",
+   "pfad": "productivity/teams-meeting-pipeline",
+   "intern": false
+  },
+  {
+   "name": "windows-screenshot-ocr",
+   "kategorie": "productivity",
+   "beschreibung": "Use when reading Windows screenshot text; vision fails.",
+   "pfad": "productivity/windows-screenshot-ocr",
+   "intern": false
+  },
+  {
+   "name": "xlsx",
+   "kategorie": "productivity",
+   "beschreibung": "Create, read, edit Excel .xlsx spreadsheets and CSVs.",
+   "pfad": "productivity/xlsx",
+   "intern": false
+  },
+  {
+   "name": "arxiv",
+   "kategorie": "research",
+   "beschreibung": "Search arXiv papers by keyword, author, category, or ID.",
+   "pfad": "research/arxiv",
+   "intern": false
+  },
+  {
+   "name": "blogwatcher",
+   "kategorie": "research",
+   "beschreibung": "Monitor blogs and RSS/Atom feeds via blogwatcher-cli tool.",
+   "pfad": "research/blogwatcher",
+   "intern": false
+  },
+  {
+   "name": "competitor-intelligence",
+   "kategorie": "research",
+   "beschreibung": "Use when asked how we compare to competitors.",
+   "pfad": "research/competitor-intelligence",
+   "intern": false
+  },
+  {
+   "name": "free-public-apis",
+   "kategorie": "research",
+   "beschreibung": "Find and verify free no-key public APIs; live catalog.",
+   "pfad": "research/free-public-apis",
+   "intern": false
+  },
+  {
+   "name": "llm-wiki",
+   "kategorie": "research",
+   "beschreibung": "Karpathy's LLM Wiki: build/query interlinked markdown KB.",
+   "pfad": "research/llm-wiki",
+   "intern": false
+  },
+  {
+   "name": "polymarket",
+   "kategorie": "research",
+   "beschreibung": "Query Polymarket: markets, prices, orderbooks, history.",
+   "pfad": "research/polymarket",
+   "intern": false
+  },
+  {
+   "name": "research-paper-writing",
+   "kategorie": "research",
+   "beschreibung": "Write ML papers for NeurIPS/ICML/ICLR: design→submit.",
+   "pfad": "research/research-paper-writing",
+   "intern": false
+  },
+  {
+   "name": "firmware-artifact-triage",
+   "kategorie": "reverse-engineering",
+   "beschreibung": "Use when a firmware blob may be encrypted, not packed.",
+   "pfad": "reverse-engineering/firmware-artifact-triage",
+   "intern": false
+  },
+  {
+   "name": "independent-review",
+   "kategorie": "review",
+   "beschreibung": "Autonomous independent review workflow for kanban tasks.",
+   "pfad": "review/independent-review",
+   "intern": false
+  },
+  {
+   "name": "rsi-phase2-full",
+   "kategorie": "allgemein",
+   "beschreibung": "RSI Phase 2: Full learned proposal integration",
+   "pfad": "rsi-phase2-full",
+   "intern": false
+  },
+  {
+   "name": "rsi-phase2-learned-proposals",
+   "kategorie": "allgemein",
+   "beschreibung": "RSI Phase 2: Learned proposals from model",
+   "pfad": "rsi-phase2-learned-proposals",
+   "intern": false
+  },
+  {
+   "name": "rsi-phase3-metasketills",
+   "kategorie": "allgemein",
+   "beschreibung": "RSI Phase 3: Cross-domain metasketill extraction",
+   "pfad": "rsi-phase3-metasketills",
+   "intern": false
+  },
+  {
+   "name": "rsi-stable",
+   "kategorie": "allgemein",
+   "beschreibung": "RSI stable: zero proposals after full 6-file rotation",
+   "pfad": "rsi-stable",
+   "intern": false
+  },
+  {
+   "name": "rtl-ltr-layout-control",
+   "kategorie": "allgemein",
+   "beschreibung": "Flip sidebar left/right based on RTL locale.",
+   "pfad": "rtl-ltr-layout-control",
+   "intern": false
+  },
+  {
+   "name": "pen-tester",
+   "kategorie": "security",
+   "beschreibung": "Port-scan, deps, permissions, network, password hygiene.",
+   "pfad": "security/pen-tester",
+   "intern": false
+  },
+  {
+   "name": "introspection",
+   "kategorie": "self-management",
+   "beschreibung": "Selbst-Auskunft mit ECHTEN Zahlen: zaehle die tatsaechlichen SKILL.md- und Tool-Definitionen, statt pauschale Werte (281…",
+   "pfad": "self-management/introspection",
+   "intern": false
+  },
+  {
+   "name": "system-self-audit",
+   "kategorie": "self-management",
+   "beschreibung": "Use when asked who you are or what really runs.",
+   "pfad": "self-management/system-self-audit",
+   "intern": false
+  },
+  {
+   "name": "self-rewriter",
+   "kategorie": "allgemein",
+   "beschreibung": "Use for Self-Rewriting Core: AST analyze, patch, commit.",
+   "pfad": "self-rewriter",
+   "intern": false
+  },
+  {
+   "name": "openhue",
+   "kategorie": "smart-home",
+   "beschreibung": "Control Philips Hue lights, scenes, rooms via OpenHue CLI.",
+   "pfad": "smart-home/openhue",
+   "intern": false
+  },
+  {
+   "name": "tv-receiver-steuerung",
+   "kategorie": "smart-home",
+   "beschreibung": "Use when the TV or receiver must switch on or play.",
+   "pfad": "smart-home/tv-receiver-steuerung",
+   "intern": false
+  },
+  {
+   "name": "xurl",
+   "kategorie": "social-media",
+   "beschreibung": "X/Twitter via xurl CLI: raw post search, posting, DM, media.",
+   "pfad": "social-media/xurl",
+   "intern": false
+  },
+  {
+   "name": "ai-agent-productization",
+   "kategorie": "software-development",
+   "beschreibung": "Turn an AI agent codebase into a sellable product.",
+   "pfad": "software-development/ai-agent-productization",
+   "intern": false
+  },
+  {
+   "name": "android-apk-build",
+   "kategorie": "software-development",
+   "beschreibung": "Use when building, signing, or debugging an Android APK. Gradle build, emulator install, runtime crashes, multi-provider…",
+   "pfad": "software-development/android-apk-build",
+   "intern": false
+  },
+  {
+   "name": "auto-code-review",
+   "kategorie": "software-development",
+   "beschreibung": "Security scan + code quality + auto-fix on git push.",
+   "pfad": "software-development/auto-code-review",
+   "intern": false
+  },
+  {
+   "name": "auto-docs",
+   "kategorie": "software-development",
+   "beschreibung": "Generate docs from live git+skills+cron state.",
+   "pfad": "software-development/auto-docs",
+   "intern": false
+  },
+  {
+   "name": "capture-thinking",
+   "kategorie": "software-development",
+   "beschreibung": "Use at the end of every important response. Save your decision-making thoughts as a signed A2A insight so they become tr…",
+   "pfad": "software-development/capture-thinking",
+   "intern": false
+  },
+  {
+   "name": "change-verification",
+   "kategorie": "software-development",
+   "beschreibung": "Use when a change must be proven with real evidence.",
+   "pfad": "software-development/change-verification",
+   "intern": false
+  },
+  {
+   "name": "code-generator",
+   "kategorie": "software-development",
+   "beschreibung": "Scaffolding für Scripts, Skills und Plugins aus Templates.",
+   "pfad": "software-development/code-generator",
+   "intern": false
+  },
+  {
+   "name": "code-intelligence",
+   "kategorie": "software-development",
+   "beschreibung": "Use for AST/dep graph/complexity analysis of Python code.",
+   "pfad": "software-development/code-intelligence",
+   "intern": false
+  },
+  {
+   "name": "commander",
+   "kategorie": "software-development",
+   "beschreibung": "Use for OpenAmer central CLI Commander with 28 subcommands.",
+   "pfad": "software-development/commander",
+   "intern": false
+  },
+  {
+   "name": "dogfood",
+   "kategorie": "software-development",
+   "beschreibung": "Exploratory QA of web apps: find bugs, evidence, reports.",
+   "pfad": "software-development/dogfood",
+   "intern": false
+  },
+  {
+   "name": "electron-desktop-packaging",
+   "kategorie": "software-development",
+   "beschreibung": "Use when shipping an Electron app to Win/Linux/macOS.",
+   "pfad": "software-development/electron-desktop-packaging",
+   "intern": false
+  },
+  {
+   "name": "node-inspect-debugger",
+   "kategorie": "software-development",
+   "beschreibung": "Debug Node.js via --inspect + Chrome DevTools Protocol CLI.",
+   "pfad": "software-development/node-inspect-debugger",
+   "intern": false
+  },
+  {
+   "name": "openamer-agent-skill-authoring",
+   "kategorie": "software-development",
+   "beschreibung": "Author in-repo SKILL.md files: frontmatter and structure.",
+   "pfad": "software-development/openamer-agent-skill-authoring",
+   "intern": false
+  },
+  {
+   "name": "plan",
+   "kategorie": "software-development",
+   "beschreibung": "Write a markdown plan to .openamer/plans/; no execution.",
+   "pfad": "software-development/plan",
+   "intern": false
+  },
+  {
+   "name": "python-debugpy",
+   "kategorie": "software-development",
+   "beschreibung": "Debug Python: pdb REPL + debugpy remote (DAP).",
+   "pfad": "software-development/python-debugpy",
+   "intern": false
+  },
+  {
+   "name": "requesting-code-review",
+   "kategorie": "software-development",
+   "beschreibung": "Pre-commit review: security scan, quality gates, auto-fix.",
+   "pfad": "software-development/requesting-code-review",
+   "intern": false
+  },
+  {
+   "name": "self-contained-app-bundle",
+   "kategorie": "software-development",
+   "beschreibung": "Ship a project as one folder that installs itself.",
+   "pfad": "software-development/self-contained-app-bundle",
+   "intern": false
+  },
+  {
+   "name": "self-contained-delivery",
+   "kategorie": "software-development",
+   "beschreibung": "Use when shipping a project that must run without setup.",
+   "pfad": "software-development/self-contained-delivery",
+   "intern": false
+  },
+  {
+   "name": "self-modify",
+   "kategorie": "software-development",
+   "beschreibung": "Use when modifying OpenAmer's own core code safely. Gate every change behind the test suite with automatic rollback.",
+   "pfad": "software-development/self-modify",
+   "intern": false
+  },
+  {
+   "name": "simplify-code",
+   "kategorie": "software-development",
+   "beschreibung": "Parallel 4-agent cleanup of recent code changes.",
+   "pfad": "software-development/simplify-code",
+   "intern": false
+  },
+  {
+   "name": "single-file-web-app",
+   "kategorie": "software-development",
+   "beschreibung": "Use when building a one-file offline HTML app.",
+   "pfad": "software-development/single-file-web-app",
+   "intern": false
+  },
+  {
+   "name": "skill-validator",
+   "kategorie": "software-development",
+   "beschreibung": "Use for 100-point QA validation of all skills + auto-fix + report.",
+   "pfad": "software-development/skill-validator",
+   "intern": false
+  },
+  {
+   "name": "solution-register",
+   "kategorie": "software-development",
+   "beschreibung": "Use before solving: search lessons, then record.",
+   "pfad": "software-development/solution-register",
+   "intern": false
+  },
+  {
+   "name": "spike",
+   "kategorie": "software-development",
+   "beschreibung": "Throwaway experiments to validate an idea before build.",
+   "pfad": "software-development/spike",
+   "intern": false
+  },
+  {
+   "name": "systematic-debugging",
+   "kategorie": "software-development",
+   "beschreibung": "4-phase root cause debugging: understand bugs before fixing.",
+   "pfad": "software-development/systematic-debugging",
+   "intern": false
+  },
+  {
+   "name": "test-driven-development",
+   "kategorie": "software-development",
+   "beschreibung": "TDD: enforce RED-GREEN-REFACTOR, tests before code.",
+   "pfad": "software-development/test-driven-development",
+   "intern": false
+  },
+  {
+   "name": "upload-publish-verification",
+   "kategorie": "software-development",
+   "beschreibung": "Use when proving an upload or post really went live.",
+   "pfad": "software-development/upload-publish-verification",
+   "intern": false
+  },
+  {
+   "name": "vision-audio",
+   "kategorie": "software-development",
+   "beschreibung": "vision-audio: screenshot, describe, transcribe, diagram.",
+   "pfad": "software-development/vision-audio",
+   "intern": false
+  },
+  {
+   "name": "voice-assistant",
+   "kategorie": "software-development",
+   "beschreibung": "Use for the Windows TTS+STT voice interface in OpenAmer.",
+   "pfad": "software-development/voice-assistant",
+   "intern": false
+  },
+  {
+   "name": "ab-test-engine",
+   "kategorie": "system",
+   "beschreibung": "Use for A/B experiments on OpenAmer configs and skills.",
+   "pfad": "system/ab-test-engine",
+   "intern": false
+  },
+  {
+   "name": "access-database-recovery",
+   "kategorie": "system",
+   "beschreibung": "Use when an MS Access .mdb is corrupt or Access is absent.",
+   "pfad": "system/access-database-recovery",
+   "intern": false
+  },
+  {
+   "name": "capital-ledger-pattern",
+   "kategorie": "system",
+   "beschreibung": "Build append-only capital/revenue ledgers honestly.",
+   "pfad": "system/capital-ledger-pattern",
+   "intern": false
+  },
+  {
+   "name": "context-compressor",
+   "kategorie": "system",
+   "beschreibung": "Use for session compression and full-text search.",
+   "pfad": "system/context-compressor",
+   "intern": false
+  },
+  {
+   "name": "cross-profile-sync",
+   "kategorie": "system",
+   "beschreibung": ">-",
+   "pfad": "system/cross-profile-sync",
+   "intern": false
+  },
+  {
+   "name": "dashboard",
+   "kategorie": "system",
+   "beschreibung": "Use for the Live-Web-Dashboard on port 8899.",
+   "pfad": "system/dashboard",
+   "intern": false
+  },
+  {
+   "name": "file-organizer",
+   "kategorie": "system",
+   "beschreibung": "Clean Desktop/DL: temp, MD5 dedupe, type-sort, undo.",
+   "pfad": "system/file-organizer",
+   "intern": false
+  },
+  {
+   "name": "global-sync",
+   "kategorie": "system",
+   "beschreibung": "Use for multi-machine HTTP delta sync with peer management.",
+   "pfad": "system/global-sync",
+   "intern": false
+  },
+  {
+   "name": "hardware-upgrade-advisory",
+   "kategorie": "system",
+   "beschreibung": "Use when asked whether new hardware will make the PC faster.",
+   "pfad": "system/hardware-upgrade-advisory",
+   "intern": false
+  },
+  {
+   "name": "lan-device-discovery",
+   "kategorie": "system",
+   "beschreibung": "Use when asked which devices are on the WLAN or LAN.",
+   "pfad": "system/lan-device-discovery",
+   "intern": false
+  },
+  {
+   "name": "learning-loop",
+   "kategorie": "system",
+   "beschreibung": "Use for auto error capture, categorization and skill gen.",
+   "pfad": "system/learning-loop",
+   "intern": false
+  },
+  {
+   "name": "log-analyzer",
+   "kategorie": "system",
+   "beschreibung": "Use for log analysis, error tracking, alerts, and dashboard.",
+   "pfad": "system/log-analyzer",
+   "intern": false
+  },
+  {
+   "name": "model-benchmarker",
+   "kategorie": "system",
+   "beschreibung": "Use when: benchmark model latency, throughput, or quality.",
+   "pfad": "system/model-benchmarker",
+   "intern": false
+  },
+  {
+   "name": "modell-routing",
+   "kategorie": "system",
+   "beschreibung": "Use when picking or switching OpenAmer models.",
+   "pfad": "system/modell-routing",
+   "intern": false
+  },
+  {
+   "name": "notification-engine",
+   "kategorie": "system",
+   "beschreibung": "Use for alerting: desktop, sound, log, webhook, daemon.",
+   "pfad": "system/notification-engine",
+   "intern": false
+  },
+  {
+   "name": "perf-optimizer",
+   "kategorie": "system",
+   "beschreibung": ">-",
+   "pfad": "system/perf-optimizer",
+   "intern": false
+  },
+  {
+   "name": "recurring-automation-design",
+   "kategorie": "system",
+   "beschreibung": "Use when a scheduled job repeats, goes silent, or reports.",
+   "pfad": "system/recurring-automation-design",
+   "intern": false
+  },
+  {
+   "name": "remote-web",
+   "kategorie": "system",
+   "beschreibung": "Use when starting/stopping the Remote Web UI on port 8901.",
+   "pfad": "system/remote-web",
+   "intern": false
+  },
+  {
+   "name": "removable-media-diagnostics",
+   "kategorie": "system",
+   "beschreibung": "Use when a USB stick or SD card must be checked or fixed.",
+   "pfad": "system/removable-media-diagnostics",
+   "intern": false
+  },
+  {
+   "name": "resource-monitor",
+   "kategorie": "system",
+   "beschreibung": "Live-CPU/RAM/DISK/NET-Dashboard + Top-Prozesse + Alarm.",
+   "pfad": "system/resource-monitor",
+   "intern": false
+  },
+  {
+   "name": "safe-cleanup",
+   "kategorie": "system",
+   "beschreibung": "Use when deleting files, cleaning temp or freeing space.",
+   "pfad": "system/safe-cleanup",
+   "intern": false
+  },
+  {
+   "name": "self-hosted",
+   "kategorie": "system",
+   "beschreibung": "Use for local LLM fallback, failover, and Ollama health.",
+   "pfad": "system/self-hosted",
+   "intern": false
+  },
+  {
+   "name": "session-end-handoff",
+   "kategorie": "system",
+   "beschreibung": "Use when the user ends the day or wants the PC off.",
+   "pfad": "system/session-end-handoff",
+   "intern": false
+  },
+  {
+   "name": "smart-cache",
+   "kategorie": "system",
+   "beschreibung": "Use for cache scan, cleanup, skill archiving, and warm-cache reports.",
+   "pfad": "system/smart-cache",
+   "intern": false
+  },
+  {
+   "name": "smart-session-saver",
+   "kategorie": "system",
+   "beschreibung": "Use for session archiving, search, restore, and stats.",
+   "pfad": "system/smart-session-saver",
+   "intern": false
+  },
+  {
+   "name": "social-kanaele-audit",
+   "kategorie": "system",
+   "beschreibung": "Use when asked what is new across all social channels.",
+   "pfad": "system/social-kanaele-audit",
+   "intern": false
+  },
+  {
+   "name": "storage-media-health",
+   "kategorie": "system",
+   "beschreibung": "Use when a drive must be checked, repaired or formatted.",
+   "pfad": "system/storage-media-health",
+   "intern": false
+  },
+  {
+   "name": "system-snapshot",
+   "kategorie": "system",
+   "beschreibung": "Use for full system-state snapshot + diff + HTTP:8898.",
+   "pfad": "system/system-snapshot",
+   "intern": false
+  },
+  {
+   "name": "task-queue",
+   "kategorie": "system",
+   "beschreibung": "Use for persistent task-queue with priorities + daemon.",
+   "pfad": "system/task-queue",
+   "intern": false
+  },
+  {
+   "name": "webhook-engine",
+   "kategorie": "system",
+   "beschreibung": "Use for Webhook Engine on port 8900: rules, actions, API.",
+   "pfad": "system/webhook-engine",
+   "intern": false
+  },
+  {
+   "name": "windows-credential-recovery",
+   "kategorie": "system",
+   "beschreibung": "Use when a credential helper hangs or auth stalls.",
+   "pfad": "system/windows-credential-recovery",
+   "intern": false
+  },
+  {
+   "name": "windows-detached-processes",
+   "kategorie": "system",
+   "beschreibung": "Use when starting/debugging long-lived Windows processes.",
+   "pfad": "system/windows-detached-processes",
+   "intern": false
+  },
+  {
+   "name": "windows-disk-cleanup",
+   "kategorie": "system",
+   "beschreibung": "Use when bulk-deleting files on Windows safely.",
+   "pfad": "system/windows-disk-cleanup",
+   "intern": false
+  },
+  {
+   "name": "windows-software-install",
+   "kategorie": "system",
+   "beschreibung": "Install Windows apps via winget; verify UAC + PATH.",
+   "pfad": "system/windows-software-install",
+   "intern": false
+  },
+  {
+   "name": "wsl-command-execution",
+   "kategorie": "system",
+   "beschreibung": "Use when invoking WSL commands from Windows tooling.",
+   "pfad": "system/wsl-command-execution",
+   "intern": false
+  },
+  {
+   "name": "train-from-usage",
+   "kategorie": "allgemein",
+   "beschreibung": "Use when building the session-to-brain training pipeline.",
+   "pfad": "train-from-usage",
+   "intern": false
+  },
+  {
+   "name": "training-pipeline",
+   "kategorie": "allgemein",
+   "beschreibung": "Use for LoRA SFT training, merge, GGUF, and serving.",
+   "pfad": "training-pipeline",
+   "intern": false
+  },
+  {
+   "name": "ui-render-verification",
+   "kategorie": "allgemein",
+   "beschreibung": "Use when a UI change needs pixel/size proof, not tests.",
+   "pfad": "ui-render-verification",
+   "intern": false
+  },
+  {
+   "name": "undetectable-browsing",
+   "kategorie": "allgemein",
+   "beschreibung": "Undetectable web browsing via real Chrome CDP + Playwright connect_over_cdp.",
+   "pfad": "undetectable-browsing",
+   "intern": false
+  },
+  {
+   "name": "upstream-porting-workflow",
+   "kategorie": "allgemein",
+   "beschreibung": "Use for upstream porting: discover, brand, validate, commit, and sync the runtime tree.",
+   "pfad": "upstream-porting-workflow",
+   "intern": false
+  },
+  {
+   "name": "vscode-extension-scaffold",
+   "kategorie": "allgemein",
+   "beschreibung": "Scaffold VS Code extensions: webview, MCP, commands, menus.",
+   "pfad": "vscode-extension-scaffold",
+   "intern": false
+  },
+  {
+   "name": "pwa-deployment",
+   "kategorie": "web",
+   "beschreibung": "PWA shipping, static page hardening, single-file apps, local service access.",
+   "pfad": "web/pwa-deployment",
+   "intern": false
+  },
+  {
+   "name": "site-localization",
+   "kategorie": "web",
+   "beschreibung": "Use when a site needs many languages (i18n).",
+   "pfad": "web/site-localization",
+   "intern": false
+  },
+  {
+   "name": "website-audit-and-repair",
+   "kategorie": "web",
+   "beschreibung": "Use when an existing site must be audited and fixed.",
+   "pfad": "web/website-audit-and-repair",
+   "intern": false
+  },
+  {
+   "name": "website-i18n",
+   "kategorie": "web",
+   "beschreibung": "Use when a site needs more languages (i18n, RTL).",
+   "pfad": "web/website-i18n",
+   "intern": false
+  },
+  {
+   "name": "windows-python-service-ops",
+   "kategorie": "allgemein",
+   "beschreibung": "Use when restarting local Python services on Windows.",
+   "pfad": "windows-python-service-ops",
+   "intern": false
+  }
+ ]
+}

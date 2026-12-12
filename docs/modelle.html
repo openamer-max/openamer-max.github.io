@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Modelle und Provider — OpenAmer Dokumentation</title>
+<meta name="description" content="Modelle und Provider — OpenAmer Dokumentation">
+<meta name="theme-color" content="#07080c">
+<link rel="canonical" href="https://openamer-max.github.io/docs/modelle.html">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="stylesheet" href="../assets/docs.css">
+<link rel="icon" href="../favicon.ico">
+</head>
+<body class="doc-body">
+<header class="nav doc-nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="../index.html"><img src="../assets/logo.png" alt="" width="28" height="28"> OpenAmer</a>
+    <nav class="nav-links">
+      <a href="../docs/index.html">Dokumentation</a>
+      <a href="../skills-store.html">Skills</a>
+      <a href="../academy.html">Academy</a>
+      <a href="../index.html#download">Download</a>
+    </nav>
+  </div>
+</header>
+<main class="doc-main">
+  <div class="wrap doc-wrap">
+    <aside class="doc-side"><input class="doc-search" id="docFilter" placeholder="Seite filtern …" aria-label="Seite filtern">
+      <div class="grp">Einstieg</div>
+      <a href="../docs/index.html" data-t="dokumentation">Dokumentation</a>
+      <a href="../docs/installation.html" data-t="installation">Installation</a>
+      <a href="../docs/schnellstart.html" data-t="schnellstart">Schnellstart</a>
+      <div class="grp">Bedienung</div>
+      <a href="../docs/cli.html">CLI und Befehle</a>
+      <a href="../docs/konfiguration.html">Konfiguration</a>
+      <a href="../docs/modelle.html" class="aktiv">Modelle und Provider</a>
+      <a href="../docs/skills.html">Skills</a>
+      <a href="../docs/automatisierung.html">Automatisierung</a>
+      <a href="../docs/messaging.html">Messaging</a>
+      <div class="grp">Mehr</div>
+      <a href="../skills-store.html">Skills-Store</a>
+      <a href="../academy.html">Academy</a>
+      <a href="../llms.txt">llms.txt</a>
+      <a href="../docs/api/skills-index.json">skills-index.json</a></aside>
+    <article class="doc-article">
+
+<h1>Modelle und Provider</h1>
+<p class="doc-lead">Lokal zuerst, Cloud nur wenn es nötig ist — und Ausfall bricht nie ab.</p>
+<h2>Das Drei-Ebenen-Prinzip</h2>
+<table class="doc-tab">
+<tr><th>Ebene</th><th>Zweck</th></tr>
+<tr><td>Standard</td><td>Lokales Modell: kostenlos, privat, reicht für Routine</td></tr>
+<tr><td>Unteragenten</td><td>Dürfen auf ein stärkeres Cloud-Modell zeigen — schwere Denkarbeit läuft dort</td></tr>
+<tr><td>Notkette</td><td>Fällt der Standard aus, übernimmt automatisch der nächste Eintrag</td></tr>
+</table>
+<h2>Einrichten</h2>
+<pre><code># lokal als Standard
+openamer config set model.provider "custom:local-(localhost:11434)"
+openamer config set model.default "gpt-oss:20b"
+openamer config set model.base_url "http://localhost:11434/v1"
+
+# Unteragenten in die Cloud
+openamer config set delegation.provider "ollama-cloud"
+openamer config set delegation.model "deepseek-v4.1-flash:1017"
+
+# Kurznamen zum Umschalten
+openamer config set model.aliases.lokal "custom:local-(localhost:11434)/gpt-oss:20b"
+openamer config set model.aliases.stark "ollama-cloud/deepseek-v4.1-flash:1017"</code></pre>
+<h2>Umschalten im Chat</h2>
+<pre><code>/model lokal     # gratis, lokal
+/model stark     # stärker, Cloud</code></pre>
+<h2>Was auf welches Gerät passt</h2>
+<p>Welche Modellgröße zu deinem Rechner passt, rechnet der <a href="../geraetepass/">Gerätepass</a> aus — mit echten Werten für Arbeitsspeicher und Grafikkarte.</p>
+<div class="doc-note">Lokale Modelle brauchen beim ersten Aufruf Zeit: ein 20B-Modell mit 13 GB lädt auf einer 8-GB-Grafikkarte in drei bis vier Minuten, danach antwortet es in Sekunden.</div>
+
+    </article>
+  </div>
+</main>
+<footer class="doc-footer">
+  <div class="wrap">
+    <p>OpenAmer — lokal, privat, ehrlich. · <a href="../index.html">Startseite</a> · <a href="../impressum.html">Impressum</a> · <a href="../datenschutz.html">Datenschutz</a></p>
+    <p class="doc-meta">Stand 2026-12-12 · Version 2026.12.11 · erzeugt von build-docs.py</p>
+  </div>
+</footer>
+</body>
+</html>

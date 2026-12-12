@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Messaging — OpenAmer Dokumentation</title>
+<meta name="description" content="Messaging — OpenAmer Dokumentation">
+<meta name="theme-color" content="#07080c">
+<link rel="canonical" href="https://openamer-max.github.io/docs/messaging.html">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="stylesheet" href="../assets/docs.css">
+<link rel="icon" href="../favicon.ico">
+</head>
+<body class="doc-body">
+<header class="nav doc-nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="../index.html"><img src="../assets/logo.png" alt="" width="28" height="28"> OpenAmer</a>
+    <nav class="nav-links">
+      <a href="../docs/index.html">Dokumentation</a>
+      <a href="../skills-store.html">Skills</a>
+      <a href="../academy.html">Academy</a>
+      <a href="../index.html#download">Download</a>
+    </nav>
+  </div>
+</header>
+<main class="doc-main">
+  <div class="wrap doc-wrap">
+    <aside class="doc-side"><input class="doc-search" id="docFilter" placeholder="Seite filtern …" aria-label="Seite filtern">
+      <div class="grp">Einstieg</div>
+      <a href="../docs/index.html" data-t="dokumentation">Dokumentation</a>
+      <a href="../docs/installation.html" data-t="installation">Installation</a>
+      <a href="../docs/schnellstart.html" data-t="schnellstart">Schnellstart</a>
+      <div class="grp">Bedienung</div>
+      <a href="../docs/cli.html">CLI und Befehle</a>
+      <a href="../docs/konfiguration.html">Konfiguration</a>
+      <a href="../docs/modelle.html">Modelle und Provider</a>
+      <a href="../docs/skills.html">Skills</a>
+      <a href="../docs/automatisierung.html">Automatisierung</a>
+      <a href="../docs/messaging.html" class="aktiv">Messaging</a>
+      <div class="grp">Mehr</div>
+      <a href="../skills-store.html">Skills-Store</a>
+      <a href="../academy.html">Academy</a>
+      <a href="../llms.txt">llms.txt</a>
+      <a href="../docs/api/skills-index.json">skills-index.json</a></aside>
+    <article class="doc-article">
+
+<h1>Messaging</h1>
+<p class="doc-lead">Derselbe Agent, derselbe Werkzeugkasten — auf dem Kanal, den du ohnehin offen hast.</p>
+<h2>Kanäle</h2>
+<p>Telegram, Discord, Slack, WhatsApp, Signal, E-Mail, SMS, Matrix, Mattermost, Home Assistant, Microsoft Teams, Webhooks und jeder OpenAI-kompatible Client.</p>
+<h2>Einrichten</h2>
+<pre><code>openamer gateway
+openamer channels list</code></pre>
+<p>Jeder Kanal braucht seine eigenen Zugangsdaten. Sie gehören in <code>.env</code>, nie in <code>config.yaml</code> und nie in ein Protokoll.</p>
+<h2>Was im Chat gilt</h2>
+<ul>
+  <li>Ein Auftrag pro Nachricht, dann warten.</li>
+  <li>Der Agent antwortet knapp, wenn du knapp schreibst.</li>
+  <li>Dateien und Bilder können direkt angehängt werden.</li>
+</ul>
+<div class="doc-note">Auf WhatsApp gilt: nur der Chat mit dir selbst ist ein Befehlskanal. Alles andere wird nicht als Auftrag behandelt.</div>
+
+    </article>
+  </div>
+</main>
+<footer class="doc-footer">
+  <div class="wrap">
+    <p>OpenAmer — lokal, privat, ehrlich. · <a href="../index.html">Startseite</a> · <a href="../impressum.html">Impressum</a> · <a href="../datenschutz.html">Datenschutz</a></p>
+    <p class="doc-meta">Stand 2026-12-12 · Version 2026.12.11 · erzeugt von build-docs.py</p>
+  </div>
+</footer>
+</body>
+</html>

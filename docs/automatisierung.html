@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Automatisierung — OpenAmer Dokumentation</title>
+<meta name="description" content="Automatisierung — OpenAmer Dokumentation">
+<meta name="theme-color" content="#07080c">
+<link rel="canonical" href="https://openamer-max.github.io/docs/automatisierung.html">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="stylesheet" href="../assets/docs.css">
+<link rel="icon" href="../favicon.ico">
+</head>
+<body class="doc-body">
+<header class="nav doc-nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="../index.html"><img src="../assets/logo.png" alt="" width="28" height="28"> OpenAmer</a>
+    <nav class="nav-links">
+      <a href="../docs/index.html">Dokumentation</a>
+      <a href="../skills-store.html">Skills</a>
+      <a href="../academy.html">Academy</a>
+      <a href="../index.html#download">Download</a>
+    </nav>
+  </div>
+</header>
+<main class="doc-main">
+  <div class="wrap doc-wrap">
+    <aside class="doc-side"><input class="doc-search" id="docFilter" placeholder="Seite filtern …" aria-label="Seite filtern">
+      <div class="grp">Einstieg</div>
+      <a href="../docs/index.html" data-t="dokumentation">Dokumentation</a>
+      <a href="../docs/installation.html" data-t="installation">Installation</a>
+      <a href="../docs/schnellstart.html" data-t="schnellstart">Schnellstart</a>
+      <div class="grp">Bedienung</div>
+      <a href="../docs/cli.html">CLI und Befehle</a>
+      <a href="../docs/konfiguration.html">Konfiguration</a>
+      <a href="../docs/modelle.html">Modelle und Provider</a>
+      <a href="../docs/skills.html">Skills</a>
+      <a href="../docs/automatisierung.html" class="aktiv">Automatisierung</a>
+      <a href="../docs/messaging.html">Messaging</a>
+      <div class="grp">Mehr</div>
+      <a href="../skills-store.html">Skills-Store</a>
+      <a href="../academy.html">Academy</a>
+      <a href="../llms.txt">llms.txt</a>
+      <a href="../docs/api/skills-index.json">skills-index.json</a></aside>
+    <article class="doc-article">
+
+<h1>Automatisierung</h1>
+<p class="doc-lead">Drei Werkzeuge für Arbeit ohne dich: Cron, Unteragenten, Kanban.</p>
+<h2>Cron — wiederkehrende Aufgaben</h2>
+<pre><code>openamer cron list
+openamer cron add "jeden Tag 8 Uhr: Systemstatus melden" --schedule "0 8 * * *"</code></pre>
+<p>Ein Cron-Job kann ein reines Skript sein (kostet kein Modell) oder eine Agent-Aufgabe. Skript-Jobs melden genau eine Zeile — und schweigen, wenn es nichts zu sagen gibt.</p>
+<h2>Unteragenten — parallele Arbeit</h2>
+<p>Für schwere Teilaufgaben startet OpenAmer isolierte Unteragenten. Sie sehen nur ihr eigenes Ziel, haben ein eigenes Terminal und geben am Ende eine Zusammenfassung zurück. Damit bleibt der Hauptkontext sauber.</p>
+<h2>Kanban — Aufgaben über Sitzungen hinweg</h2>
+<p>Ein dauerhaftes Board in SQLite. Aufgaben wandern von <em>offen</em> nach <em>läuft</em>, <em>blockiert</em> und <em>fertig</em> — jeder Schritt mit Notiz. So überlebt Arbeit einen Neustart.</p>
+<h2>Regeln, die Ärger vermeiden</h2>
+<ul>
+  <li>Zeiten versetzen: mehrere Browser-Jobs gleichzeitig blockieren sich.</li>
+  <li>Ein Job, eine Aufgabe — dann ist im Protokoll klar, was kaputt ist.</li>
+  <li>Deckel setzen: 20 Anfragen pro Tag statt „so viele wie möglich“.</li>
+  <li>Nichts als Erfolg melden, was nicht geprüft wurde.</li>
+</ul>
+
+    </article>
+  </div>
+</main>
+<footer class="doc-footer">
+  <div class="wrap">
+    <p>OpenAmer — lokal, privat, ehrlich. · <a href="../index.html">Startseite</a> · <a href="../impressum.html">Impressum</a> · <a href="../datenschutz.html">Datenschutz</a></p>
+    <p class="doc-meta">Stand 2026-12-12 · Version 2026.12.11 · erzeugt von build-docs.py</p>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,69 @@
+# OpenAmer
+
+> OpenAmer ist ein persönlicher KI-Agent, der lokal auf dem eigenen Rechner läuft: Terminal, Browser und Desktop unter Kontrolle, dauerhaftes Gedächtnis, 435 Skills, Cron-Jobs, Unteragenten und Chat-Kanäle von Telegram bis WhatsApp. Standardmässig lokal und kostenlos, Cloud-Modelle nur wenn eine Aufgabe es verlangt.
+
+Website: https://openamer-max.github.io/
+Quellcode: https://github.com/openamer-max/openamer
+Modelle: https://huggingface.co/openamer-max
+Stand: 2026-12-12 · Version 2026.12.11
+
+## Dokumentation
+- [Dokumentation](https://openamer-max.github.io/docs/)
+- [Installation](https://openamer-max.github.io/docs/installation.html)
+- [Schnellstart](https://openamer-max.github.io/docs/schnellstart.html)
+- [CLI und Befehle](https://openamer-max.github.io/docs/cli.html)
+- [Konfiguration](https://openamer-max.github.io/docs/konfiguration.html)
+- [Modelle und Provider](https://openamer-max.github.io/docs/modelle.html)
+- [Skills](https://openamer-max.github.io/docs/skills.html)
+- [Automatisierung](https://openamer-max.github.io/docs/automatisierung.html)
+- [Messaging](https://openamer-max.github.io/docs/messaging.html)
+- [Skills-Store](https://openamer-max.github.io/skills-store.html): alle 435 Skills nach Kategorie
+- [Academy](https://openamer-max.github.io/academy.html): vier Lernpfade
+- [Gerätepass](https://openamer-max.github.io/geraetepass/): welches Modell auf welches Gerät passt
+
+## Maschinenlesbar
+- [skills-index.json](https://openamer-max.github.io/docs/api/skills-index.json): Name, Kategorie und Beschreibung jedes Skills
+- [sitemap.xml](https://openamer-max.github.io/sitemap.xml)
+
+## Fähigkeiten
+Terminal, Dateien, Browser (echte Anmeldung über CDP), Desktop-Steuerung im Hintergrund, Bildschirmverständnis, Sprache, Gedächtnis, Skills, Cron, Unteragenten, Kanban, Webhooks, MCP-Werkzeuge und Chat-Kanäle (Telegram, Discord, Slack, WhatsApp, Signal, E-Mail, SMS, Matrix, Teams).
+
+## Kategorien der Skills
+- allgemein: 39
+- system: 35
+- autonomous-ai-agents: 34
+- software-development: 29
+- mlops: 27
+- creative: 23
+- devops: 18
+- productivity: 14
+- github: 11
+- networking: 10
+- desktop: 8
+- research: 7
+- media: 5
+- monetarisierung: 5
+- apple: 4
+- asi: 4
+- web: 4
+- health: 3
+- marketing: 3
+- analytics: 2
+- darwin: 2
+- email: 2
+- mcp: 2
+- self-management: 2
+- smart-home: 2
+- .archive: 1
+- branding: 1
+- ecommerce: 1
+- funding: 1
+- learning: 1
+- note-taking: 1
+- reverse-engineering: 1
+- review: 1
+- security: 1
+- social-media: 1
+
+## Grenzen
+Kein Modellwechsel mitten in einer laufenden Antwort (zerstört den Zwischenspeicher). Passwörter, Zahlungen und endgültiges Löschen entscheidet der Mensch. Zahlen auf dieser Seite stammen aus der laufenden Installation, nicht aus Schätzungen.

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Installation — OpenAmer Dokumentation</title>
+<meta name="description" content="Installation — OpenAmer Dokumentation">
+<meta name="theme-color" content="#07080c">
+<link rel="canonical" href="https://openamer-max.github.io/docs/installation.html">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="stylesheet" href="../assets/docs.css">
+<link rel="icon" href="../favicon.ico">
+</head>
+<body class="doc-body">
+<header class="nav doc-nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="../index.html"><img src="../assets/logo.png" alt="" width="28" height="28"> OpenAmer</a>
+    <nav class="nav-links">
+      <a href="../docs/index.html">Dokumentation</a>
+      <a href="../skills-store.html">Skills</a>
+      <a href="../academy.html">Academy</a>
+      <a href="../index.html#download">Download</a>
+    </nav>
+  </div>
+</header>
+<main class="doc-main">
+  <div class="wrap doc-wrap">
+    <aside class="doc-side"><input class="doc-search" id="docFilter" placeholder="Seite filtern …" aria-label="Seite filtern">
+      <div class="grp">Einstieg</div>
+      <a href="../docs/index.html" data-t="dokumentation">Dokumentation</a>
+      <a href="../docs/installation.html" data-t="installation" class="aktiv">Installation</a>
+      <a href="../docs/schnellstart.html" data-t="schnellstart">Schnellstart</a>
+      <div class="grp">Bedienung</div>
+      <a href="../docs/cli.html">CLI und Befehle</a>
+      <a href="../docs/konfiguration.html">Konfiguration</a>
+      <a href="../docs/modelle.html">Modelle und Provider</a>
+      <a href="../docs/skills.html">Skills</a>
+      <a href="../docs/automatisierung.html">Automatisierung</a>
+      <a href="../docs/messaging.html">Messaging</a>
+      <div class="grp">Mehr</div>
+      <a href="../skills-store.html">Skills-Store</a>
+      <a href="../academy.html">Academy</a>
+      <a href="../llms.txt">llms.txt</a>
+      <a href="../docs/api/skills-index.json">skills-index.json</a></aside>
+    <article class="doc-article">
+
+<h1>Installation</h1>
+<p class="doc-lead">Ein Befehl installiert alles: Python-Umgebung, Abhängigkeiten und den Starter.</p>
+<h2>Windows</h2>
+<pre><code># PowerShell
+irm https://github.com/openamer-max/openamer/releases/latest/download/install.ps1 | iex</code></pre>
+<h2>macOS und Linux</h2>
+<pre><code>curl -fsSL https://raw.githubusercontent.com/openamer-max/openamer/main/scripts/install.sh | bash</code></pre>
+<h2>Android</h2>
+<p>Über <a href="../android.html">die Android-Anleitung</a> (Web-Hülle oder Termux).</p>
+<h2>Voraussetzungen</h2>
+<ul>
+  <li>Windows 10/11, macOS 12+, eine verbreitete Linux-Distribution oder Android mit Termux</li>
+  <li>8 GB RAM für kleine Modelle, 32 GB für 20B-Modelle mit Kontext</li>
+  <li>Optional: <a href="https://ollama.com">Ollama</a> für lokale Modelle</li>
+</ul>
+<h2>Prüfen, ob es läuft</h2>
+<pre><code>openamer --version
+openamer doctor</code></pre>
+<p><code>doctor</code> meldet fehlende Schlüssel und Abhängigkeiten. Erst wenn dort kein Fehler mehr steht, ist die Installation fertig.</p>
+<h2>Aktualisieren</h2>
+<pre><code>openamer update</code></pre>
+
+    </article>
+  </div>
+</main>
+<footer class="doc-footer">
+  <div class="wrap">
+    <p>OpenAmer — lokal, privat, ehrlich. · <a href="../index.html">Startseite</a> · <a href="../impressum.html">Impressum</a> · <a href="../datenschutz.html">Datenschutz</a></p>
+    <p class="doc-meta">Stand 2026-12-12 · Version 2026.12.11 · erzeugt von build-docs.py</p>
+  </div>
+</footer>
+</body>
+</html>

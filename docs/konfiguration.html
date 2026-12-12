@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Konfiguration — OpenAmer Dokumentation</title>
+<meta name="description" content="Konfiguration — OpenAmer Dokumentation">
+<meta name="theme-color" content="#07080c">
+<link rel="canonical" href="https://openamer-max.github.io/docs/konfiguration.html">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="stylesheet" href="../assets/docs.css">
+<link rel="icon" href="../favicon.ico">
+</head>
+<body class="doc-body">
+<header class="nav doc-nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="../index.html"><img src="../assets/logo.png" alt="" width="28" height="28"> OpenAmer</a>
+    <nav class="nav-links">
+      <a href="../docs/index.html">Dokumentation</a>
+      <a href="../skills-store.html">Skills</a>
+      <a href="../academy.html">Academy</a>
+      <a href="../index.html#download">Download</a>
+    </nav>
+  </div>
+</header>
+<main class="doc-main">
+  <div class="wrap doc-wrap">
+    <aside class="doc-side"><input class="doc-search" id="docFilter" placeholder="Seite filtern …" aria-label="Seite filtern">
+      <div class="grp">Einstieg</div>
+      <a href="../docs/index.html" data-t="dokumentation">Dokumentation</a>
+      <a href="../docs/installation.html" data-t="installation">Installation</a>
+      <a href="../docs/schnellstart.html" data-t="schnellstart">Schnellstart</a>
+      <div class="grp">Bedienung</div>
+      <a href="../docs/cli.html">CLI und Befehle</a>
+      <a href="../docs/konfiguration.html" class="aktiv">Konfiguration</a>
+      <a href="../docs/modelle.html">Modelle und Provider</a>
+      <a href="../docs/skills.html">Skills</a>
+      <a href="../docs/automatisierung.html">Automatisierung</a>
+      <a href="../docs/messaging.html">Messaging</a>
+      <div class="grp">Mehr</div>
+      <a href="../skills-store.html">Skills-Store</a>
+      <a href="../academy.html">Academy</a>
+      <a href="../llms.txt">llms.txt</a>
+      <a href="../docs/api/skills-index.json">skills-index.json</a></aside>
+    <article class="doc-article">
+
+<h1>Konfiguration</h1>
+<p class="doc-lead">Zwei Dateien, klare Trennung: Einstellungen in <code>config.yaml</code>, Geheimnisse in <code>.env</code>.</p>
+<h2>Wo liegt was</h2>
+<pre><code>%LOCALAPPDATA%\openamer\config.yaml   # Einstellungen (keine Schlüssel)
+%LOCALAPPDATA%\openamer\.env          # nur API-Schlüssel
+%LOCALAPPDATA%\openamer\skills\       # Skills
+%LOCALAPPDATA%\openamer\state.db      # Sitzungen (SQLite + Volltextsuche)
+%LOCALAPPDATA%\openamer\logs\        # Protokolle</code></pre>
+<h2>Ändern — immer über den Befehl</h2>
+<pre><code>openamer config get model
+openamer config set delegation.provider ollama-cloud
+openamer config set delegation.model deepseek-v4.1-flash:1017</code></pre>
+<div class="doc-note">Die Datei niemals von Hand umbauen: eine falsche Einrückung macht die laufende Installation unbrauchbar. <code>openamer config set</code> prüft den Schlüssel und schreibt sauber.</div>
+<h2>Wichtige Bereiche</h2>
+<table class="doc-tab">
+<tr><th>Schlüssel</th><th>Bedeutung</th></tr>
+<tr><td><code>model.provider</code></td><td>aktiver Anbieter</td></tr>
+<tr><td><code>model.default</code></td><td>Standardmodell</td></tr>
+<tr><td><code>model.aliases.&lt;name&gt;</code></td><td>Kurznamen für schnelles Umschalten</td></tr>
+<tr><td><code>delegation.provider</code> / <code>.model</code></td><td>Modell für Unteragenten</td></tr>
+<tr><td><code>fallback_providers</code></td><td>Notkette bei Ausfall</td></tr>
+<tr><td><code>tools.*</code></td><td>Werkzeuge ein- und ausschalten</td></tr>
+</table>
+<h2>Sichern und prüfen</h2>
+<pre><code>openamer config check
+openamer config migrate</code></pre>
+
+    </article>
+  </div>
+</main>
+<footer class="doc-footer">
+  <div class="wrap">
+    <p>OpenAmer — lokal, privat, ehrlich. · <a href="../index.html">Startseite</a> · <a href="../impressum.html">Impressum</a> · <a href="../datenschutz.html">Datenschutz</a></p>
+    <p class="doc-meta">Stand 2026-12-12 · Version 2026.12.11 · erzeugt von build-docs.py</p>
+  </div>
+</footer>
+</body>
+</html>

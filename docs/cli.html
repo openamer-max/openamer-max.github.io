@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CLI und Befehle — OpenAmer Dokumentation</title>
+<meta name="description" content="CLI und Befehle — OpenAmer Dokumentation">
+<meta name="theme-color" content="#07080c">
+<link rel="canonical" href="https://openamer-max.github.io/docs/cli.html">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="stylesheet" href="../assets/docs.css">
+<link rel="icon" href="../favicon.ico">
+</head>
+<body class="doc-body">
+<header class="nav doc-nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="../index.html"><img src="../assets/logo.png" alt="" width="28" height="28"> OpenAmer</a>
+    <nav class="nav-links">
+      <a href="../docs/index.html">Dokumentation</a>
+      <a href="../skills-store.html">Skills</a>
+      <a href="../academy.html">Academy</a>
+      <a href="../index.html#download">Download</a>
+    </nav>
+  </div>
+</header>
+<main class="doc-main">
+  <div class="wrap doc-wrap">
+    <aside class="doc-side"><input class="doc-search" id="docFilter" placeholder="Seite filtern …" aria-label="Seite filtern">
+      <div class="grp">Einstieg</div>
+      <a href="../docs/index.html" data-t="dokumentation">Dokumentation</a>
+      <a href="../docs/installation.html" data-t="installation">Installation</a>
+      <a href="../docs/schnellstart.html" data-t="schnellstart">Schnellstart</a>
+      <div class="grp">Bedienung</div>
+      <a href="../docs/cli.html" class="aktiv">CLI und Befehle</a>
+      <a href="../docs/konfiguration.html">Konfiguration</a>
+      <a href="../docs/modelle.html">Modelle und Provider</a>
+      <a href="../docs/skills.html">Skills</a>
+      <a href="../docs/automatisierung.html">Automatisierung</a>
+      <a href="../docs/messaging.html">Messaging</a>
+      <div class="grp">Mehr</div>
+      <a href="../skills-store.html">Skills-Store</a>
+      <a href="../academy.html">Academy</a>
+      <a href="../llms.txt">llms.txt</a>
+      <a href="../docs/api/skills-index.json">skills-index.json</a></aside>
+    <article class="doc-article">
+
+<h1>CLI und Befehle</h1>
+<p class="doc-lead">Alles, was die grafische App kann, kann die Kommandozeile auch — und mehr.</p>
+<h2>Die wichtigsten Befehle</h2>
+<table class="doc-tab">
+<tr><th>Befehl</th><th>Was er tut</th></tr>
+<tr><td><code>openamer</code></td><td>Interaktiver Chat</td></tr>
+<tr><td><code>openamer chat -q "…"</code></td><td>Eine Frage, eine Antwort, dann Ende</td></tr>
+<tr><td><code>openamer chat -m MODELL</code></td><td>Chat mit bestimmtem Modell</td></tr>
+<tr><td><code>openamer setup</code></td><td>Einrichtungsassistent</td></tr>
+<tr><td><code>openamer model</code></td><td>Provider und Modell wählen</td></tr>
+<tr><td><code>openamer fallback list</code></td><td>Notkette zeigen</td></tr>
+<tr><td><code>openamer config get model</code></td><td>Eine Einstellung lesen</td></tr>
+<tr><td><code>openamer config set KEY WERT</code></td><td>Eine Einstellung schreiben</td></tr>
+<tr><td><code>openamer doctor</code></td><td>Diagnose</td></tr>
+<tr><td><code>openamer tools</code></td><td>Werkzeuge verwalten</td></tr>
+<tr><td><code>openamer skills list</code></td><td>Installierte Skills zeigen</td></tr>
+</table>
+<h2>Befehle mitten im Chat</h2>
+<table class="doc-tab">
+<tr><th>Eingabe</th><th>Wirkung</th></tr>
+<tr><td><code>/model lokal</code></td><td>auf das lokale Modell wechseln</td></tr>
+<tr><td><code>/model stark</code></td><td>auf das Cloud-Modell wechseln</td></tr>
+<tr><td><code>/new</code></td><td>neue Unterhaltung</td></tr>
+<tr><td><code>/exit</code></td><td>beenden</td></tr>
+</table>
+<div class="doc-note">Ein Modellwechsel mitten in einer laufenden Antwort ist bewusst nicht möglich: er würde den Zwischenspeicher der Unterhaltung zerstören und die Kosten vervielfachen.</div>
+
+    </article>
+  </div>
+</main>
+<footer class="doc-footer">
+  <div class="wrap">
+    <p>OpenAmer — lokal, privat, ehrlich. · <a href="../index.html">Startseite</a> · <a href="../impressum.html">Impressum</a> · <a href="../datenschutz.html">Datenschutz</a></p>
+    <p class="doc-meta">Stand 2026-12-12 · Version 2026.12.11 · erzeugt von build-docs.py</p>
+  </div>
+</footer>
+</body>
+</html>

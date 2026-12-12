@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Skills — OpenAmer Dokumentation</title>
+<meta name="description" content="Skills — OpenAmer Dokumentation">
+<meta name="theme-color" content="#07080c">
+<link rel="canonical" href="https://openamer-max.github.io/docs/skills.html">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="stylesheet" href="../assets/docs.css">
+<link rel="icon" href="../favicon.ico">
+</head>
+<body class="doc-body">
+<header class="nav doc-nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="../index.html"><img src="../assets/logo.png" alt="" width="28" height="28"> OpenAmer</a>
+    <nav class="nav-links">
+      <a href="../docs/index.html">Dokumentation</a>
+      <a href="../skills-store.html">Skills</a>
+      <a href="../academy.html">Academy</a>
+      <a href="../index.html#download">Download</a>
+    </nav>
+  </div>
+</header>
+<main class="doc-main">
+  <div class="wrap doc-wrap">
+    <aside class="doc-side"><input class="doc-search" id="docFilter" placeholder="Seite filtern …" aria-label="Seite filtern">
+      <div class="grp">Einstieg</div>
+      <a href="../docs/index.html" data-t="dokumentation">Dokumentation</a>
+      <a href="../docs/installation.html" data-t="installation">Installation</a>
+      <a href="../docs/schnellstart.html" data-t="schnellstart">Schnellstart</a>
+      <div class="grp">Bedienung</div>
+      <a href="../docs/cli.html">CLI und Befehle</a>
+      <a href="../docs/konfiguration.html">Konfiguration</a>
+      <a href="../docs/modelle.html">Modelle und Provider</a>
+      <a href="../docs/skills.html" class="aktiv">Skills</a>
+      <a href="../docs/automatisierung.html">Automatisierung</a>
+      <a href="../docs/messaging.html">Messaging</a>
+      <div class="grp">Mehr</div>
+      <a href="../skills-store.html">Skills-Store</a>
+      <a href="../academy.html">Academy</a>
+      <a href="../llms.txt">llms.txt</a>
+      <a href="../docs/api/skills-index.json">skills-index.json</a></aside>
+    <article class="doc-article">
+
+<h1>Skills</h1>
+<p class="doc-lead">435 gespeicherte Arbeitsabläufe — OpenAmer lädt sie bei Bedarf, statt alles im Kopf zu halten.</p>
+<h2>Was ein Skill ist</h2>
+<p>Ein Skill ist eine Anleitung in Markdown: wann er gilt, welche Befehle in welcher Reihenfolge laufen und welche Fallstricke es gibt. Beim Start stehen nur Name und Beschreibung im Kontext; der Inhalt wird erst geladen, wenn die Aufgabe dazu passt.</p>
+<h2>Aufbau</h2>
+<pre><code>---
+name: backup-pruefen
+description: "Use when checking whether backups really ran."
+---
+
+# Backup prüfen
+1. Letztes Änderungsdatum der Sicherung lesen
+2. Größe mit dem Vortag vergleichen
+3. Ergebnis als eine Zeile melden</code></pre>
+<h2>Verwalten</h2>
+<pre><code>openamer skills list
+openamer skills show &lt;name&gt;</code></pre>
+<h2>Kategorien auf diesem Rechner</h2>
+<table class="doc-tab">
+<tr><th>Kategorie</th><th>Skills</th></tr>
+<tr><td>allgemein</td><td>39</td></tr>
+<tr><td>system</td><td>35</td></tr>
+<tr><td>autonomous-ai-agents</td><td>34</td></tr>
+<tr><td>software-development</td><td>29</td></tr>
+<tr><td>mlops</td><td>27</td></tr>
+<tr><td>creative</td><td>23</td></tr>
+<tr><td>devops</td><td>18</td></tr>
+<tr><td>productivity</td><td>14</td></tr>
+<tr><td>github</td><td>11</td></tr>
+<tr><td>networking</td><td>10</td></tr>
+<tr><td>desktop</td><td>8</td></tr>
+<tr><td>research</td><td>7</td></tr>
+<tr><td>media</td><td>5</td></tr>
+<tr><td>monetarisierung</td><td>5</td></tr>
+<tr><td>apple</td><td>4</td></tr>
+<tr><td>asi</td><td>4</td></tr>
+<tr><td>web</td><td>4</td></tr>
+<tr><td>health</td><td>3</td></tr>
+<tr><td>marketing</td><td>3</td></tr>
+<tr><td>analytics</td><td>2</td></tr>
+<tr><td>darwin</td><td>2</td></tr>
+<tr><td>email</td><td>2</td></tr>
+<tr><td>mcp</td><td>2</td></tr>
+<tr><td>self-management</td><td>2</td></tr>
+<tr><td>smart-home</td><td>2</td></tr>
+<tr><td>.archive</td><td>1</td></tr>
+<tr><td>branding</td><td>1</td></tr>
+<tr><td>ecommerce</td><td>1</td></tr>
+<tr><td>funding</td><td>1</td></tr>
+<tr><td>learning</td><td>1</td></tr>
+<tr><td>note-taking</td><td>1</td></tr>
+<tr><td>reverse-engineering</td><td>1</td></tr>
+<tr><td>review</td><td>1</td></tr>
+<tr><td>security</td><td>1</td></tr>
+<tr><td>social-media</td><td>1</td></tr>
+</table>
+<p>Die vollständige Liste steht im <a href="../skills-store.html">Skills-Store</a> und maschinenlesbar in <a href="api/skills-index.json">skills-index.json</a>.</p>
+
+    </article>
+  </div>
+</main>
+<footer class="doc-footer">
+  <div class="wrap">
+    <p>OpenAmer — lokal, privat, ehrlich. · <a href="../index.html">Startseite</a> · <a href="../impressum.html">Impressum</a> · <a href="../datenschutz.html">Datenschutz</a></p>
+    <p class="doc-meta">Stand 2026-12-12 · Version 2026.12.11 · erzeugt von build-docs.py</p>
+  </div>
+</footer>
+</body>
+</html>
