@@ -140,20 +140,25 @@
 
       <a href="#ablauf" data-i18n="nav_how">So funktioniert's</a>
 
-      <a href="#video" data-i18n="nav_video">Video</a>
+      <a href="#architektur">Architektur</a>
 
-        <a href="#modelle" data-i18n="nav_models">Modelle</a>
+      <a href="#installieren">Installieren</a>
 
-            <a href="#community" data-i18n="nav_community">Community</a>
-            <a href="#faq" data-i18n="nav_faq">FAQ</a>
-            <a href="docs/" data-i18n="nav_docs">Dokumentation</a>
-            <a href="skills-store.html" data-i18n="nav_skills">Skills</a>
-            <a href="academy.html" data-i18n="nav_academy">Academy</a>
-            <a href="consulting.html">Preise</a>
+      <a href="#modelle" data-i18n="nav_models">Modelle</a>
+
+      <a href="#community" data-i18n="nav_community">Community</a>
+
+      <a href="#faq" data-i18n="nav_faq">FAQ</a>
+
+      <a href="docs/" data-i18n="nav_docs">Dokumentation</a>
+
+      <a href="skills-store.html" data-i18n="nav_skills">Skills</a>
+
+      <a href="academy.html" data-i18n="nav_academy">Academy</a>
+
+      <a href="consulting.html">Preise</a>
 
       <a href="https://github.com/openamer-max/openamer#-openamer-vs-the-competition" target="_blank" rel="noopener" data-i18n="nav_vs">vs. Konkurrenz</a>
-
-      <a href="https://github.com/openamer-max/openamer" target="_blank" rel="noopener" data-i18n="nav_docs">Dokumentation</a>
 
     </div>
 
@@ -471,6 +476,74 @@
       <div class="step reveal"><h3 data-i18n="s2t">Verbinden</h3><p data-i18n="s2d">Deine Programme, Dateien und Konten anbinden. Du entscheidest, was der Assistent sehen darf.</p></div>
 
       <div class="step reveal"><h3 data-i18n="s3t">Delegieren</h3><p data-i18n="s3d">Aufgaben stellen und ausführen lassen: Recherche, Dokumente, Automatisierung, Organisation.</p></div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<section id="architektur">
+
+  <div class="wrap">
+
+    <div class="section-head reveal">
+
+      <div class="eyebrow">Architektur</div>
+
+      <h2>Schmaler Kern, vier Oberflächen — der Rest ist steckbar</h2>
+
+      <p>OpenAmer läuft als ein Prozess auf deinem Rechner. Der Kern bleibt klein und stabil; neue Fähigkeiten kommen von außen dazu, ohne ihn anzufassen.</p>
+
+    </div>
+
+    <div class="steps">
+
+      <div class="step reveal"><h3>Ein Kern</h3><p>Kommandozeile, Desktop-App, Terminal-Oberfläche und Messaging-Gateway teilen denselben Agenten-Kern. Eine Fähigkeit, die hier funktioniert, funktioniert überall — ohne Doppelimplementierung, die auseinanderdriftet.</p></div>
+
+      <div class="step reveal"><h3>Vier Oberflächen</h3><p>CLI für Automatisierung, Desktop-App für den Alltag, TUI fürs Terminal und ein Gateway für Telegram, Discord, Slack und rund zwanzig weitere Kanäle. Dieselbe Sitzung, derselbe Verlauf.</p></div>
+
+      <div class="step reveal"><h3>Steckbare Ränder</h3><p>Fähigkeiten, Werkzeuge und Anbindungen liegen am Rand: 439 Skills, Plugins und MCP-Server kommen und gehen, ohne den Kern zu verändern. Was du nicht brauchst, ist auch nicht geladen.</p></div>
+
+    </div>
+
+    <p class="reveal" style="max-width:760px;margin:26px auto 0;color:var(--muted);font-size:15px;line-height:1.7;text-align:center">Warum so streng? Jedes Werkzeug im Kern wird bei jedem Modellaufruf mitgesendet und kostet Kontext. Deshalb wandert neue Fähigkeit an den Rand — der Kern bleibt schmal, damit er schnell und bezahlbar bleibt.</p>
+
+  </div>
+
+</section>
+
+<section id="installieren">
+
+  <div class="wrap">
+
+    <div class="section-head reveal">
+
+      <div class="eyebrow">Installation</div>
+
+      <h2>Drei Befehle bis zum laufenden Assistenten</h2>
+
+      <p>Kein Docker, kein Konto, keine Cloud. Der Installer richtet Python, Abhängigkeiten und Startbefehl selbst ein.</p>
+
+    </div>
+
+    <div class="reveal" style="max-width:820px;margin:0 auto">
+
+      <p style="font-size:12.5px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);margin:0 0 10px">Windows · PowerShell</p>
+
+      <pre style="background:rgba(2,10,16,.85);border:1px solid rgba(34,211,238,.22);border-radius:10px;padding:18px 20px;overflow-x:auto;font-size:13.5px;line-height:1.7;color:#8be9fd;margin:0 0 22px"><code>iex (irm https://raw.githubusercontent.com/openamer-max/openamer/main/scripts/install.ps1)</code></pre>
+
+      <p style="font-size:12.5px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);margin:0 0 10px">Linux · macOS · Android/Termux</p>
+
+      <pre style="background:rgba(2,10,16,.85);border:1px solid rgba(34,211,238,.22);border-radius:10px;padding:18px 20px;overflow-x:auto;font-size:13.5px;line-height:1.7;color:#8be9fd;margin:0 0 22px"><code>curl -fsSL https://raw.githubusercontent.com/openamer-max/openamer/main/scripts/install.sh | bash</code></pre>
+
+      <p style="font-size:12.5px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);margin:0 0 10px">Danach</p>
+
+      <pre style="background:rgba(2,10,16,.85);border:1px solid rgba(34,211,238,.22);border-radius:10px;padding:18px 20px;overflow-x:auto;font-size:13.5px;line-height:1.7;color:#8be9fd;margin:0 0 18px"><code>openamer setup     <span style="color:#5f7d8c"># Modelle, Werkzeuge und Kanäle einrichten</span>
+openamer           <span style="color:#5f7d8c"># Assistent starten</span>
+openamer doctor    <span style="color:#5f7d8c"># prüfen, ob alles läuft</span></code></pre>
+
+      <p style="color:var(--muted);font-size:14px;line-height:1.7;margin:0">Läuft ohne GPU. Ein kleineres Modell auf der CPU genügt für den Anfang —<br>eine Grafikkarte macht es schneller, ist aber keine Voraussetzung.</p>
 
     </div>
 
@@ -1032,6 +1105,10 @@
         <a href="#funktionen" data-i18n="nav_features">Funktionen</a>
 
         <a href="#ablauf" data-i18n="nav_how">So funktioniert's</a>
+
+        <a href="#architektur">Architektur</a>
+
+        <a href="#installieren">Installieren</a>
 
         <a href="#faq" data-i18n="nav_faq">FAQ</a>
 
