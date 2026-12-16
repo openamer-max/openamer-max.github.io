@@ -18,11 +18,13 @@
 <meta name="twitter:title" content="Consulting &amp; Preise — OpenAmer">
 <meta name="twitter:description" content="Agenten-Pipelines zum Festpreis in 48 Stunden. Audit 499 CHF, Pipeline 1.999 CHF, Full Stack 4.999 CHF.">
 <meta name="twitter:image" content="https://openamer-max.github.io/assets/og-image.png">
-<link rel="stylesheet" href="assets/style.css?v=20261206mobil">
+<link rel="stylesheet" href="assets/style.css?v=20261216btn">
 <link rel="icon" href="/assets/favicon.ico" sizes="48x48">
 <link rel="icon" href="/assets/favicon.png" type="image/png" sizes="64x64">
 <link rel="apple-touch-icon" href="/assets/logo.png">
 <style>
+  /* Verkaufsseite: Preisgitter braucht die volle Breite, nicht die Textspalte */
+  .legal.consulting { max-width: var(--max); }
   .price-grid { display: grid; gap: 20px; grid-template-columns: repeat(3, 1fr); align-items: stretch; }
   .price-card { display: flex; flex-direction: column; position: relative; }
   .price-card.featured { border-color: var(--accent); box-shadow: 0 18px 46px rgba(91,140,255,.16); }
@@ -105,7 +107,7 @@
   </div>
 </nav>
 
-<main class="wrap legal">
+<main class="wrap legal consulting">
   <p class="eyebrow">Consulting</p>
   <h1>Agenten-Pipelines in 48 Stunden</h1>
   <p class="lead">Festpreis, fester Umfang, keine Stundenabrechnung. Gebaut auf demselben quelloffenen
